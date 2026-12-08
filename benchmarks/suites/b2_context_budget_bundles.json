@@ -1,0 +1,62 @@
+{
+  "suite_id": "B2_context_budget_and_skew",
+  "version": "1.0.0",
+  "created_at": "2026-12-09",
+  "last_reviewed": "2026-12-09",
+  "author": "orchestrator",
+  "description": "多卡防偏斜上下文编译预算与跨支柱 1-Hop 零丢失基准。",
+  "thresholds": {
+    "bundle_budget_pass_rate_min": 0.9,
+    "one_hop_neighbor_recall_min": 1.0,
+    "peripheral_canary_recall_min": 1.0,
+    "t1_cap_compliance_rate_min": 1.0,
+    "t1_max_non_ws_chars": 150
+  },
+  "bundles": [
+    {
+      "id": "B2-01",
+      "name": "国家形成、现代国家与财政汲取枢纽包",
+      "split": "dev",
+      "card_ids": ["CON-state-formation", "CON-modern-state", "CON-fiscal-taxation-system"],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": ["THE-bellicist-state-formation", "THE-state-autonomy-and-capacity", "POL-tax-sharing-reform-1994", "CON-coercive-state-apparatus"],
+      "must_retain_debates": ["DEB-state-formation-war-vs-class", "DEB-capitalist-state-autonomy-and-class", "DEB-fiscal-extraction-state-capacity"]
+    },
+    {
+      "id": "B2-02",
+      "name": "央地关系、条块架构与分权威权包",
+      "split": "dev",
+      "card_ids": ["CON-central-local-relations", "CON-decentralized-authoritarianism", "INS-bureaucratic-ministries-and-tiaokuai"],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": ["THE-administrative-subcontracting-and-collusion", "INS-party-state-nomenklatura-and-committees", "POL-tax-sharing-reform-1994"],
+      "must_retain_debates": ["DEB-central-local-governance-paradox"]
+    },
+    {
+      "id": "B2-03",
+      "name": "国有经济、宏观调控与生产政体包",
+      "split": "dev",
+      "card_ids": ["CON-state-owned-economy", "CON-macroeconomic-regulation", "CON-production-regime"],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": ["THE-soft-budget-constraint-and-shortage", "THE-developmental-state-and-demand-regime", "THE-burawoy-factory-regimes", "INS-sasac-state-asset-system"],
+      "must_retain_debates": ["DEB-state-intervention-developmental-vs-neoliberal", "DEB-production-regime-and-state-mediation"]
+    },
+    {
+      "id": "B2-04",
+      "name": "意识形态、暴力机关与党国体制校验包",
+      "split": "holdout",
+      "card_ids": ["CON-ideological-state-apparatus", "CON-coercive-state-apparatus", "CON-party-state-system"],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": ["THE-hegemony-and-isa", "INS-military-police-security-organs", "INS-party-state-nomenklatura-and-committees", "CAS-paris-commune-1871"],
+      "must_retain_debates": ["DEB-ideology-belief-vs-compliance", "DEB-coercion-civil-military-and-repression", "DEB-party-state-vs-fascism-and-transformation"]
+    },
+    {
+      "id": "B2-05",
+      "name": "政体比较、街头官僚与基层治理校验包",
+      "split": "holdout",
+      "card_ids": ["CON-authoritarian-regimes", "CON-democratic-institutions", "CON-street-level-bureaucracy", "CON-grassroots-governance"],
+      "max_compiled_chars": 63500,
+      "must_retain_neighbors": ["THE-comparative-authoritarianism", "THE-democratic-transition-and-constraints", "THE-lipsky-street-level-bureaucracy", "CAS-grid-and-hotline-grassroots-governance"],
+      "must_retain_debates": ["DEB-authoritarian-resilience-and-breakdown", "DEB-democratic-institutions-and-capitalism", "DEB-grassroots-state-penetration-vs-autonomy"]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+# 国家研究知识库 多语种译名、别名与机构缩写消歧表
+
+entities:
+
+  CAS-grid-and-hotline-grassroots-governance:
+    canonical_zh: "数字网格化管理、“12345 热线”与村居组织法修订个案"
+    en: "Grid Governance, 12345 Hotline, and Village/Neighborhood Committee Law Reform"
+    aliases: ["网格化管理", "12345热线", "回应型行政民主", "2026村居委会组织法"]
+
+  CAS-paris-commune-1871:
+    canonical_zh: "1871 年巴黎公社与“打碎现成国家机器”历史样本"
+    en: "Paris Commune (1871)"
+    aliases: ["巴黎公社", "La Commune de Paris"]
+
+  CON-authoritarian-regimes:
+    canonical_zh: "独裁政体"
+    en: "Autocratic and Authoritarian Regimes"
+    aliases: ["威权政体", "专制政体", "极权与威权", "竞争性威权", "Autocracy", "Authoritarianism"]
+
+  CON-central-local-relations:
+    canonical_zh: "央地关系"
+    en: "Central-Local Relations"
+    aliases: ["中央与地方关系", "府际关系", "Intergovernmental Relations", "Center-Local Dynamics"]
+
+  CON-coercive-state-apparatus:
+    canonical_zh: "暴力机关"
+    en: "Coercive State Apparatus"
+    aliases: ["镇压性国家机器", "RSA", "强力机关", "专政机关", "Repressive State Apparatus"]
+
+  CON-decentralized-authoritarianism:
+    canonical_zh: "分权威权制与分权法治威权主义"
+    en: "Regionally Decentralized Authoritarianism & Decentralized Legal Authoritarianism"
+    aliases: ["地区分权威权制", "RDA", "分权法治威权主义", "DLA"]
+
+  CON-democratic-institutions:
+    canonical_zh: "民主制度"
+    en: "Democratic Institutions"
+    aliases: ["代议制民主", "多头政体", "议会制与总统制", "实质民主与程序民主", "Polyarchy", "Representative Democracy"]
+
+  CON-electoral-politics:
+    canonical_zh: "选举政治"
+    en: "Electoral Politics"
+    aliases: ["选举制度", "政党极化", "民粹主义动员", "Electoral Systems", "Party Competition"]
+
+  CON-fiscal-taxation-system:
+    canonical_zh: "财税体制"
+    en: "Fiscal and Taxation System"
+    aliases: ["财政税收制度", "租税国家", "Fiscal State", "Tax State"]
+
+  CON-grassroots-governance:
+    canonical_zh: "基层治理"
+    en: "Grassroots Governance"
+    aliases: ["基层政权", "社区与乡村治理", "国家政权下沉", "Local Governance", "Grassroots State"]
+
+  CON-ideological-state-apparatus:
+    canonical_zh: "意识形态部门"
+    en: "Ideological State Apparatus"
+    aliases: ["意识形态国家机器", "ISA", "宣传教育部门", "文化霸权机器", "Ideological Apparatuses"]
+
+  CON-macroeconomic-regulation:
+    canonical_zh: "宏观调控"
+    en: "Macroeconomic Regulation and Control"
+    aliases: ["宏观经济治理", "逆周期调节", "产业政策", "Macro-Control", "Demand Management"]
+
+  CON-modern-state:
+    canonical_zh: "现代国家"
+    en: "Modern State"
+    aliases: ["民族国家", "理性科层国家", "Nation-State", "Rational-Legal State"]
+
+  CON-party-state-system:
+    canonical_zh: "党国体制"
+    en: "Party-State System"
+    aliases: ["列宁主义党国", "准列宁主义政体", "Party-State", "Leninist Party-State"]
+
+  CON-production-regime:
+    canonical_zh: "生产政体"
+    en: "Production Regime"
+    aliases: ["工厂政体", "车间政治", "Factory Regime", "Politics of Production"]
+
+  CON-state-apparatuses-branches:
+    canonical_zh: "国家诸部门"
+    en: "State Apparatuses and Branches"
+    aliases: ["国家机关分支", "部门政治", "三权分立与行政部委", "Branches of Government", "State Bureaucracy"]
+
+  CON-state-formation:
+    canonical_zh: "国家形成"
+    en: "State Formation"
+    aliases: ["国家起源", "早期国家建构", "State-Building", "Early State"]
+
+  CON-state-owned-economy:
+    canonical_zh: "国有经济"
+    en: "State-Owned Economy"
+    aliases: ["国有企业", "国家资本", "国资体制", "State-Owned Enterprises (SOEs)", "State Capitalism"]
+
+  CON-street-level-bureaucracy:
+    canonical_zh: "街头官僚"
+    en: "Street-Level Bureaucracy"
+    aliases: ["一线执法者", "基层行政裁量", "Street-Level Bureaucrats", "Frontline Discretion"]
+
+  EVT-1648-westphalia-fiscal-military-shift:
+    canonical_zh: "1648 年威斯特伐利亚和约与近代军事—财政国家定型"
+    en: "Peace of Westphalia and Early Modern Fiscal-Military Shift"
+    aliases: ["威斯特伐利亚和约", "三十年战争", "主权领土国家体制", "Westphalia 1648"]
+
+  EVT-1994-01-01-china-tax-sharing-reform:
+    canonical_zh: "1994 年中国分税制正式实施与央地财权重组"
+    en: "Implementation of China's 1994 Tax-Sharing Reform"
+    aliases: ["1994分税制实施", "94税改", "国发85号执行"]
+
+  INS-bureaucratic-ministries-and-tiaokuai:
+    canonical_zh: "国家行政部委与条块结构"
+    en: "State Bureaucratic Ministries and Tiao-Kuai Structure"
+    aliases: ["条块关系", "垂直管理与属地管理", "行政科层部门", "Tiao-Kuai Matrix", "Government Ministries"]
+
+  INS-military-police-security-organs:
+    canonical_zh: "武装部队、警务与国家安全机关制度"
+    en: "Military, Police, and State Security Organs"
+    aliases: ["军警宪特制度", "党军关系", "文武关系", "秘密警察", "Civil-Military Relations", "Security Apparatus"]
+
+  INS-party-state-nomenklatura-and-committees:
+    canonical_zh: "党管干部体制、党组与归口协调机制"
+    en: "Nomenklatura, Party Groups, and Commission Coordination System"
+    aliases: ["党管干部", "Nomenklatura", "归口管理", "党组与党支部", "党委工作部门"]
+
+  INS-sasac-state-asset-system:
+    canonical_zh: "国有资产监管体制、央企与地方城投平台"
+    en: "SASAC, Central SOEs, and Local Government Financing Vehicles"
+    aliases: ["国资委", "央企", "城投平台", "LGFV", "SASAC"]
+
+  POL-tax-sharing-reform-1994:
+    canonical_zh: "1994 年中国分税制财政管理体制改革"
+    en: "1994 Tax-Sharing Reform (China)"
+    aliases: ["分税制改革", "国发〔1993〕85号", "Tax-Sharing System"]
+
+  THE-administrative-subcontracting-and-collusion:
+    canonical_zh: "行政发包制、上下分治与基层共谋理论"
+    en: "Administrative Subcontracting, Hierarchical Separation, and Local Collusion"
+    aliases: ["行政发包制", "上下分治", "基层政府间共谋", "运动式治理", "Administrative Subcontracting"]
+
+  THE-bellicist-state-formation:
+    canonical_zh: "军事—财政国家形成理论"
+    en: "Bellicist Fiscal-Military Theory of State Formation"
+    aliases: ["战争制造国家理论", "军事财政国家", "Bellicist Theory", "Fiscal-Military State"]
+
+  THE-burawoy-factory-regimes:
+    canonical_zh: "布洛维生产政体谱系与数字变奏理论"
+    en: "Burawoy's Factory Regimes and Contemporary Variations"
+    aliases: ["工厂政体理论", "市场专制与霸权政体", "霸权专制", "Factory Regimes"]
+
+  THE-comparative-authoritarianism:
+    canonical_zh: "比较威权主义类型学与统治双难题理论"
+    en: "Comparative Authoritarianism and Twin Problems of Dictatorship"
+    aliases: ["比较威权主义", "独裁类型学", "权力分享与控制双难题", "竞争性威权主义", "Comparative Authoritarianism"]
+
+  THE-democratic-transition-and-constraints:
+    canonical_zh: "民主化门槛、弹性任期与资本结构约束理论"
+    en: "Democratic Transition, Institutional Design, and Structural Constraints"
+    aliases: ["民主转型理论", "多头政体", "可制度化的不确定性", "民主反对资本主义", "Polyarchy", "Institutionalized Uncertainty"]
+
+  THE-developmental-state-and-demand-regime:
+    canonical_zh: "发展型国家与异端宏观调控理论"
+    en: "Developmental State, Embedded Autonomy, and Heterodox Demand Regimes"
+    aliases: ["发展型国家", "嵌入性自主", "需求体制", "SFC模型", "Developmental State", "Embedded Autonomy"]
+
+  THE-electoral-systems-and-cleavages:
+    canonical_zh: "选举制度机械效应、社会裂隙与民粹代表理论"
+    en: "Electoral Systems, Social Cleavages, and Populist Representation"
+    aliases: ["迪韦尔热法则", "社会裂隙理论", "民粹排他代表论", "Duverger's Law", "Cleavage Theory"]
+
+  THE-hegemony-and-isa:
+    canonical_zh: "葛兰西霸权、阿尔都塞 ISA 与仪式服从理论"
+    en: "Hegemony, Ideological State Apparatuses, and Performative Compliance"
+    aliases: ["文化霸权", "意识形态国家机器", "质询", "仪式性服从", "Hegemony", "ISA"]
+
+  THE-infrastructural-vs-despotic-power:
+    canonical_zh: "专断权力、基础设施权力与国家清晰化理论"
+    en: "Infrastructural Power, Despotic Power, and State Legibility"
+    aliases: ["基础设施权力", "专断权力", "清晰化工程", "Infrastructural Power", "Seeing Like a State"]
+
+  THE-lipsky-street-level-bureaucracy:
+    canonical_zh: "街头官僚一线自由裁量理论"
+    en: "Street-Level Bureaucracy and Frontline Discretion Theory"
+    aliases: ["利普斯基街头官僚理论", "一线自由裁量", "政策再造", "Street-Level Discretion"]
+
+  THE-soft-budget-constraint-and-shortage:
+    canonical_zh: "预算软约束与短缺/匮乏理论"
+    en: "Soft Budget Constraint, Shortage, and Bureaucratic Scarcity"
+    aliases: ["预算软约束", "短缺经济学", "匮乏与短缺对照", "Soft Budget Constraint", "Economics of Shortage"]
+
+  THE-state-autonomy-and-capacity:
+    canonical_zh: "国家自主性与结构相对自主性理论"
+    en: "State Autonomy, Capacity, and Relative Autonomy"
+    aliases: ["国家自主性", "相对自主性", "把国家带回来", "普—米之争", "State Autonomy", "Relative Autonomy"]

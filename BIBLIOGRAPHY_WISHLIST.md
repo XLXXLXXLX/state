@@ -1,0 +1,79 @@
+# 国家研究知识库：待寻文献与核心书目愿望单（`BIBLIOGRAPHY_WISHLIST.md`）
+
+> 按 16 大主题维度组织入库优先级队列。将待拆解的 PDF / EPUB / DOCX / DjVu 投入 `inbox/` 后，运行 `.venv/bin/python scripts/extract_book.py --input inbox/<file> --out-dir sources/<category>/<slug>` 完成规整，并同步更新本表状态与 [`sources/LITERATURE_CATALOG.md`](./sources/LITERATURE_CATALOG.md)。
+
+---
+
+## 一、国家形成、现代国家与国家能力（State Formation, Modern State & Capacity）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-001` | Tilly, Charles. *Coercion, Capital, and European States, AD 990–1992* (Blackwell, 1990/1992) | `monographs` / `A级` | 国家形成经典：强迫密集/资本密集/资本化强迫三条路径与战争—税收—议会谈判机制 | 待入库 |
+| `W-002` | Mann, Michael. *The Sources of Social Power*, Vols. 1–4 (Cambridge UP, 1986–2013) & "The Autonomous Power of the State" (*European Journal of Sociology*, 1984) | `monographs` & `articles` / `A级` | 专断权力 vs 基础设施权力区分与 IEMP 四重权力网络 | 待入库 |
+| `W-003` | Evans, Peter B., Rueschemeyer, Dietrich & Skocpol, Theda (eds.). *Bringing the State Back In* (Cambridge UP, 1985) & Skocpol, *States and Social Revolutions* (1979) | `monographs` / `A级` | 国家自主性、国家能力与国际竞争危机下的国家崩溃比较 | 待入库 |
+| `W-004` | Hui, Victoria Tin-bor (许田波). *War and State Formation in Ancient China and Early Modern Europe* (Cambridge UP, 2005) | `monographs` / `A级` | 先秦战国（自强型改革/郡县制）vs 近世欧洲（均势制衡）国家形成分岔对勘 | 待入库 |
+| `W-005` | Scott, James C. *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (Yale UP, 1998) & *The Art of Not Being Governed* (2009) | `monographs` / `A级` | 清晰化工程（户籍/地籍/姓氏/度量衡）、高现代主义与 *mētis* 地方实践知识 | 待入库 |
+| `W-006` | Weber, Max. *Wirtschaft und Gesellschaft* / *Economy and Society* (1922) & "Politik als Beruf" (1919) | `primary` / `S级` | 合法暴力垄断、理性科层制特征、领俸制与家产制官僚比较 | 德/英原典部分待归档 |
+| `W-007` | Migdal, Joel S. *Strong Societies and Weak States* (Princeton UP, 1988) & *State in Society* (2001) | `monographs` / `A级` | 国家在社会中（state-in-society）框架：破除将国家预设为独立完整实体的迷思 | 待入库 |
+| `W-008` | Spruyt, Hendrik. *The Sovereign State and Its Competitors* (Princeton UP, 1994) | `monographs` / `A级` | 主权领土国家何以战胜城邦联盟（汉萨同盟）与城市国家 | 待入库 |
+
+---
+
+## 二、马克思主义国家理论、意识形态与暴力机关（Marxist State Theory, ISA & Coercion）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-009` | Marx, Karl. *The Civil War in France* (1871) & *The Eighteenth Brumaire of Louis Bonaparte* (1852) | `primary` / `S级` | 波拿巴国家相对自主性与巴黎公社“打碎现成国家机器”核心原典 | `civil_war_in_france` 已入 `web-archive` |
+| `W-010` | Engels, Friedrich. *The Origin of the Family, Private Property and the State* (1884) | `primary` / `S级` | 氏族解体、公共权力与常备武装脱离居民自身（第九章国家起源经典） | 已入 `web-archive` |
+| `W-011` | Lenin, V. I. *The State and Revolution* (1917) | `primary` / `S级` | 暴力机关本质、打碎资产阶级官僚军事机器与过渡时期国家消亡问题 | 已入 `web-archive` |
+| `W-012` | Poulantzas, Nicos. *Political Power and Social Classes* (1968/1973) & *State, Power, Socialism* (1978) | `monographs` / `A级` | 权力集团（power bloc）、结构相对自主性与“国家是阶级力量关系的物质凝结” | 待入库 |
+| `W-013` | Miliband, Ralph. *The State in Capitalist Society* (1969) | `monographs` / `A级` | 精英出身、官僚网络、企业游说与意识形态现实感形成的经验机制（vs 普兰查斯论战） | 待入库 |
+| `W-014` | Wood, Ellen Meiksins. *Democracy Against Capitalism: Renewing Historical Materialism* (Cambridge UP, 1995) | `monographs` / `A级` | 市场依赖、资本主义下经济强制与政治强制的制度性分离 | 待入库 |
+| `W-015` | Jessop, Bob. *The State: Past, Present, Future* (Polity, 2016) & *State Power* (2008) | `monographs` / `A级` | 策略—关系进路（SRA）、国家理论集大成与国家诸部门功能耦合 | 待入库 |
+| `W-016` | Althusser, Louis. "Ideology and Ideological State Apparatuses" (*Lenin and Philosophy*, 1970/1971) & Gramsci, Antonio, *Selections from the Prison Notebooks* (1971) | `monographs` & `articles` / `A级` | 镇压性国家机器（RSA）vs 意识形态国家机器（ISA）、质询与市民社会霸权 | 待入库 |
+| `W-017` | Wedeen, Lisa. *Ambiguities of Domination: Politics, Rhetoric, and Symbols in Contemporary Syria* (Chicago UP, 1999) & Kuran, Timur, *Private Truths, Public Lies* (1995) | `monographs` / `A级` | “如同（as if）”仪式性服从、偏好伪装与意识形态部门阻断共同知识机制 | 待入库 |
+| `W-018` | Huntington, Samuel P. *The Soldier and the State* (1957) & Feaver, Peter D., *Armed Servants* (2003) & Greitens, Sheena Chestnut, *Dictators and Their Secret Police* (2016) | `monographs` / `A级` | 文武关系、暴力机关防政变碎片化设计（coup-proofing）与秘密警察体制 | 待入库 |
+
+---
+
+## 三、财税体制、央地关系、国有经济与宏观调控（Fiscal, Central-Local, SOE & Macro）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-019` | 国务院《关于实行分税制财政管理体制的决定》（国发〔1993〕85 号）及《中华人民共和国预算法》（2014/2018 修正） | `primary` / `S级` | 中国 1994 分税制改革法定依据与“四本预算”耦合架构原件 | 待入 `primary/` 完整档案 |
+| `W-020` | Martin, Isaac William, Mehrotra, Ajay K. & Prasad, Monica (eds.). *The New Fiscal Sociology* (Cambridge UP, 2009) & Schumpeter, J., "The Crisis of the Tax State" (1918) | `monographs` / `A级` | 新财政社会学：领地国家向租税国家转型、税收制度塑造社会契约与国家能力 | 待入库 |
+| `W-021` | 周飞舟（2012）《以利为利：财政关系与地方政府行为》（上海三联） & Wong, Christine / Bird, Richard（2008）相关财政专章 | `monographs` / `A级` | 1994 分税制、土地财政、项目制与“以地生财—城投债务”机制实证 | 待入库 |
+| `W-022` | 周雪光（2017）《中国国家治理的制度逻辑》（生活·读书·新知三联书店） | `monographs` / `A级` | 一统体制与有效治理矛盾、基层政府共谋、运动式治理与权威体制演化 | 待入库 |
+| `W-023` | 周黎安（2014/2017）《转型中的地方政府：官员激励与治理》 & 曹正汉（2011）《中国上下分治的治理体制及其稳定机制》（《社会学研究》） | `monographs` & `articles` / `A级` | 行政发包制、政治锦标赛与“中央决策—地方执行与担责”上下分治机制 | 待入库 |
+| `W-024` | Xu, Chenggang (许成钢). "The Fundamental Institutions of China's Reforms and Development", *JEL* 49(4) (2011) | `articles` / `A级` | 地区分权威权制（RDA）理论化与地方试验激励 | 待入库 |
+| `W-025` | Kornai, János. *Economics of Shortage* (1980) & *The Socialist System* (1992) & "The Soft Budget Constraint", *Kyklos* (1986) | `monographs` & `articles` / `A级` | 预算软约束、短缺经济学与公有制父爱主义；与 Mandel (1986) 官僚匮乏论对勘 | 待入库 |
+| `W-026` | Johnson, Chalmers. *MITI and the Japanese Miracle* (Stanford UP, 1982) & Evans, Peter B., *Embedded Autonomy* (Princeton UP, 1995) & Wade, Robert, *Governing the Market* (1990) | `monographs` / `A级` | 东亚发展型国家（developmental state）、自主嵌入性与产业政策调控边界 | 待入库 |
+| `W-027` | Godley, Wynne & Lavoie, Marc. *Monetary Economics* (Palgrave, 2007) & Shaikh, Anwar, *Capitalism: Competition, Conflict, Crises* (Oxford UP, 2016) | `monographs` / `A级` | 异端宏观政治经济学：存量流量一致（SFC）部门平衡、国家财政与真实竞争 | 待入库 |
+| `W-028` | Burawoy, Michael. *The Politics of Production: Factory Regimes under Capitalism and Socialism* (Verso, 1985) & Lee, Ching Kwan, *Against the Law* (2007) | `monographs` / `A级` | 生产政体理论基石：市场专制、霸权体制、官僚专制与国家社会再生产中介 | 待入库 |
+
+---
+
+## 四、比较政体、民主制度、选举政治与党国体制（Regimes, Democracy, Elections & Party-State）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-029` | Linz, Juan J. *Totalitarian and Authoritarian Regimes* (2000 [1975]) & "The Perils of Presidentialism" (*Journal of Democracy*, 1990) | `monographs` & `articles` / `A级` | 极权/威权/后极权经典分类与总统制 vs 议会制危机机制 | 待入库 |
+| `W-030` | Geddes, Barbara, Wright, Joseph & Frantz, Erica. *How Dictatorships Work* (Cambridge UP, 2018) & Svolik, Milan W., *The Politics of Authoritarian Rule* (2012) | `monographs` / `A级` | 独裁政体类型学（一党/军人/个人化）与威权权力分享/镇压双难题 | 待入库 |
+| `W-031` | Levitsky, Steven & Way, Lucan A. *Competitive Authoritarianism* (Cambridge UP, 2010) & *Revolution and Dictatorship* (Princeton UP, 2022) | `monographs` / `A级` | 竞争性威权主义倾斜赛道与革命诞生的党国持久韧性 | 待入库 |
+| `W-032` | Dahl, Robert A. *Polyarchy: Participation and Opposition* (Yale UP, 1971) & *Democracy and Its Critics* (1989) | `monographs` / `A级` | 多头政体二维坐标（竞争/参与）与转型容忍成本阈值 | 待入库 |
+| `W-033` | Przeworski, Adam. *Capitalism and Social Democracy* (Cambridge UP, 1985) & *Democracy and the Market* (1991) | `monographs` / `A级` | “可制度化的不确定性”、工人政党选举困境与私人投资结构约束 | 待入库 |
+| `W-034` | Duverger, Maurice. *Political Parties* (1954) & Lipset, S. M. & Rokkan, S., *Party Systems and Voter Alignments* (1967) & Müller, Jan-Werner, *What Is Populism?* (2016) | `monographs` / `A级` | 选举制与政党数量（机械/心理效应）、历史裂隙冻结与民粹排他性代表主张 | 待入库 |
+| `W-035` | Cheng, Tun-jen (郑敦仁). "Democratizing the Quasi-Leninist Regime in Taiwan", *World Politics* 41(4) (1989) & Nathan, Andrew J., "Authoritarian Resilience" (*JoD*, 2003) | `articles` / `A级` | 列宁主义党国 / 准列宁主义政体比较、“威权韧性”辩论与“先国家后民主”命题 | 待入库 |
+| `W-036` | Pieke, Frank N. & Hofman, Bert (eds.). *CPC Futures: The New Era of Socialism with Chinese Characteristics* (NUS Press, 2022) & *The Communist Party of China* (Cambridge UP, 2026) | `monographs` / `A级` | 当代中国共产党党国体制调适、党政融合机构改革与民族主义转向最新研究 | 待入库 |
+
+---
+
+## 五、街头官僚与基层治理（Street-Level Bureaucracy & Grassroots Governance）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-037` | Lipsky, Michael. *Street-Level Bureaucracy: Dilemmas of the Individual in Public Services* (1980; 30th anniv. ed. Russell Sage, 2010) | `monographs` / `A级` | 街头官僚奠基经典：自由裁量权、资源慢性短缺下的分类筛选与政策再造 | 待入库 |
+| `W-038` | Zacka, Bernardo. *When the State Meets the Street: Public Service and Moral Agency* (Harvard UP, 2017) | `monographs` / `A级` | 街头官僚道德能动性与冷漠/执法者/照护者三种病理化倾向 | 待入库 |
+| `W-039` | 折晓叶、陈婴婴（2011）《项目制的分级运作机制和治理逻辑》（《中国社会科学》） & 渠敬东、周飞舟、应星（2009）《从总体支配到技术治理》 | `articles` / `A级` | 基层技术治理、项目制打包抓包与村/居委会政权悬浮及内卷化机制 | 待入库 |
+| `W-040` | 冯仕政（2011）《中国国家运动的形成与变异：基于政体的整体性解释》（《开放时代》） & O'Brien, Kevin & Li, Lianjiang, *Rightful Resistance in Rural China* (2006) | `articles` & `monographs` / `A级` | 运动式治理的政体根源与基层依法抗争/选择性执行生态 | 待入库 |
+| `W-041` | 《中华人民共和国村民委员会组织法》《城市居民委员会组织法》（2025 修订、2026-01 施行）及各地“12345 热线”考核规程 | `primary` / `S级` | 基层群众自治组织的党的领导法制化与回应型行政考核闭环机制原件 | 待入 `primary/` |

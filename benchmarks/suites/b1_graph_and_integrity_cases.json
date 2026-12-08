@@ -1,0 +1,35 @@
+{
+  "suite_id": "B1_graph_and_integrity",
+  "version": "1.0.0",
+  "created_at": "2026-12-09",
+  "last_reviewed": "2026-12-09",
+  "author": "orchestrator",
+  "description": "确定性知识工程与图谱一致性基准：YAML 元数据保真度、2.2 关系表与 edges.jsonl 同步率、CLM->SCH/Card 外键与公历回归。",
+  "thresholds": {
+    "frontmatter_parity_rate_min": 1.0,
+    "multi_period_edge_retention_rate_min": 1.0,
+    "card_table_digest_sync_rate_min": 0.98,
+    "unresolved_table_target_count_max": 0,
+    "clm_scholar_fk_valid_rate_min": 1.0,
+    "clm_card_fk_valid_rate_min": 1.0,
+    "duplicate_scholar_count_max": 0,
+    "calendar_vector_pass_rate_min": 1.0,
+    "post_reform_false_dual_date_count_max": 0,
+    "post_reform_yaml_os_count_max": 0,
+    "card_meta_prompt_leak_count_max": 0
+  },
+  "frontmatter_canary_cards": [
+    { "id": "B1-FM-01", "card_id": "CON-state-formation", "split": "dev" },
+    { "id": "B1-FM-02", "card_id": "CON-modern-state", "split": "dev" },
+    { "id": "B1-FM-03", "card_id": "CON-fiscal-taxation-system", "split": "dev" },
+    { "id": "B1-FM-04", "card_id": "CON-central-local-relations", "split": "dev" },
+    { "id": "B1-FM-05", "card_id": "CON-state-owned-economy", "split": "dev" },
+    { "id": "B1-FM-06", "card_id": "CON-party-state-system", "split": "dev" },
+    { "id": "B1-FM-07", "card_id": "POL-tax-sharing-reform-1994", "split": "dev" },
+    { "id": "B1-FM-08", "card_id": "CAS-paris-commune-1871", "split": "holdout" },
+    { "id": "B1-FM-09", "card_id": "CON-street-level-bureaucracy", "split": "holdout" },
+    { "id": "B1-FM-10", "card_id": "CAS-grid-and-hotline-grassroots-governance", "split": "holdout" }
+  ],
+  "multi_period_edge_canaries": [],
+  "calendar_regression_vectors": []
+}
