@@ -191,3 +191,103 @@ entities:
     canonical_zh: "国家自主性与结构相对自主性理论"
     en: "State Autonomy, Capacity, and Relative Autonomy"
     aliases: ["国家自主性", "相对自主性", "把国家带回来", "普—米之争", "State Autonomy", "Relative Autonomy"]
+
+  CON-citizenship-hukou-and-demography:
+    canonical_zh: "公民身份、户籍与人口治理"
+    en: "Citizenship, Household Registration, and Population Governance"
+    aliases: ["公民权", "户籍制度", "生命政治", "边疆人口登记", "Citizenship", "Hukou", "Biopolitics"]
+
+  CON-colonial-and-postcolonial-state:
+    canonical_zh: "殖民国家与后殖民依附国家"
+    en: "Colonial and Postcolonial State"
+    aliases: ["殖民国家", "后殖民国家", "过分发达的国家机器", "依附国家", "Postcolonial State", "Overdeveloped State"]
+
+  CON-constitutionalism-and-rule-of-law:
+    canonical_zh: "宪政与法治国家"
+    en: "Constitutionalism and Rule of Law vs. Rule by Law"
+    aliases: ["宪政", "依法治国", "以法治国", "Rule of Law", "Rule by Law", "Constitutionalism"]
+
+  CON-corporatism-and-state-society-mediation:
+    canonical_zh: "法团主义与国家—社会中介"
+    en: "Corporatism and State-Society Intermediation"
+    aliases: ["法团主义", "社会法团主义与国家法团主义", "挪用性代表", "福利主义吸纳", "Corporatism", "State-Society Mediation"]
+
+  CON-corruption-rent-seeking-and-anticorruption:
+    canonical_zh: "官僚腐败、寻租与反腐败政治"
+    en: "Bureaucratic Corruption, Rent-Seeking, and Anti-Corruption Politics"
+    aliases: ["腐败与寻租", "庇护—侍从网络", "选择性反腐", "Access Money", "Rent-Seeking", "Clientelism"]
+
+  CON-digital-state-and-surveillance:
+    canonical_zh: "数字国家与算法治理"
+    en: "Digital State, Algorithmic Governance, and Surveillance"
+    aliases: ["数字国家", "算法治理", "电子政务", "超清晰化", "Digital State", "Algorithmic Governance"]
+
+  CON-emergency-state-and-crisis-governance:
+    canonical_zh: "紧急状态与危机治理"
+    en: "State of Emergency and Crisis Governance"
+    aliases: ["例外状态", "战时体制", "应急专班", "能源与疫情缓冲", "State of Emergency", "State of Exception"]
+
+  CON-empire-and-frontier-governance:
+    canonical_zh: "帝国体制与边疆治理"
+    en: "Empire, Tribute, and Frontier Governance"
+    aliases: ["帝国差异统治", "羁縻与朝贡", "边疆军事族群", "Empires", "Politics of Difference"]
+
+  CON-judiciary-and-prosecution:
+    canonical_zh: "司法与检察体系"
+    en: "Judiciary, Courts, and Prosecution System"
+    aliases: ["法院与检察院", "司法独立与依附", "司法审查", "Judiciary", "Courts", "Procuracy"]
+
+  CON-land-regime-and-resource-rent:
+    canonical_zh: "土地制度与自然资源租金"
+    en: "Land Regime and Natural Resource Rent"
+    aliases: ["土地财政", "土地产权制度", "食利国家", "资源诅咒", "Land Regime", "Rentier State"]
+
+  CON-monetary-sovereignty-and-central-bank:
+    canonical_zh: "货币主权与中央银行"
+    en: "Monetary Sovereignty and Central Banking"
+    aliases: ["货币主权", "中央银行", "国定货币", "MMT与央行独立性", "Monetary Sovereignty", "Central Bank"]
+
+  CON-nationalism-and-state-identity:
+    canonical_zh: "民族主义与国家认同建构"
+    en: "Nationalism and Official State Identity"
+    aliases: ["民族主义", "官方民族主义", "想象的共同体", "公民与族群民族主义", "Nationalism"]
+
+  CON-regulatory-state-and-antitrust:
+    canonical_zh: "规制国家与产业准入"
+    en: "Regulatory State, Standards Governance, and Antitrust"
+    aliases: ["规制型国家", "监管俘获", "国家标准", "反垄断", "Regulatory State", "Regulatory Capture"]
+
+  CON-revolution-and-state-reconstruction:
+    canonical_zh: "革命与国家机器重构"
+    en: "Revolution and State Reconstruction"
+    aliases: ["社会革命", "双重政权", "士兵革命", "托克维尔悖论", "Revolution", "State Reconstruction"]
+
+  CON-sovereignty-and-interstate-system:
+    canonical_zh: "主权与国家间体系"
+    en: "Sovereignty and Interstate System"
+    aliases: ["国家主权", "威斯特伐利亚主权", "国家间体系", "世界体系层级", "Sovereignty", "Interstate System"]
+
+  CON-state-breakdown-and-collapse:
+    canonical_zh: "国家崩溃与失败国家"
+    en: "State Breakdown, Collapse, and Failed States"
+    aliases: ["国家能力崩溃", "帝国解体", "失败国家", "State Collapse", "State Failure"]
+
+  CON-state-secrecy-and-intelligence:
+    canonical_zh: "国家保密、情报与信息机制"
+    en: "State Secrecy, Classification, and Intelligence Apparatus"
+    aliases: ["国家机密", "信息治理", "情报机关", "不公开裁决", "State Secrecy", "Intelligence"]
+
+  CON-symbolic-power-and-state-rituals:
+    canonical_zh: "国家象征权力与公共礼仪"
+    en: "Symbolic Power, State Rituals, and Public Memory"
+    aliases: ["合法象征暴力", "官方分类权", "国家礼仪", "公共记忆政治", "Symbolic Power", "State Rituals"]
+
+  CON-technocracy-and-expert-rule:
+    canonical_zh: "技术官僚体制与专家治理"
+    en: "Technocracy and Epistemic Governance"
+    aliases: ["技术官僚", "专家治国", "反政治机器", "科学决策", "Technocracy", "Anti-Politics Machine"]
+
+  CON-welfare-state-and-social-reproduction:
+    canonical_zh: "福利国家与社会再生产体制"
+    en: "Welfare State and Social Reproduction Regime"
+    aliases: ["福利国家", "社会再生产", "去商品化", "社会保障体制", "Welfare State", "Social Reproduction"]

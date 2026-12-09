@@ -28,7 +28,13 @@
     { "id": "B1-FM-07", "card_id": "POL-tax-sharing-reform-1994", "split": "dev" },
     { "id": "B1-FM-08", "card_id": "CAS-paris-commune-1871", "split": "holdout" },
     { "id": "B1-FM-09", "card_id": "CON-street-level-bureaucracy", "split": "holdout" },
-    { "id": "B1-FM-10", "card_id": "CAS-grid-and-hotline-grassroots-governance", "split": "holdout" }
+    { "id": "B1-FM-10", "card_id": "CAS-grid-and-hotline-grassroots-governance", "split": "holdout" },
+    { "id": "B1-FM-11", "card_id": "CON-sovereignty-and-interstate-system", "split": "dev" },
+    { "id": "B1-FM-12", "card_id": "CON-constitutionalism-and-rule-of-law", "split": "dev" },
+    { "id": "B1-FM-13", "card_id": "CON-monetary-sovereignty-and-central-bank", "split": "dev" },
+    { "id": "B1-FM-14", "card_id": "CON-welfare-state-and-social-reproduction", "split": "dev" },
+    { "id": "B1-FM-15", "card_id": "CON-digital-state-and-surveillance", "split": "holdout" },
+    { "id": "B1-FM-16", "card_id": "CON-empire-and-frontier-governance", "split": "holdout" }
   ],
   "multi_period_edge_canaries": [],
   "calendar_regression_vectors": []

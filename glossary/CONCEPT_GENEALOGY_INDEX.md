@@ -4,7 +4,7 @@
 
 ---
 
-## 一、核心概念对照总表（16 大支柱全覆盖）
+## 一、核心概念对照总表（36 大支柱全覆盖）
 
 | # | 原语 / 外文术语 | 中文标准译名 | 对应 `CON-*` / 关联卡 | 核心争鸣接口 (`DEB-*`) |
 | :-: | :--- | :--- | :--- | :--- |
@@ -24,6 +24,26 @@
 | 14 | Party-State System / Leninist & Quasi-Leninist Party-State | 党国体制 / 列宁主义党国 | `CON-party-state-system`, `INS-party-state-nomenklatura-and-committees` | `DEB-party-state-vs-fascism-and-transformation` |
 | 15 | Street-Level Bureaucracy / Discretion | 街头官僚 / 一线自由裁量 | `CON-street-level-bureaucracy`, `THE-lipsky-street-level-bureaucracy` | `DEB-grassroots-state-penetration-vs-autonomy` |
 | 16 | Grassroots Governance / Responsive Authoritarianism | 基层治理 / 回应型行政 / 网格化 | `CON-grassroots-governance`, `CAS-grid-and-hotline-grassroots-governance` | `DEB-grassroots-state-penetration-vs-autonomy` |
+| 17 | Sovereignty / Interstate System / Organized Hypocrisy | 主权与国家间体系 / 有组织的伪善 | `CON-sovereignty-and-interstate-system` | `DEB-sovereignty-empire-and-postcolonial-state` |
+| 18 | Constitutionalism / Rule of Law vs. Rule by Law | 宪政限权 / 依法治国 vs 以法治国 | `CON-constitutionalism-and-rule-of-law` | `DEB-law-courts-and-state-of-exception` |
+| 19 | Judiciary & Prosecution / Judicial Dependence | 司法与检察体系 / 裁判不公开 | `CON-judiciary-and-prosecution` | `DEB-law-courts-and-state-of-exception` |
+| 20 | Citizenship / *Hukou* / Biopolitics | 公民身份 / 户籍制度 / 生命政治 | `CON-citizenship-hukou-and-demography` | `DEB-digital-state-surveillance-and-biopolitics` |
+| 21 | Monetary Sovereignty / Chartalism / Central Bank Independence | 货币主权 / 国定货币 / 中央银行 | `CON-monetary-sovereignty-and-central-bank` | `DEB-monetary-welfare-land-and-regulation` |
+| 22 | Welfare State / De-commodification / Social Reproduction | 福利国家 / 去商品化 / 社会再生产 | `CON-welfare-state-and-social-reproduction` | `DEB-monetary-welfare-land-and-regulation` |
+| 23 | Regulatory State / Standards / Regulatory Capture | 规制国家 / 国家标准 / 监管俘获 | `CON-regulatory-state-and-antitrust` | `DEB-monetary-welfare-land-and-regulation` |
+| 24 | Land Regime / Land Finance / Rentier State | 土地制度 / 土地财政 / 食利国家 | `CON-land-regime-and-resource-rent` | `DEB-monetary-welfare-land-and-regulation` |
+| 25 | Societal vs. State Corporatism / Appropriated Representation | 法团主义 / 国家—社会中介 / 挪用性代表 | `CON-corporatism-and-state-society-mediation` | `DEB-corporatism-corruption-and-technocracy` |
+| 26 | Access Money / Rent-Seeking / Selective Anti-Corruption | 官僚腐败 / 准入寻租 / 反腐败政治 | `CON-corruption-rent-seeking-and-anticorruption` | `DEB-corporatism-corruption-and-technocracy` |
+| 27 | Digital State / Hyper-Legibility / Algorithmic Governance | 数字国家 / 超清晰化 / 算法治理 | `CON-digital-state-and-surveillance` | `DEB-digital-state-surveillance-and-biopolitics` |
+| 28 | State Secrecy / Classification / Intelligence Dilemma | 国家保密 / 密级体制 / 情报两难 | `CON-state-secrecy-and-intelligence` | `DEB-law-courts-and-state-of-exception` |
+| 29 | State Breakdown / Collapse / "Failed State" Critique | 国家崩溃 / 帝国解体 / “失败国家”批判 | `CON-state-breakdown-and-collapse` | `DEB-state-collapse-revolution-and-reconstruction` |
+| 30 | Social Revolution / Dual Power / Tocqueville Paradox | 社会革命 / 双重政权 / 托克维尔强化悖论 | `CON-revolution-and-state-reconstruction` | `DEB-state-collapse-revolution-and-reconstruction` |
+| 31 | State of Emergency / Exception / Strategic Buffers | 紧急状态 / 例外状态 / 危机缓冲 | `CON-emergency-state-and-crisis-governance` | `DEB-law-courts-and-state-of-exception` |
+| 32 | Nationalism / Print-Capitalism / Official Nationalism | 民族主义 / 想象的共同体 / 官方民族主义 | `CON-nationalism-and-state-identity` | `DEB-sovereignty-empire-and-postcolonial-state` |
+| 33 | Empire / Politics of Difference / Frontier Militias | 帝国体制 / 差异统治 / 边疆治理 | `CON-empire-and-frontier-governance` | `DEB-sovereignty-empire-and-postcolonial-state` |
+| 34 | Colonial & Postcolonial State / Overdeveloped State | 殖民与后殖民国家 / 过分发达机器 | `CON-colonial-and-postcolonial-state` | `DEB-sovereignty-empire-and-postcolonial-state` |
+| 35 | Technocracy / Anti-Politics Machine | 技术官僚体制 / 专家治理 / 反政治机器 | `CON-technocracy-and-expert-rule` | `DEB-corporatism-corruption-and-technocracy` |
+| 36 | Symbolic Violence / Official Classification / Rituals | 国家象征权力 / 合法分类 / 公共礼仪 | `CON-symbolic-power-and-state-rituals` | `DEB-corporatism-corruption-and-technocracy` |
 
 ---
 
@@ -39,6 +59,10 @@
 | **生产政体** (*Production Regime*) | **布洛维（1985）**：生产政治由劳动过程本身 + 国家干预 + 劳动力再生产对雇佣的依赖度共同决定（市场专制型、霸权型、霸权专制型、官僚专制型）。 | **李静君（2007）“双区变奏”**：中国东北铁锈带从社会主义社会契约滑向失范/绝望；华南阳光带围绕地方劳动法与宿舍制度形成法律化、细胞化管控。 | **当代平台与 AI Native**：通过派单拆单、计件波动、监控指标（如工单系统）重组构想—执行分离，将去技能化嵌入数字基础设施。 | **排雷铁律**：不可将“生产政体”缩水为单一工厂老板的管人手段；它必然包含国家劳动立法、社保/户籍/宿舍等外部再生产制度对车间权力的中介。 |
 | **民主制度：程序 vs 实质 & 制度设计** | **熊彼特 / 达尔 / 普热沃斯基**：最低限度程序民主核心在竞争性选举与“可制度化的不确定性”（在任者承认败选并和平交权）。 | **埃伦·伍德“民主反对资本主义”**：指出资本主义的独特性在于经济强制脱离政治场域，故普选权与公民平等可与生产场所专制共存。 | **议会制弹性任期 vs 总统制**：议会制靠解散议会与不信任投票疏解僵局；部分体制标榜“回应型实质民主”（如 12345 热线考核），却排斥授权可替换性与横向自组织。 | **排雷铁律**：不得把民选程序等价于社会平等，也不得把“行政回应效率高”等价于“统治者可被公民通过横向组织替换的民主”。 |
 | **街头官僚 vs 基层治理** | **Lipsky（1980）街头官僚**：一线警员、城管、社工、税务员在政策模糊与资源慢性短缺下，靠自由裁量与“分类筛选（triage）”事实上重塑公共政策。 | **当代网格化与“12345 热线”**：将居民区、市场、工地划为网格并配专职网格员与工单闭环考核，实质是用高频量化KPI收缩还是重组一线裁量空间？ | **国家—社会接口**：项目制、政府购买服务、居/村委会组织法修订与人民调解，既吸纳基层需求又重塑半体制化就业生态。 | **排雷铁律**：切忌将中央条文等同于一线执法现实，亦不可把网格化想象成全能无摩擦的自动化机器——KPI 考核反而催生“形式主义留痕”与选择性应对策略。 |
+| **依法治国 vs 以法治国** (*Rule of Law vs. Rule by Law*) | **宪政限权（Rule of Law）**：行政与最高执政者同样受制于独立司法违宪审查与可预期程序法网，保护基本权利免于专断侵犯。 | **威权以法治国（Rule by Law）**：政权制定海量法典赋能法院裁决商事、民事与低敏行政诉讼，用以监督下级代理寻租、吸引外资与疏导个案矛盾，但豁免最高权力政治决断（Ginsburg & Moustafa 2008）。 | **紧急/例外状态（Schmitt）**：危急时刻行政决断暂停常规程序边界；涉密案件中以“国家秘密”豁免公开庭审与文书披露。 | **排雷铁律**：严禁把威权体制下“高密度立法与商事法院独立”直接等价为宪政限权法治；亦严禁把其司法系统贬为毫无实际监督效能的空白摆设。 |
+| **主权国家 vs 帝国差异统治 vs 后殖民过分发达国家** | **主权民族国家**：假定固定疆域内均质法律公民权及平等国际法权地位（Krasner 指强国实则选择性践踏，系“有组织的伪善”）。 | **帝国差异统治（Burbank & Cooper）**：依靠容许边疆土司/宗教/自治特权与军事族群代理网络实现超大规模低成本治理，非现代民族国家失败雏形。 | **后殖民过分发达国家（Alavi）**：在弱小本土工业资产阶级之上高悬一套殖民遗留的强军警官僚机器，并受跨国债务与援助条件性制约。 | **排雷铁律**：切忌把古代王朝或早期帝国的疆域重组倒读为现代民族主义同化；分析发展中国家困境时，须剔除“文化宿命论”与去历史化的“失败国家”刻板标签。 |
+| **法团主义 vs 挪用性代表 vs 福利主义吸纳** | **社会法团主义（Schmitter）**：基于独立强大工会与行业协会三方平等谈判形成的宏观工资—福利妥协（如北欧模式）。 | **国家法团主义**：国家自上而下许可并垄断单一官方社团，以换取政治顺从和体制内利益协调。 | **挪用性代表与福利主义吸纳**：未经基层会员授权即法定垄断代表权（Friedman 2014）；配合购买服务扶植去政治化社工并清洗独立倡导机构（Howell 2021）。 | **排雷铁律**：切忌把所有存在全国性唯一总工会的体制统称为互惠型“国家法团主义”；须核验基层选举授权链条与是否存在对等阶级妥协交换。 |
+| **数字超清晰化 vs 社会信用误读** | **超清晰化（Hyper-Legibility）**：实名制、金税四期、生物识别与商业平台数据接口大幅提高国家穿透财政与追踪移动轨迹的能力。 | **碎片化真实架构**：中国所谓“社会信用”实际高度分散于司法失信被执行人名单、央行征信及各地方互不联通的奖惩红黑榜，绝非单一集中扣分系统。 | **数字形式主义与数据孤岛**：各条块政务系统互不相通，基层同时背负重复录入台账压力，存在“看得到全量数据却治不好跨部门摩擦”之盲区。 | **排雷铁律**：严禁复述“全能统一实时道德扣分黑镜”的西方通俗媒体误读；评估数字国家效能时须拆解具体部委数据归口与平台外包接口。 |
 
 ---
 

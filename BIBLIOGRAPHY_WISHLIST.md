@@ -77,3 +77,52 @@
 | `W-039` | 折晓叶、陈婴婴（2011）《项目制的分级运作机制和治理逻辑》（《中国社会科学》） & 渠敬东、周飞舟、应星（2009）《从总体支配到技术治理》 | `articles` / `A级` | 基层技术治理、项目制打包抓包与村/居委会政权悬浮及内卷化机制 | 待入库 |
 | `W-040` | 冯仕政（2011）《中国国家运动的形成与变异：基于政体的整体性解释》（《开放时代》） & O'Brien, Kevin & Li, Lianjiang, *Rightful Resistance in Rural China* (2006) | `articles` & `monographs` / `A级` | 运动式治理的政体根源与基层依法抗争/选择性执行生态 | 待入库 |
 | `W-041` | 《中华人民共和国村民委员会组织法》《城市居民委员会组织法》（2025 修订、2026-01 施行）及各地“12345 热线”考核规程 | `primary` / `S级` | 基层群众自治组织的党的领导法制化与回应型行政考核闭环机制原件 | 待入 `primary/` |
+
+
+---
+
+## 六、主权体系、帝国与后殖民国家（Sovereignty, Empires, Postcolonial & Nationalism）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-042` | Wallerstein, Immanuel. *The Modern World-System*, Vols. 1–4 (1974–2011) & *World-Systems Analysis* (2004) | `monographs` / `A级` | 世界体系核心—半外围—外围分工下国家间体系竞争与国家强度分化 | 待入库 |
+| `W-043` | Krasner, Stephen D. *Sovereignty: Organized Hypocrisy* (Princeton UP, 1999) | `monographs` / `A级` | 拆解主权四维度并论证强国选择性违背不干涉原则的历史机制 | 待入库 |
+| `W-044` | Burbank, Jane & Cooper, Frederick. *Empires in World History: Power and the Politics of Difference* (Princeton UP, 2010) | `monographs` / `A级` | 罗马、中华、奥斯曼与欧亚近代殖民帝国的“差异统治”剧目比较 | 待入库 |
+| `W-045` | Alavi, Hamza. "The State in Post-Colonial Societies: Pakistan and Bangladesh" (*NLR*, 1972) & Mamdani, Mahmood, *Citizen and Subject* (1996) | `articles` & `monographs` / `A级` | 后殖民“过分发达的国家机器”及殖民二元市民—臣民法制遗产 | 待入库 |
+| `W-046` | Anderson, Benedict. *Imagined Communities* (1983/1991) & Gellner, Ernest, *Nations and Nationalism* (1983) | `monographs` / `A级` | 印刷资本主义、行政朝圣、标准教育与“官方民族主义”国家建构 | 待入库 |
+
+---
+
+## 七、宪政法治、司法、保密与例外状态（Law, Courts, Secrecy & Emergency）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-047` | Ginsburg, Tom & Moustafa, Tamir (eds.). *Rule by Law: The Politics of Courts in Authoritarian Regimes* (Cambridge UP, 2008) | `monographs` / `A级` | 威权体制中法院监督地方代理、护持财产权与转嫁争议的以法治国逻辑 | 待入库 |
+| `W-048` | Schmitt, Carl. *Political Theology* (1922) & Agamben, Giorgio, *State of Exception* (2005) | `monographs` / `A级` | 主权决断与非常态危机下“例外状态常态化”公法哲学争鸣坐标 | 待入库 |
+
+---
+
+## 八、货币主权、福利国家、规制国家与土地租金（Money, Welfare, Regulation & Rent）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-049` | Knapp, Georg Friedrich. *The State Theory of Money* (1924) & Wray, L. Randall, *Modern Money Theory* (2015) & 央行独立性批判文献 | `monographs` / `A级` | 国定货币“税收驱动货币”渊源、央行独立性分配政治与货币等级 | 待入库 |
+| `W-050` | Esping-Andersen, Gøsta. *The Three Worlds of Welfare Capitalism* (Princeton UP, 1990) | `monographs` / `A级` | 福利体制去商品化与社会分层化三分比较框架 | 待入库 |
+| `W-051` | Majone, Giandomenico. "The Rise of the Regulatory State in Europe" (*W. Eur. Pol.*, 1994) & Stigler, George, "The Theory of Economic Regulation" (1971) | `articles` / `A级` | 规制型国家替代直接经营、标准治理与企业监管俘获经典模型 | 待入库 |
+| `W-052` | Ross, Michael L. *The Oil Curse* (Princeton UP, 2012) & Beblawi & Luciani (eds.), *The Rentier State* (1987) | `monographs` / `A级` | 自然资源租金、食利国家税收问责脱钩与比较土地产权文献 | 待入库 |
+
+---
+
+## 九、法团主义、腐败、数字生命政治与象征权力（Corporatism, Corruption, Digital & Symbolic）
+
+| 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
+| :--- | :--- | :---: | :--- | :--- |
+| `W-053` | Schmitter, Philippe C. "Still the Century of Corporatism?" (*Review of Politics*, 1974) | `articles` / `A级` | 社会法团主义 vs 国家法团主义经典概念界分 | 待入库 |
+| `W-054` | Ang, Yuen Yuen. *China's Gilded Age: The Paradox of Economic Boom and Vast Corruption* (Cambridge UP, 2020) | `monographs` / `A级` | 腐败四分类型学（特权准入钱 vs 掠夺勒索）与反腐懒政张力实证 | 待入库 |
+| `W-055` | Ferguson, James. *The Anti-Politics Machine* (Cambridge UP, 1990) | `monographs` / `A级` | 技术官僚发展项目如何“去政治化”分配冲突并扩张官僚触角 | 待入库 |
+| `W-056` | Bourdieu, Pierre. *On the State: Lectures at the Collège de France, 1989–1992* (Polity, 2014) | `monographs` / `A级` | 国家作为合法物理与象征暴力垄断者、官僚场域与官方分类命名权 | 待入库 |
+| `W-057` | Foucault, Michel. *Security, Territory, Population* (2007) & *The Birth of Biopolitics* (2008) | `monographs` / `A级` | 现代国家治理术（governmentality）、人口生命政治与市场化理性 | 待入库 |
+| `W-058` | 当代数字国家与社会信用祛魅实证文献（如 Jeremy Daum 法律分析与平台基础设施治理研究） | `articles` / `A–B级` | 拆解“社会信用黑镜误读”，实证追踪政务数据孤岛与商业平台接口 | 待入库 |
+| `W-059` | Marshall, T. H. *Citizenship and Social Class* (1950) & 《中华人民共和国户口登记条例》（1958）及户籍改革研究 | `monographs` & `primary` / `A–S级` | 公民三权演进与城乡身份—福利二元户籍制度比较 | 待入库 |
+| `W-060` | 国家保密法制与情报分析失真研究（如《保守国家秘密法》及跨国情报两难文献） | `primary` & `articles` / `S–A级` | 核对涉密定级边界与高层信息盲区治理代价 | 待入库 |
+| `W-061` | 危机应急体制与国家能源/粮食储备缓冲专题资料（战时专班、防疫动员与 2026 霍尔木兹油运缓冲分析） | `articles` / `A–B级` | 对勘非常态专班指挥部机制与战略物资库存弹性 | 待入库 |

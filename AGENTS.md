@@ -1,6 +1,6 @@
 # 国家研究知识库（前现代–2026）交互总则、编排总纲与工作区规范
 
-本工作区是一个基于 [`framework/`](./framework/README.md)（Scholar KB Framework）构建的**国家理论、历史社会学、财政社会学与比较政治研究多层级知识库**，覆盖研究范围：**前现代–2026**。核心主题贯穿：国家形成、现代国家、财税体制、央地关系、国有经济、宏观调控、生产政体、国家诸部门、意识形态部门、暴力机关、独裁政体、民主制度、选举政治、党国体制、街头官僚与基层治理。
+本工作区是一个基于 [`framework/`](./framework/README.md)（Scholar KB Framework）构建的**国家理论、历史社会学、财政社会学与比较政治研究多层级知识库**，覆盖研究范围：**前现代–2026**。核心主题贯穿 36 个支柱维度：基础 16 轴（国家形成、现代国家、财税体制、央地关系、国有经济、宏观调控、生产政体、国家诸部门、意识形态部门、暴力机关、独裁政体、民主制度、选举政治、党国体制、街头官僚、基层治理）及扩展 20 维（主权体系、宪政法治、司法检察、公民户籍、货币主权与央行、福利国家、规制国家、土地与资源租金、法团主义、腐败与反腐、数字算法治理、国家保密情报、国家崩溃、革命重构、紧急状态、民族主义、帝国与边疆、殖民与后殖民国家、技术官僚、象征权力与公共礼仪）。
 
 > 通用架构、模板与评测方法论详参：[`framework/docs/ARCHITECTURE.md`](./framework/docs/ARCHITECTURE.md)、[`framework/docs/DUAL_MODE_PROTOCOL.md`](./framework/docs/DUAL_MODE_PROTOCOL.md)、[`framework/docs/TEMPLATES.md`](./framework/docs/TEMPLATES.md)。本项目领域参数由 [`kb_config.yaml`](./kb_config.yaml) 声明。
 
