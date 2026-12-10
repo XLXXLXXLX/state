@@ -1,9 +1,9 @@
 {
   "tag": "v3_wave1_monographs",
-  "timestamp": "2026-12-10T22:29:04+08:00",
+  "timestamp": "2026-12-10T22:29:18+08:00",
   "split": "all",
-  "git_head": "5537ffb",
-  "git_dirty_files": 77,
+  "git_head": "ab7b784",
+  "git_dirty_files": 0,
   "overall_passed": true,
   "suites": {
     "B1": {
@@ -188,7 +188,7 @@
         "chapter_hit_at_3": 1.0,
         "chapter_hit_at_5": 1.0,
         "chapter_mrr": 1.0,
-        "median_query_ms": 16.4,
+        "median_query_ms": 16.44,
         "empty_scan_books_detected": 0,
         "empty_scan_quarantine_rate": 1.0,
         "quarantine_canary_pass_rate": 1.0
