@@ -22,4 +22,4 @@ updated_at: "2026-12-10"
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **学术史脉络**：1856 年托克维尔即敏锐洞察法国大革命“看似摧毁旧制度却继承并极端强化了中央集权”；1871–1917 年马恩列针对性提出“打碎”与“半国家消亡”替代路线；1979 年斯科克波奠基社会革命“先崩溃—后强建”比较模型；2022 年列维茨基与韦进一步证明革命建政赋予了党国无与伦比的凝聚韧性。
-2. **已入库精读与待检验材料**：Skocpol (1979) `W-003` 及马克思（1871）、列宁（1917）经典章节已精读入库（`CLM-skocpol-1979-*`、`CLM-marx-1871-*`、`CLM-lenin-1917-*`）；待检验 Levitsky & Way (2022) `W-031`、跨国基层士兵倒戈与东汉—西罗马帝国崩溃比较档案。
+2. **已入库精读与待检验材料**：Skocpol (1979) `W-003` 及马克思（1871）、列宁（1917）经典章节已精读入库（`CLM-skocpol-1979-state-autonomy-and-breakdown`, `CLM-skocpol-1979-revolutionary-state-building`、`CLM-marx-1871-centralized-state-machinery-smash`、`CLM-lenin-1917-special-bodies-of-armed-men`）；待检验 Levitsky & Way (2022) `W-031`、跨国基层士兵倒戈与东汉—西罗马帝国崩溃比较档案。

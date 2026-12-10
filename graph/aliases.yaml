@@ -326,3 +326,23 @@ entities:
     canonical_zh: "2008 年某市环保“十一五”中期考核与地方共谋/拼凑应对周期"
     en: "2008 Environmental 11th Five-Year Midterm Assessment and Local Collusion Cycle"
     aliases: ["2008环保十一五中期考核", "地方政府间共谋与拼凑应对", "环保局减排田野周期"]
+
+  EVT-1984-cadre-one-level-down-reform:
+    canonical_zh: "1984 年中共干部管理体制“下管一级”改革"
+    en: "1984 CCP Cadre Management Reform (\"One Level Down\" Principle)"
+    aliases: ["1984下管一级改革", "干部管理权限下放", "One-Level-Down Nomenklatura"]
+
+  EVT-2002-03-liaoyang-rustbelt-labor-protests:
+    canonical_zh: "2002 年 3 月辽宁辽阳铁合金厂等东北国企工人跨厂抗争"
+    en: "March 2002 Liaoyang Rustbelt State-Worker Protests"
+    aliases: ["2002辽阳铁合金厂抗争", "辽铁工人维权事件", "东北铁锈带跨厂工潮"]
+
+  EVT-2005-petition-regulation-revision:
+    canonical_zh: "2005 年国务院修订实施新《信访条例》"
+    en: "2005 Revision of China's State Council Regulation on Letters and Visits"
+    aliases: ["2005信访条例修订", "新信访条例施行", "2005-05-01信访条例生效"]
+
+  EVT-2014-judicial-provincial-recentralization:
+    canonical_zh: "2014–2016 年中国司法“人财物省级统管”与去地方化改革"
+    en: "2014–2016 Judicial Provincial Recentralization Reform in China"
+    aliases: ["四中全会司法改革", "地方法院人财物省级统管", "法官员额制与巡回法庭改革"]

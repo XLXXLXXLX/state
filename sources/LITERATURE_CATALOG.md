@@ -16,7 +16,7 @@
 
 ---
 
-## 二、已入库拆解之专著清单 (`sources/monographs/`, 共 17 册)
+## 二、已入库拆解之专著与长文清单（共 30 册/篇：专著 29 册 + 期刊长文 1 篇）
 
 > 均经 `extract_book.py` 规整并确认 `needs_ocr: false`，统一纳入 `sources/inbox_inventory.jsonl` 登记追踪；章节正文按 `.gitignore` 规则仅存本地工作区，目录索引 `toc.md` 与 `manifest.yaml` 纳入 Git 追踪。
 
@@ -39,9 +39,22 @@
 | `anderson_1991_imagined_communities` | Benedict Anderson, *Imagined Communities* (1991/2006) | 23 | 579,640 | `false` | 印刷资本主义、官方民族主义与人口普查/地图/博物馆 |
 | `esping_andersen_1990_three_worlds` | Gøsta Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990) | 17 | 625,720 | `false` | 福利国家去商品化、社会分层与三大福利体制 |
 | `bourdieu_2014_on_the_state` | Pierre Bourdieu, *On the State* (2014) | 24 | 1,381,104 | `false` | 国家作为合法物理与象征暴力垄断者及官方分类权 |
+| `landry_2008_decentralized_authoritarianism` | Pierre F. Landry, *Decentralized Authoritarianism in China* (2008) | 21 | 646,981 | `false` | 地区分权威权制、党管干部控制地方精英实证 |
+| `lee_2007_against_the_law` | Ching Kwan Lee, *Against the Law: Labor Protests in China's Rustbelt and Sunbelt* (2007) | 19 | 877,957 | `false` | 去中心化法制威权主义、东北铁锈带 vs 珠三角生产政体 |
+| `obrien_li_2006_rightful_resistance` | Kevin J. O'Brien & Lianjiang Li, *Rightful Resistance in Rural China* (2006) | 20 | 488,569 | `false` | 农村依法抗争、央地缝隙与政策选择性执行 |
+| `rithmire_2015_land_bargains` | Meg E. Rithmire, *Land Bargains and Chinese Capitalism* (2015) | 15 | 649,200 | `false` | 城市土地财政谈判、产权政治与东北城市比较 |
+| `naughton_tsai_2015_state_capitalism` | Barry Naughton & Kellee S. Tsai (eds.), *State Capitalism, Institutional Adaptation, and the Chinese Miracle* (2015) | 24 | 768,703 | `false` | 国家资本主义分层构型、国资委与党政体制调适 |
+| `ng_he_2017_embedded_courts` | Kwai Hang Ng & Xin He, *Embedded Courts: Judicial Decision-Making in China* (2017) | 11 | 781,873 | `false` | 中国基层法院四重嵌入性与行政化审判逻辑 |
+| `ong_2022_outsourcing_repression` | Lynette H. Ong, *Outsourcing Repression: Everyday State Power in Contemporary China* (2022) | 22 | 652,176 | `false` | 日常镇压外包、非国家强力代理与拆迁维稳控制 |
+| `ang_2016_how_china_escaped` | Yuen Yuen Ang, *How China Escaped the Poverty Trap* (2016) | 20 | 814,918 | `false` | 协同演化发展、定向即兴发挥与改革期地方试错机制 |
+| `dickson_2021_party_and_people` | Bruce J. Dickson, *The Party and the People: Chinese Politics in the 21st Century* (2021) | 16 | 743,102 | `false` | 21 世纪党国社会契约、协商适应与控制边界 |
+| `tsai_2007_accountability_without_democracy` | Lily L. Tsai, *Accountability Without Democracy* (2007) | 24 | 891,257 | `false` | 无选举问责、乡村团结群体与基层公共品供给 |
+| `wang_2015_tying_autocrats_hands` | Yuhua Wang, *Tying the Autocrat's Hands* (2015) | 22 | 510,457 | `false` | 外资—官僚联盟推动部分法治化与“自我绑手”逻辑 |
+| `ginsburg_moustafa_2008_rule_by_law` | Tom Ginsburg & Tamir Moustafa (eds.), *Rule by Law* (2008) | 22 | 1,048,499 | `false` | 威权政体中法院的多重功能与以法治国比较政治 |
+| `xu_2011_fundamental_institutions_china` | Chenggang Xu, "The Fundamental Institutions of China's Reforms and Development", *JEL* (2011) | 13 | 560,241 | `false` | 地区分权威权制（RDA）理论综合与改革制度基石（`sources/articles/`） |
 
 ---
 
 ## 三、待投入 `inbox/` 拆解的其余队列
 
-详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-061`）。
+详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-071`）。

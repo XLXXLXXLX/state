@@ -44,12 +44,12 @@
 | `W-020` | Martin, Isaac William, Mehrotra, Ajay K. & Prasad, Monica (eds.). *The New Fiscal Sociology* (Cambridge UP, 2009) & Schumpeter, J., "The Crisis of the Tax State" (1918) | `monographs` / `A级` | 新财政社会学：领地国家向租税国家转型、税收制度塑造社会契约与国家能力 | 待入库 |
 | `W-021` | 周飞舟（2012）《以利为利：财政关系与地方政府行为》（上海三联） & Wong, Christine / Bird, Richard（2008）相关财政专章 | `monographs` / `A级` | 1994 分税制、土地财政、项目制与“以地生财—城投债务”机制实证 | 周飞舟（2012）已入库 (`zhou_feizhou_2012_yi_li_wei_li`) |
 | `W-022` | 周雪光（2017）《中国国家治理的制度逻辑》（生活·读书·新知三联书店） | `monographs` / `A级` | 一统体制与有效治理矛盾、基层政府共谋、运动式治理与权威体制演化 | 已入库并精读 (`zhou_xueguang_2017_institutional_logic`) |
-| `W-023` | 周黎安（2014/2017）《转型中的地方政府：官员激励与治理》 & 曹正汉（2011）《中国上下分治的治理体制及其稳定机制》（《社会学研究》） | `monographs` & `articles` / `A级` | 行政发包制、政治锦标赛与“中央决策—地方执行与担责”上下分治机制 | 周黎安（2017）已入库 (`zhou_lian_2017_local_governments`) |
-| `W-024` | Xu, Chenggang (许成钢). "The Fundamental Institutions of China's Reforms and Development", *JEL* 49(4) (2011) | `articles` / `A级` | 地区分权威权制（RDA）理论化与地方试验激励 | 待入库 |
+| `W-023` | 周黎安（2014/2017）《转型中的地方政府：官员激励与治理》 & 曹正汉（2011）《中国上下分治的治理体制及其稳定机制》（《社会学研究》） | `monographs` & `articles` / `A级` | 行政发包制、政治锦标赛与“中央决策—地方执行与担责”上下分治机制 | 周黎安（2017）已入库并精读 (`zhou_lian_2017_local_governments`) |
+| `W-024` | Xu, Chenggang (许成钢). "The Fundamental Institutions of China's Reforms and Development", *JEL* 49(4) (2011) | `articles` / `A级` | 地区分权威权制（RDA）理论化与地方试验激励 | 已入库 (`xu_2011_fundamental_institutions_china`) |
 | `W-025` | Kornai, János. *Economics of Shortage* (1980) & *The Socialist System* (1992) & "The Soft Budget Constraint", *Kyklos* (1986) | `monographs` & `articles` / `A级` | 预算软约束、短缺经济学与公有制父爱主义；与 Mandel (1986) 官僚匮乏论对勘 | 待入库 |
 | `W-026` | Johnson, Chalmers. *MITI and the Japanese Miracle* (Stanford UP, 1982) & Evans, Peter B., *Embedded Autonomy* (Princeton UP, 1995) & Wade, Robert, *Governing the Market* (1990) | `monographs` / `A级` | 东亚发展型国家（developmental state）、自主嵌入性与产业政策调控边界 | 待入库 |
 | `W-027` | Godley, Wynne & Lavoie, Marc. *Monetary Economics* (Palgrave, 2007) & Shaikh, Anwar, *Capitalism: Competition, Conflict, Crises* (Oxford UP, 2016) | `monographs` / `A级` | 异端宏观政治经济学：存量流量一致（SFC）部门平衡、国家财政与真实竞争 | 待入库 |
-| `W-028` | Burawoy, Michael. *The Politics of Production: Factory Regimes under Capitalism and Socialism* (Verso, 1985) & Lee, Ching Kwan, *Against the Law* (2007) | `monographs` / `A级` | 生产政体理论基石：市场专制、霸权体制、官僚专制与国家社会再生产中介 | 待入库 |
+| `W-028` | Burawoy, Michael. *The Politics of Production: Factory Regimes under Capitalism and Socialism* (Verso, 1985) & Lee, Ching Kwan, *Against the Law* (2007) | `monographs` / `A级` | 生产政体理论基石：市场专制、霸权体制、官僚专制与国家社会再生产中介 | Lee (2007) 已入库 (`lee_2007_against_the_law`)；Burawoy 待入库 |
 
 ---
 
@@ -75,7 +75,7 @@
 | `W-037` | Lipsky, Michael. *Street-Level Bureaucracy: Dilemmas of the Individual in Public Services* (1980; 30th anniv. ed. Russell Sage, 2010) | `monographs` / `A级` | 街头官僚奠基经典：自由裁量权、资源慢性短缺下的分类筛选与政策再造 | 已入库 (`lipsky_1980_street_level_bureaucracy`) |
 | `W-038` | Zacka, Bernardo. *When the State Meets the Street: Public Service and Moral Agency* (Harvard UP, 2017) | `monographs` / `A级` | 街头官僚道德能动性与冷漠/执法者/照护者三种病理化倾向 | 待入库 |
 | `W-039` | 折晓叶、陈婴婴（2011）《项目制的分级运作机制和治理逻辑》（《中国社会科学》） & 渠敬东、周飞舟、应星（2009）《从总体支配到技术治理》 | `articles` / `A级` | 基层技术治理、项目制打包抓包与村/居委会政权悬浮及内卷化机制 | 待入库 |
-| `W-040` | 冯仕政（2011）《中国国家运动的形成与变异：基于政体的整体性解释》（《开放时代》） & O'Brien, Kevin & Li, Lianjiang, *Rightful Resistance in Rural China* (2006) | `articles` & `monographs` / `A级` | 运动式治理的政体根源与基层依法抗争/选择性执行生态 | 待入库 |
+| `W-040` | 冯仕政（2011）《中国国家运动的形成与变异：基于政体的整体性解释》（《开放时代》） & O'Brien, Kevin & Li, Lianjiang, *Rightful Resistance in Rural China* (2006) | `articles` & `monographs` / `A级` | 运动式治理的政体根源与基层依法抗争/选择性执行生态 | O'Brien & Li (2006) 已入库 (`obrien_li_2006_rightful_resistance`)；冯仕政待入库 |
 | `W-041` | 《中华人民共和国村民委员会组织法》《城市居民委员会组织法》（2025 修订、2026-01 施行）及各地“12345 热线”考核规程 | `primary` / `S级` | 基层群众自治组织的党的领导法制化与回应型行政考核闭环机制原件 | 待入 `primary/` |
 
 
@@ -97,7 +97,7 @@
 
 | 编号 | 著者与题名 | 类别 / 信源级 | 核心专题与用途 | 状态 |
 | :--- | :--- | :---: | :--- | :--- |
-| `W-047` | Ginsburg, Tom & Moustafa, Tamir (eds.). *Rule by Law: The Politics of Courts in Authoritarian Regimes* (Cambridge UP, 2008) | `monographs` / `A级` | 威权体制中法院监督地方代理、护持财产权与转嫁争议的以法治国逻辑 | 待入库 |
+| `W-047` | Ginsburg, Tom & Moustafa, Tamir (eds.). *Rule by Law: The Politics of Courts in Authoritarian Regimes* (Cambridge UP, 2008) | `monographs` / `A级` | 威权体制中法院监督地方代理、护持财产权与转嫁争议的以法治国逻辑 | 已入库 (`ginsburg_moustafa_2008_rule_by_law`) |
 | `W-048` | Schmitt, Carl. *Political Theology* (1922) & Agamben, Giorgio, *State of Exception* (2005) | `monographs` / `A级` | 主权决断与非常态危机下“例外状态常态化”公法哲学争鸣坐标 | 待入库 |
 
 ---
@@ -127,3 +127,12 @@
 | `W-060` | 国家保密法制与情报分析失真研究（如《保守国家秘密法》及跨国情报两难文献） | `primary` & `articles` / `S–A级` | 核对涉密定级边界与高层信息盲区治理代价 | 待入库 |
 | `W-061` | 危机应急体制与国家能源/粮食储备缓冲专题资料（战时专班、防疫动员与 2026 霍尔木兹油运缓冲分析） | `articles` / `A–B级` | 对勘非常态专班指挥部机制与战略物资库存弹性 | 待入库 |
 | `W-062` | Easter, Gerald M. *Capital, Coercion, and Postcommunist States* (Cornell UP, 2012) | `monographs` / `A级` | 俄罗斯与波兰后共产主义财政税制重构、强制征税 vs 契约征税比较 | 已入库 (`easter_2012_capital_coercion_postcommunist`) |
+| `W-063` | Landry, Pierre F. *Decentralized Authoritarianism in China* (Cambridge UP, 2008) | `monographs` / `A级` | 改革期中共党管干部人事控制、地方分权与威权韧性计量检验 | 已入库 (`landry_2008_decentralized_authoritarianism`) |
+| `W-064` | Rithmire, Meg E. *Land Bargains and Chinese Capitalism* (Cambridge UP, 2015) | `monographs` / `A级` | 城市土地国控垄断、地方土地财政谈判与政商产权比较政治 | 已入库 (`rithmire_2015_land_bargains`) |
+| `W-065` | Naughton, Barry & Tsai, Kellee S. (eds.). *State Capitalism, Institutional Adaptation, and the Chinese Miracle* (Cambridge UP, 2015) | `monographs` / `A级` | 中国分层国家资本主义、国资委央企治理与宏观体制适应 | 已入库 (`naughton_tsai_2015_state_capitalism`) |
+| `W-066` | Ng, Kwai Hang & He, Xin. *Embedded Courts: Judicial Decision-Making in China* (Cambridge UP, 2017) | `monographs` / `A级` | 基层法院行政/政治/社会/经济四重嵌入性与判决决策机制 | 已入库 (`ng_he_2017_embedded_courts`) |
+| `W-067` | Ong, Lynette H. *Outsourcing Repression: Everyday State Power in Contemporary China* (Oxford UP, 2022) | `monographs` / `A级` | 日常镇压外包、灰黑代理人动员与拆迁/维稳强力治理边界 | 已入库 (`ong_2022_outsourcing_repression`) |
+| `W-068` | Ang, Yuen Yuen. *How China Escaped the Poverty Trap* (Cornell UP, 2016) | `monographs` / `A级` | 改革期国家与市场协同演化、“定向即兴发挥”与地方发展动员 | 已入库 (`ang_2016_how_china_escaped`) |
+| `W-069` | Dickson, Bruce J. *The Party and the People: Chinese Politics in the 21st Century* (Princeton UP, 2021) | `monographs` / `A级` | 21 世纪中共回应性适应、组织渗入与社会契约张力 | 已入库 (`dickson_2021_party_and_people`) |
+| `W-070` | Tsai, Lily L. *Accountability Without Democracy: Solidary Groups and Public Goods Provision in Rural China* (Cambridge UP, 2007) | `monographs` / `A级` | 宗族/寺庙等包含性团结群体约束基层干部的非民主道德问责 | 已入库 (`tsai_2007_accountability_without_democracy`) |
+| `W-071` | Wang, Yuhua. *Tying the Autocrat's Hands: The Rise of the Rule of Law in China* (Cambridge UP, 2015) | `monographs` / `A级` | 境外投资联盟、地方司法投入激励与“部分法治”兴起逻辑 | 已入库 (`wang_2015_tying_autocrats_hands`) |

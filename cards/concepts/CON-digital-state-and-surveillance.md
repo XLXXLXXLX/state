@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["ideology-hegemony-discourse", "weberian-institutional", "grassroots-ethnography"]
 perspectives_missing: ["quantitative-empirical"]
 related_debates: ["DEB-digital-state-surveillance-and-biopolitics", "DEB-grassroots-state-penetration-vs-autonomy"]
-updated_at: "2026-12-09"
+updated_at: "2026-12-10"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -21,23 +21,27 @@ updated_at: "2026-12-09"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **“超清晰化”与公私平台耦合**：斯科特笔下耗时数十年的纸质地籍与户籍统计，正演化为金税四期实时比对、健康码/行程码、天网生物识别与“政务云”；尤为关键的是，国家基础设施高度依托私营或混合平台（实名手机、移动支付、地图与派单工单系统）完成位置与行为数据采集，令商业巨头具有准国家基础设施属性。
-- **社会信用体系的真实碎片化与数字孤岛**：严肃实证驳斥西方通俗媒体虚构的“全国统一公民道德分自动扣分”图景，揭示其实际是司法失信被执行人黑名单、金融征信与地方互不联通的激励红黑榜拼接，充满部门数据壁垒与形式主义打卡应付。
+- **“超清晰化”监管穿透与电子财政收编**：延续斯科特笔下地籍户籍清晰化谱系（`CLM-scott-1998-legibility-and-cadastral-mapping`），中国依托卫星 GPS 与城市网络监控监管“18 亿亩耕地红线”（“天上 GPS、市里网上跑、县里地上跑”，`CLM-ang-2016-directed-improvisation`），并借国库集中收付与《非税收入一般缴款书》电子票款分离压降基层现金“坐收坐支”（`CLM-ang-2016-directed-improvisation`）。在治安与社会面，迪克森（2021）追踪新疆一体化联合作战平台（IJOP）、人脸识别、DNA 画像与 2020 防疫健康码的实时轨迹控制，以及微博、腾讯、阿里等商业平台承担外包审查——通过“摩擦降速”和“五毛灌水”精准狙击横向集体行动（`CLM-dickson-2021-public-support-and-recentralization`、`CLM-dickson-2021-responsive-authoritarianism`）。
+- **社会信用碎片化、“纵强横弱”孤岛与商业网格外包**：迪克森实证证实社会信用体系仍集中于企业合规与法院失信被执行人惩戒，并未演变为单一全国统一道德打分黑箱（`CLM-dickson-2021-public-support-and-recentralization`）；周黎安（2017）揭示电子政务在锦标赛与条块割据下普遍呈现“纵强横弱”部门信息孤岛（`CLM-zhou-lian-2017-administrative-subcontracting`）；而在流动匿名化的商品房新区，传统大妈情感动员失效，迫使部分城市转向第三方商业公司外包数字化网格巡查（`CLM-ong-2022-brokers-control-and-backfire`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `THE-infrastructural-vs-despotic-power` | `hyper_extends` | 2000s–当代 | 将传统官僚表格穿透力升级为实时数据流抽取、预警与合规扣分 | `DEB-digital-state-surveillance-and-biopolitics` |
-| `CON-citizenship-hukou-and-demography` | `digitally_enforces` | 2004–当代 | 把户籍身份、疫苗健康、就业参保与出行权限编入可即时核验的数字凭证 | `DEB-digital-state-surveillance-and-biopolitics` |
-| `CAS-grid-and-hotline-grassroots-governance` | `operational_backbone_of` | 2012–当代 | 为“12345”工单限期派发与基层网格化信息排查提供全流程闭环平台 | `DEB-grassroots-state-penetration-vs-autonomy` |
-| `CON-state-secrecy-and-intelligence` | `expands_preventive_capacity_of` | 2015–当代 | 大数据预警与全网舆论监测推动强力与保密部门向先发制人预防性拦截前移 | `DEB-law-courts-and-state-of-exception` |
+| `THE-infrastructural-vs-despotic-power` | `hyper_extends` | 2000s–当代 | 将传统地籍户籍清晰化升级为卫星 GPS、电子缴款、IJOP 与实时轨迹追踪 | `CLM-scott-1998-legibility-and-cadastral-mapping`, `CLM-dickson-2021-public-support-and-recentralization`, `DEB-digital-state-surveillance-and-biopolitics` |
+| `CON-citizenship-hukou-and-demography` | `digitally_enforces` | 2004–当代 | 把户籍身份、健康码、失信名单与出行权限编入可即时核验的数字凭证 | `CLM-dickson-2021-public-support-and-recentralization`, `DEB-digital-state-surveillance-and-biopolitics` |
+| `CAS-grid-and-hotline-grassroots-governance` | `operational_backbone_of` | 2012–当代 | 为“12345”闭环与异质社区外包商业网格提供全流程数字派单平台 | `CLM-ong-2022-brokers-control-and-backfire`, `DEB-grassroots-state-penetration-vs-autonomy` |
+| `CON-ideological-state-apparatus` | `automates_censorship_for` | 2008–当代 | 私营平台借助实名制、算法摩擦降速与信息灌水低成本执行选择性审查 | `CLM-dickson-2021-responsive-authoritarianism` |
+| `INS-bureaucratic-ministries-and-tiaokuai` | `reproduces_silos_across` | 2000s–当代 | 电子政务呈现“纵强横弱”，部门数据库割据与条块不共享长期制约协同 | `CLM-zhou-lian-2017-administrative-subcontracting` |
+| `CON-party-state-system` | `amplifies_monitoring_of` | 2012–当代 | 通过学习强国与大数据预警扩大党内纪律监督与先发维稳半径 | `CLM-dickson-2021-public-support-and-recentralization` |
+| `CON-state-secrecy-and-intelligence` | `expands_preventive_capacity_of` | 2015–当代 | 大数据预警与全网舆论监测推动强力与保密部门向先发制人预防性拦截前移 | `CLM-dickson-2021-public-support-and-recentralization`, `DEB-law-courts-and-state-of-exception` |
 
 ### 2.3 学术争鸣光谱
-- **经验共识**：数字基础设施显著放大了国家征税精度（如电子发票穿透与社保税务统征）和紧急态势响应速度，但同时产生了新的数据安全、部门壁垒与算法误杀成本。
+- **经验共识**：数字基础设施显著放大了国家财政票款穿透（`CLM-ang-2016-directed-improvisation`）、卫星红线督察与紧急态势响应速度，但同时产生了数据壁垒、商业平台依赖与公民匿名空间萎缩。
 - **主要解释分歧**（详参 `DEB-digital-state-surveillance-and-biopolitics`）：
-  - **[技术赋能与精准治理派]**：强调数字政府消除中间信息损耗、压缩一线现金贪腐并提升公共服务响应效率。
-  - **[数字威权与全景监视批判]**：警示实时生物识别、舆情过滤与自动化赋码系统彻底剥夺公民匿名抗议空间、放大预防性镇压半径。
-  - **[组织孤岛与“数字形式主义”实证派]**：一线调研显示各条块数据库长期割据不兼容，基层官员反而背负海量重复填报“数字留痕”负担。
+  - **[技术赋能与社会信用祛魅派 / 迪克森等]**：纠正西方通俗媒体虚构的“全国统一公民道德分自动扣分”误读，证明其实际是司法失信与企业信用红黑榜拼接（`CLM-dickson-2021-public-support-and-recentralization`）。
+  - **[数字威权、平台外包与先发预防批判 / 迪克森等]**：实证揭示 IJOP、健康码与外包商业平台如何通过摩擦降速和生物识别彻底剥夺匿名协调空间（`CLM-dickson-2021-responsive-authoritarianism`）。
+  - **[组织孤岛与“纵强横弱”实证派 / 周黎安、王慧颖]**：阐明锦标赛与条块割据制造电子政务“纵强横弱”（`CLM-zhou-lian-2017-administrative-subcontracting`），且在陌生人社区网格数字外包恰恰因情感说服失灵而被迫补位（`CLM-ong-2022-brokers-control-and-backfire`）。
 
 ## [T3] 深度考证与文献入库索引
-- 待入库精读：Foucault (1977–78) `W-057`、数字国家与社会信用祛魅实证文献（`W-058`）。
+- 已入库精读：Dickson (2021) `W-069`（`CLM-dickson-2021-public-support-and-recentralization`、`CLM-dickson-2021-responsive-authoritarianism`）、Ang (2016) `W-068`（`CLM-ang-2016-directed-improvisation`）、周黎安（2017）`W-023`（`CLM-zhou-lian-2017-administrative-subcontracting`）、Ong (2022) `W-067`（`CLM-ong-2022-brokers-control-and-backfire`）、Scott (1998) `W-005`（`CLM-scott-1998-legibility-and-cadastral-mapping`）。
+- 待精读：Foucault (1977–78) `W-057`、数字国家与社会信用祛魅实证文献（`W-058`）。

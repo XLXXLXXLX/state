@@ -22,4 +22,4 @@ updated_at: "2026-12-10"
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **学术史脉络**：从 1970 年代施密特梳理法团主义、1990 年弗格森解剖发展专家“反政治机器”、布尔迪厄在法兰西公学院系统讲授国家象征权力与官僚场域，直至 2020 年洪源远（Yuen Yuen Ang）解构“腐败总分陷阱”，学界逐步打破了清廉=发展、民主=多元游说、技术=中立三大简化命题。
-2. **已入库精读与待检验材料**：Ang (2020) `W-054` 及 Scott (1998) `W-005` 极端现代主义批判已精读入库（`CLM-ang-2020-*`、`CLM-scott-1998-high-modernism-and-metis`）；待检验 Schmitter (1974) `W-053`、Ferguson (1990) `W-055`、Bourdieu *On the State* (`W-056`)。
+2. **已入库精读与待检验材料**：Ang (2020) `W-054` 及 Scott (1998) `W-005` 极端现代主义批判已精读入库（`CLM-ang-2020-unbundled-corruption-access-money`, `CLM-ang-2020-evolution-of-chinese-corruption`、`CLM-scott-1998-high-modernism-and-metis`）；待检验 Schmitter (1974) `W-053`、Ferguson (1990) `W-055`、Bourdieu *On the State* (`W-056`)。

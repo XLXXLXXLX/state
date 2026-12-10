@@ -5,9 +5,9 @@ title: 生产政体与国家中介之争：车间控制由市场技术抑或国�
 era: "1850–2026"
 core_cards: ["CON-production-regime", "THE-burawoy-factory-regimes", "CON-central-local-relations", "CON-state-owned-economy", "CON-street-level-bureaucracy"]
 coverage_status: multi-perspective
-perspectives_present: ["marxist-state-theory", "grassroots-ethnography", "political-economy-developmental"]
+perspectives_present: ["marxist-state-theory", "grassroots-ethnography", "political-economy-developmental", "fiscal-sociology-central-local"]
 perspectives_missing: ["quantitative-empirical"]
-updated_at: "2026-12-09"
+updated_at: "2026-12-10"
 ---
 
 ## [T1] 核心问题定义
@@ -17,9 +17,9 @@ updated_at: "2026-12-09"
 | 学派/理论取向 | 代表学者与著作 | 核心论点摘要 | 支撑论断卡 | 主要受批评盲点 |
 | :--- | :--- | :--- | :--- | :--- |
 | 生产政体与国家中介论 | 布洛维 (1985) `SCH-burawoy-michael` | 生产政治取决于劳动过程、市场竞争与**国家干预**（社会保险、劳动法与工会授权）：国家切断工人对单一雇主的纯粹生存依赖并强迫资方协商，即催化“霸权政体”；反之形成市场专制或全球化下的“霸权专制” | —（待专著入库 `W-028`） | 经典样本侧重美英匈赞四国重工业男性工人；对非正规零工与女性照护再生产劳动的覆盖有待扩充 |
-| 双区再生产与法治威权论 | 李静君 (2007) `SCH-lee-ching-kwan` | 国家分权发展逻辑叠加不同再生产安排（东北单位制产权 vs 华南农民工农村承包地与宿舍体制），塑造出截然不同的抗争与生产控制政治 | —（待专著入库 `W-028`） | 2008 年《劳动合同法》及 2015 年后平台用工外包化重塑了“外包—算法”新型生产政体 |
+| 双区再生产与法治威权论 | 李静君 (2007) `SCH-lee-ching-kwan` | 国家“分权法治威权主义”制造政权合法性二分与细胞化抗争，叠加双区再生产分化：东北铁锈带从社会主义社会契约滑向“无组织的专制”与靠房改缓冲的“绝望抗争”；华南阳光带农民工借农村承包地与宿舍体制形成优先走仲裁诉讼、受挫后上街的“反歧视抗争” | `CLM-lee-2007-decentralized-legal-authoritarianism`, `CLM-lee-2007-rustbelt-vs-sunbelt-protests` | 采样集中于 1997–2005 年东北下岗潮与珠三角低端制造；2008《劳动合同法》、征地失地潮与 2015 后平台外包重塑了农村安全阀与用工政体 |
 | 技术控制与平台监管视角 | 平台算法与劳动过程研究（`luddite/` 关联界面） | 数字调度、AI 辅助拆单与绩效工单把“构想—执行分离”编入日常基础设施，而国家对社保参保口径、工会一元垄断及新就业形态规制决定了外包风险由谁兜底 | — | 须避免将“算法/系统”黑箱化或脱离具体劳动法执法与社保缴费基数谈抽象技术支配 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
-1. **学术史脉络**：由布洛维（1979/1985）将车间民族志带出单纯工厂边界、纳入“国家调节社会再生产”变量起步；经李静君（2007）扩展至转型期中国双轨工业化与再生产差异，并进一步连接当代平台用工与 AI 研发劳动过程管理，表明**生产政体正是宏观国家理论与微观劳动过程之间的核心中介层**。
-2. **待检验关键材料**：布洛维《生产的政治》（`W-028`）、李静君《以法抗争》（`W-028`）及中国城镇正规/非正规雇员工资与社保缴费率口径对照材料。
+1. **学术史脉络**：由布洛维（1979/1985）将车间民族志带出单纯工厂边界、纳入“国家调节社会再生产”变量起步；经李静君（2007）扩展至转型期中国双轨工业化、户籍/房改再生产缓冲与细胞化抗争，并进一步连接当代平台用工与 AI 研发劳动过程管理，表明**生产政体正是宏观国家理论与微观劳动过程之间的核心中介层**。
+2. **已入库精读与待检验材料**：李静君《以法抗争》（`W-028` 李静君部分，`RN-lee-2007-against-the-law`、`CLM-lee-2007-decentralized-legal-authoritarianism`、`CLM-lee-2007-rustbelt-vs-sunbelt-protests`）已精读入库；待检验布洛维《生产的政治》（`W-028`）及中国城镇正规/非正规雇员工资与社保缴费率口径对照材料。
