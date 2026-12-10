@@ -39,4 +39,5 @@ updated_at: "2026-12-09"
 
 ## [T3] 深度考证与文献入库索引
 - 已归档交叉引述：列宁（1917）引恩格斯评三十年战争令德意志政治分裂与精神屈从（`sources/web-archive/lenin_1917_state_and_revolution_ch01/ch01_class_society_and_the_state.md#L136, #L162`）。
-- 待入库精读：Tilly (1990) `W-001`、Spruyt (1994) `W-008`。
+- 已入库精读：Tilly (1990) `sources/monographs/tilly_1990_coercion_capital/`（`CLM-tilly-1990-coercion-capital-paths`, `CLM-tilly-1990-war-extraction-bargaining`）；Krasner (1999) `sources/monographs/krasner_1999_sovereignty/`（`CLM-krasner-1999-four-meanings-of-sovereignty`）。
+- 待入库精读：Spruyt (1994) `W-008`。

@@ -74,3 +74,17 @@
    - 比较跨国政府规模与福利支出时，须区分 OECD SOCX、IMF GFS 与本国财政统计对总支出、社会保障基金与国有企业准财政支出的口径差异。
 3. **政体与民主指数的方法论边界**：引用 V-Dem、Freedom House、Polity V 或 QoG 数据库时，须标明其测量维度（选举竞争、行政约束、公民自由或专家编码主观性），严禁将指数得分本体化为单一因果解释。
 4. **公私、党政与央地界线**：分析党国体制与国家诸部门时，须区分法定宪法条文与实际权力运行（如党委工作部门、党组与国务院部委/地方政府的归口协调与合署办公）。
+
+---
+
+## 四、一手专著实证口径补注
+
+| 学者与专著 | 核心术语 / 机制 | 一手实证口径与分析排雷 | 对应论断卡 / 札记 |
+| :--- | :--- | :--- | :--- |
+| **Scott (1998)** *Seeing Like a State* | **清晰化（Legibility）** / ***mētis*** | **清晰化**经由统一度量、地籍图（cadastral map）与自由保有权、永久姓氏及标准语将社会生态压缩为中央可总览（synoptic）网格，并借法律强制重塑现实；***mētis*** 指嵌于非重复、高变动情境的局部实践智能，一切正式“薄简化（thin）”计划均寄生于它。排雷：清晰化本身是福利与公民权前提，仅当与极端现代主义、威权国家及瘫痪公民社会合流并摧毁 *mētis* 时方酿灾难。 | `CLM-scott-1998-legibility-and-cadastral-mapping`, `CLM-scott-1998-high-modernism-and-metis` |
+| **Hui (2005)** *War and State Formation* | **自强改革（Self-Strengthening）** / ***Invidious Social Contract*** | **自强改革**（常备军征兵、税收国有化、功绩官僚直接统治）在国际与国内同步强化支配逻辑，可同时造就高能力与高自主性；反之**自弱权宜之计**（雇佣兵、包税、卖官）致国家变形。***Invidious social contract*（恶意社会契约）**指战国秦以授田福利与实定法程序公正换取民众参军顺从，从而取代并终结政治参政权。 | `CLM-hui-2005-self-strengthening-vs-balancing`, `CLM-hui-2005-state-formation-divergence`, `RN-hui-2005-war-and-state-formation` |
+| **周雪光 (2017)** 《中国国家治理的制度逻辑》 | **控制权三分** / **逆向软预算约束** | **控制权**按不完全契约拆解为**目标设定权、检查验收权、激励分配权**，三者收放组合（高度关联型、行政发包制、松散关联型）与共谋、拼凑应对、运动式治理共同缓解“一统—有效治理”矛盾。**逆向软预算约束**指分税制硬化上级预算后，短任期基层政府转为向辖区企业与民众“自上而下”摊派、罚款、推行钓鱼工程攫取预算外资源，与科尔奈国企自下而上索取资源方向相反。 | `CLM-zhou-xueguang-2017-empire-logic-and-effective-governance`, `CLM-zhou-xueguang-2017-bureaucratic-collusion-and-campaigns`, `RN-zhou-xueguang-2017-institutional-logic` |
+| **周飞舟 (2012)** 《以利为利》 | **悬浮型政权** / **“土地—财政—金融”三位一体** | **悬浮型政权**：1994 分税制“收入集权、支出分权”叠加税费改革、“以县为主”留用及带“紧箍咒”工资统发，致中西部乡镇财政“空壳化”（有财无政）并转向“借、欠、跑、卖”，政权从“汲取型”转为脱离乡村公共服务联系的“悬浮型”。**三位一体**：双重挤压下地方靠土地出让金注入城投公司、抵押储备土地获取银行贷款，形成“土地收入—银行贷款—城市建设—征地”滚动扩张的“土地城市化”。 | `CLM-zhou-feizhou-2012-tax-sharing-and-suspension`, `CLM-zhou-feizhou-2012-land-finance-and-trinity` |
+| **Ang (2020)** *China's Gilded Age* | **特权钱（*Access Money*）** | 沿“交易 vs. 盗窃”与“精英 vs. 非精英”四分腐败，破除 CPI/WGI 单一总分陷阱。***Access money*** 指政商精英间以高额回报（含贿赂、回扣及合法游说/旋转门）交换独家特权的交易性租金；短期内如同“资本主义的类固醇”刺激投资与 GDP，长期却扭曲信贷配置、加剧不平等并累积金融危机；中国 2000 年代后呈特权钱膨胀而基层勒索/盗窃下降的结构分化。 | `CLM-ang-2020-unbundled-corruption-access-money`, `CLM-ang-2020-evolution-of-chinese-corruption` |
+| **Lipsky (1980)** *Street-Level Bureaucracy* | **平庸循环（Cycle of Mediocrity）** / **目标置换** | **平庸循环**：免费公共服务缺乏价格调节且对象处于非自愿依附地位时，可及性提高诱发需求膨胀，迫使机构施以排队、降质等非货币成本人为配给，退回冷漠均衡。**目标置换**：慢性短缺与模糊目标下，一线人员凭不可消除的自由裁量权以流程批量处置与替代量化指标（结案率、逮捕数）取代个体关怀初衷，并将公民标签化建构为“服务对象”。 | `CLM-lipsky-1980-discretion-and-policy-making`, `CLM-lipsky-1980-rationing-and-client-processing` |
+| **Krasner (1999)** *Sovereignty: Organized Hypocrisy* | **主权四分法** / **有组织的虚伪** | 依据**权威**与**控制**分离，四分**国际法主权**（相互承认，纯权威）、**威斯特伐利亚主权**（排除外部权威，纯权威）、**国内主权**（内部权威与有效控制）、**相互依赖主权**（跨境调控力，纯控制）。四者不必然协变：国际法主权极稳固而威斯特伐利亚主权屡遭“邀请（公约/契约）”与“干预（强制/强加）”突破，结果逻辑持续压倒适当性逻辑，形成常态化“有组织的虚伪”。 | `CLM-krasner-1999-four-meanings-of-sovereignty`, `CLM-krasner-1999-organized-hypocrisy` |

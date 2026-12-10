@@ -16,6 +16,32 @@
 
 ---
 
-## 二、待投入 `inbox/` 拆解的专著与期刊论文队列
+## 二、已入库拆解之专著清单 (`sources/monographs/`, 共 17 册)
 
-详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-041`，覆盖 16 大国家研究主题的经典专著、前沿论文与法定原始文本）。
+> 均经 `extract_book.py` 规整并确认 `needs_ocr: false`，统一纳入 `sources/inbox_inventory.jsonl` 登记追踪；章节正文按 `.gitignore` 规则仅存本地工作区，目录索引 `toc.md` 与 `manifest.yaml` 纳入 Git 追踪。
+
+| Slug | 著者与题名 | 章节数 | 字符数 | `needs_ocr` | 核心主题映射 |
+| :--- | :--- | :---: | ---: | :---: | :--- |
+| `tilly_1990_coercion_capital` | Charles Tilly, *Coercion, Capital, and European States* (1990) | 12 | 788,326 | `false` | 国家形成、强迫与资本路径、战争—税收谈判 |
+| `hui_2005_war_and_state_formation` | Victoria Tin-bor Hui, *War and State Formation in Ancient China and Early Modern Europe* (2005) | 27 | 820,734 | `false` | 先秦自强郡县 vs 欧洲均势分岔 |
+| `scott_1998_seeing_like_a_state` | James C. Scott, *Seeing Like a State* (1998) | 25 | 1,191,236 | `false` | 清晰化工程、高现代主义、*metis* 实践知识 |
+| `skocpol_1979_states_and_social_revolutions` | Theda Skocpol, *States and Social Revolutions* (1979) | 21 | 1,203,161 | `false` | 国家自主性、国家崩溃与法俄中社会革命比较 |
+| `jessop_2016_the_state` | Bob Jessop, *The State: Past, Present, Future* (2016) | 78 | 762,472 | `false` | 策略—关系进路（SRA）、国家与社会关系悖论 |
+| `easter_2012_capital_coercion_postcommunist` | Gerald M. Easter, *Capital, Coercion, and Postcommunist States* (2012) | 14 | 679,052 | `false` | 后共产主义转型国家税制重构与强制征税 |
+| `zhou_xueguang_2017_institutional_logic` | 周雪光《中国国家治理的制度逻辑》（2017） | 5 | 299,692 | `false` | 一统体制与有效治理矛盾、共谋与运动式治理 |
+| `zhou_feizhou_2012_yi_li_wei_li` | 周飞舟《以利为利：财政关系与地方政府行为》（2012） | 16 | 202,859 | `false` | 分税制、悬浮型政权、土地财政与“三位一体”城投 |
+| `zhou_lian_2017_local_governments` | 周黎安《转型中的地方政府：官员激励与治理（第二版）》（2017） | 62 | 467,069 | `false` | 行政发包制、政治锦标赛与央地“官场+市场” |
+| `ang_2020_chinas_gilded_age` | Yuen Yuen Ang, *China's Gilded Age* (2020) | 128 | 559,959 | `false` | 腐败四分（*access money*）、官僚分利与增长悖论 |
+| `lipsky_1980_street_level_bureaucracy` | Michael Lipsky, *Street-Level Bureaucracy* (1980) | 12 | 714,612 | `false` | 街头官僚自由裁量权、资源匮乏与分类筛选 |
+| `svolik_2012_authoritarian_rule` | Milan W. Svolik, *The Politics of Authoritarian Rule* (2012) | 17 | 651,886 | `false` | 威权统治双难题（权力分享与控制）、党政共治 |
+| `geddes_2018_how_dictatorships_work` | Geddes, Wright & Frantz, *How Dictatorships Work* (2018) | 12 | 715,015 | `false` | 独裁政体类型学、个人化与崩溃机制 |
+| `krasner_1999_sovereignty` | Stephen D. Krasner, *Sovereignty: Organized Hypocrisy* (1999) | 10 | 745,426 | `false` | 主权四维拆解与“有组织的伪善” |
+| `anderson_1991_imagined_communities` | Benedict Anderson, *Imagined Communities* (1991/2006) | 23 | 579,640 | `false` | 印刷资本主义、官方民族主义与人口普查/地图/博物馆 |
+| `esping_andersen_1990_three_worlds` | Gøsta Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990) | 17 | 625,720 | `false` | 福利国家去商品化、社会分层与三大福利体制 |
+| `bourdieu_2014_on_the_state` | Pierre Bourdieu, *On the State* (2014) | 24 | 1,381,104 | `false` | 国家作为合法物理与象征暴力垄断者及官方分类权 |
+
+---
+
+## 三、待投入 `inbox/` 拆解的其余队列
+
+详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-061`）。

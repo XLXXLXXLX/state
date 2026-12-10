@@ -21,6 +21,7 @@
 
 ### 模态 B：对内建库、精读、织网与审计编排
 当用户要求拆解文献、精读专著/论文/法律或财政档案、扩充时间线、新建或修订卡片、执行交叉审计时，主会话 Agent 担任**总编排者**，使用当前宿主环境的原生子 Agent 派发工具（如 Paseo 的 `create_agent`、T3 Code 的 `delegate_task` 或其他原生子会话工具）动态调度可用模型，在任务提示词中指定遵循 `agents/<role>.md` 的写目录围栏与角色规范并行协作（每批并发建议 ≤ 4 路，完成后以 `git status / git diff` 验尸）。
+- **本仓库模型层级偏好**：后续子 Agent 默认以 **Terra / Hydrogen / Sonnet** 级别模型为主（例如 `codex/gpt-6.1-terra`、`antigravity/gemini-4-hydrogen`、`claude/claude-sonnet-5-5` 或 `antigravity/claude-sonnet-5-5`），异源交叉审计（`dialectic-auditor`）优先跨家族选用其中不同厂商模型执行。
 
 ---
 

@@ -291,3 +291,38 @@ entities:
     canonical_zh: "福利国家与社会再生产体制"
     en: "Welfare State and Social Reproduction Regime"
     aliases: ["福利国家", "社会再生产", "去商品化", "社会保障体制", "Welfare State", "Social Reproduction"]
+
+  EVT-1494-italian-wars-state-system:
+    canonical_zh: "1494 年法军入意与早期近代欧洲国家体系启动"
+    en: "1494 French Invasion of Italy and Onset of the European State System"
+    aliases: ["1494意大利战争", "查理八世入侵那不勒斯", "1495威尼斯同盟"]
+
+  EVT-1667-britain-public-credit:
+    canonical_zh: "1667 年英国引入荷兰式公共信贷制度转折"
+    en: "Britain's 1667 Adoption of Dutch-Style Public Credit"
+    aliases: ["1667英国公共信贷改革", "第二次英荷战争后财政革新"]
+
+  EVT-1765-prussia-scientific-forestry:
+    canonical_zh: "1765 年普鲁士—萨克森科学林业开启国家清晰化工程"
+    en: "1765 Prussia-Saxony Scientific Forestry and State Legibility Project"
+    aliases: ["1765科学林业", "普鲁士标准树工程", "Normalbaum"]
+
+  EVT-1799-britain-pitt-income-tax:
+    canonical_zh: "1799 年英国皮特战时所得税与现代直接税议会讨价还价"
+    en: "1799 Pitt's Wartime Income Tax in Britain"
+    aliases: ["1799皮特所得税", "英国首个一般所得税", "战时直接税谈判"]
+
+  EVT-1849-11-21-claveria-surname-decree:
+    canonical_zh: "1849 年菲律宾《姓氏目录》法令与强制人口清晰化"
+    en: "1849 Claveria Surname Decree in the Philippines"
+    aliases: ["1849克拉韦里亚法令", "菲律宾姓氏目录", "Catálogo alfabético de apellidos"]
+
+  EVT-2002-rural-tax-fee-and-income-tax-sharing:
+    canonical_zh: "2002 年农村税费改革全面推开与所得税分享改革"
+    en: "2002 Rural Tax-for-Fee Reform and Income Tax Sharing Reform in China"
+    aliases: ["2002农村税费改革", "2002所得税分享改革", "双重挤压效应"]
+
+  EVT-2008-environmental-midterm-collusion:
+    canonical_zh: "2008 年某市环保“十一五”中期考核与地方共谋/拼凑应对周期"
+    en: "2008 Environmental 11th Five-Year Midterm Assessment and Local Collusion Cycle"
+    aliases: ["2008环保十一五中期考核", "地方政府间共谋与拼凑应对", "环保局减排田野周期"]
