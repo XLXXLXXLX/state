@@ -16,7 +16,7 @@
 
 ---
 
-## 二、已入库拆解之专著与长文清单（共 30 册/篇：专著 29 册 + 期刊长文 1 篇）
+## 二、已入库拆解之专著与长文清单（共 46 册/篇：专著 44 册 + 期刊长文 2 篇）
 
 > 均经 `extract_book.py` 规整并确认 `needs_ocr: false`，统一纳入 `sources/inbox_inventory.jsonl` 登记追踪；章节正文按 `.gitignore` 规则仅存本地工作区，目录索引 `toc.md` 与 `manifest.yaml` 纳入 Git 追踪。
 
@@ -52,9 +52,25 @@
 | `wang_2015_tying_autocrats_hands` | Yuhua Wang, *Tying the Autocrat's Hands* (2015) | 22 | 510,457 | `false` | 外资—官僚联盟推动部分法治化与“自我绑手”逻辑 |
 | `ginsburg_moustafa_2008_rule_by_law` | Tom Ginsburg & Tamir Moustafa (eds.), *Rule by Law* (2008) | 22 | 1,048,499 | `false` | 威权政体中法院的多重功能与以法治国比较政治 |
 | `xu_2011_fundamental_institutions_china` | Chenggang Xu, "The Fundamental Institutions of China's Reforms and Development", *JEL* (2011) | 13 | 560,241 | `false` | 地区分权威权制（RDA）理论综合与改革制度基石（`sources/articles/`） |
+| `zhou_2022_logic_of_governance` | Xueguang Zhou, *The Logic of Governance in China: An Organizational Approach* (CUP, 2022) | 23 | 937,573 | `false` | 2017 中文本之英文定稿扩充版：组织学国家治理比较新论 |
+| `zhou_2004_state_and_life_chances` | Xueguang Zhou, *The State and the Life Chances in Urban China, 1949–1994* (CUP, 2004) | 26 | 907,774 | `false` | 再分配国家、单位等级、政治运动摆动与城市社会分层 |
+| `zhou_2003_ten_lectures` | 周雪光《组织社会学十讲》（社会科学文献出版社 / 清华讲义，2003） | 15 | 333,523 | `false` | 新制度主义、有限理性、关系合约与组织社会学方法地基 |
+| `zhou_1993_unorganized_interests` | Xueguang Zhou, "Unorganized Interests and Collective Action in Communist China", *ASR* (1993) | 21 | 106,892 | `false` | 无组织利益、大数现象与再分配体制下同步集体行动（`sources/articles/`） |
+| `walder_1988_communist_neo_traditionalism` | Andrew G. Walder, *Communist Neo-Traditionalism* (UC Press, 1986/1988) | 20 | 785,282 | `false` | 有组织的依附、原则性特殊主义与单位工厂权威源流 |
+| `lieberthal_lampton_1992_fragmented_authoritarianism` | Kenneth G. Lieberthal & David M. Lampton (eds.), *Bureaucracy, Politics, and Decision Making in Post-Mao China* (1992) | 16 | 1,061,106 | `false` | “碎片化威权主义”奠基经典、条块讨价还价与“口/系统” |
+| `shue_1988_reach_of_the_state` | Vivienne Shue, *The Reach of the State* (Stanford UP, 1988) | 8 | 384,932 | `false` | 蜂窝状乡村社会结构、地方中介屏障与国家触角边界 |
+| `oi_1999_rural_china_takes_off` | Jean C. Oi, *Rural China Takes Off* (UC Press, 1999) | 11 | 580,194 | `false` | 地方法团主义、财政包干激励与乡镇工业化动员 |
+| `heilmann_perry_2011_maos_invisible_hand` | Sebastian Heilmann & Elizabeth J. Perry (eds.), *Mao's Invisible Hand* (Harvard, 2011) | 17 | 915,836 | `false` | 游击式政策风格、“由点到面”分级试点与适应性治理 |
+| `whiting_2006_power_and_wealth` | Susan H. Whiting, *Power and Wealth in Rural China* (CUP, 2001/2006) | 15 | 912,539 | `false` | 乡镇企业产权演化、财政包干合同与干部考核指标激励 |
+| `mertha_2008_chinas_water_warriors` | Andrew C. Mertha, *China's Water Warriors* (Cornell UP, 2008) | 9 | 451,264 | `false` | 碎片化威权主义 2.0：政策企业家与跨部门议程博弈 |
+| `zhang_jing_2019_basic_level_regime` | 张静《基层政权：乡村制度诸问题（2018 年修订版）》（社科文献，2019） | 20 | 242,782 | `false` | 基层权威经纪化、乡村规则脱节与治权组织基础分析 |
+| `ying_xing_2001_dahe_migrants` | 应星《大河移民上访的故事：从“讨个说法”到“摆平理顺”》（三联，2001） | 23 | 349,452 | `false` | 上访“问题化”机制、摆平理顺治理术与合法性微观再生产 |
+| `ouyang_jing_2011_strategism` | 欧阳静《策略主义：桔镇运作的逻辑》（中国政法大学出版社，2011） | 14 | 18,106 | `true` | 乡镇“策略主义”应对与悬浮/行政压力（纯扫描隔离待 OCR） |
+| `di_jinhua_2015_trapped_governance` | 狄金华《被困的治理：河镇的复合治理与农户策略（1980–2009）》（三联，2015） | 12 | 18,503 | `true` | 复合治理与农户应对策略（纯扫描隔离待 OCR） |
+| `rong_jingben_1998_pressurized_system` | 荣敬本等《从压力型体制向民主合作体制的转变》（中央编译出版社，1998） | 18 | 23,871 | `true` | “压力型体制”源头专著（纯扫描隔离待 OCR） |
 
 ---
 
 ## 三、待投入 `inbox/` 拆解的其余队列
 
-详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-071`）。
+详参 [`BIBLIOGRAPHY_WISHLIST.md`](../BIBLIOGRAPHY_WISHLIST.md)（共 `W-001` 至 `W-087`）。

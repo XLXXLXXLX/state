@@ -136,3 +136,19 @@
 | `W-069` | Dickson, Bruce J. *The Party and the People: Chinese Politics in the 21st Century* (Princeton UP, 2021) | `monographs` / `A级` | 21 世纪中共回应性适应、组织渗入与社会契约张力 | 已入库 (`dickson_2021_party_and_people`) |
 | `W-070` | Tsai, Lily L. *Accountability Without Democracy: Solidary Groups and Public Goods Provision in Rural China* (Cambridge UP, 2007) | `monographs` / `A级` | 宗族/寺庙等包含性团结群体约束基层干部的非民主道德问责 | 已入库 (`tsai_2007_accountability_without_democracy`) |
 | `W-071` | Wang, Yuhua. *Tying the Autocrat's Hands: The Rise of the Rule of Law in China* (Cambridge UP, 2015) | `monographs` / `A级` | 境外投资联盟、地方司法投入激励与“部分法治”兴起逻辑 | 已入库 (`wang_2015_tying_autocrats_hands`) |
+| `W-072` | Zhou, Xueguang. *The Logic of Governance in China: An Organizational Approach* (Cambridge UP, 2022) | `monographs` / `A级` | 周雪光《制度逻辑》英文增订终定本：组织学治理比较理论化 | 已入库 (`zhou_2022_logic_of_governance`) |
+| `W-073` | Zhou, Xueguang. *The State and the Life Chances in Urban China: Redistribution and Stratification, 1949–1994* (Cambridge UP, 2004) | `monographs` / `A级` | 再分配国家、单位等级、政治周期摆动与城市社会分层 | 已入库 (`zhou_2004_state_and_life_chances`) |
+| `W-074` | 周雪光（2003）《组织社会学十讲》（社会科学文献出版社） | `monographs` / `A级` | 新制度主义、有限理性、关系合约与组织研究方法地基 | 已入库 (`zhou_2003_ten_lectures`) |
+| `W-075` | Zhou, Xueguang. "Unorganized Interests and Collective Action in Communist China", *American Sociological Review* 58(1) (1993) | `articles` / `A级` | 无组织利益、大数现象与再分配国家下同步集体行动奠基篇 | 已入库 (`zhou_1993_unorganized_interests`) |
+| `W-076` | Walder, Andrew G. *Communist Neo-Traditionalism: Work and Authority in Chinese Industry* (UC Press, 1986/1988) | `monographs` / `A级` | 有组织的依附、原则性特殊主义与单位恩庇权威源流 | 已入库 (`walder_1988_communist_neo_traditionalism`) |
+| `W-077` | Lieberthal, Kenneth G. & Lampton, David M. (eds.). *Bureaucracy, Politics, and Decision Making in Post-Mao China* (UC Press, 1992) | `monographs` / `A级` | “碎片化威权主义”奠基文集：条块协调、讨价还价与“口/系统” | 已入库 (`lieberthal_lampton_1992_fragmented_authoritarianism`) |
+| `W-078` | Shue, Vivienne. *The Reach of the State: Sketches of the Chinese Body Politic* (Stanford UP, 1988) | `monographs` / `A级` | 蜂窝状乡村社会、地方中介屏蔽效应与国家穿透限度 | 已入库 (`shue_1988_reach_of_the_state`) |
+| `W-079` | Oi, Jean C. *Rural China Takes Off: Institutional Foundations of Economic Reform* (UC Press, 1999) | `monographs` / `A级` | 地方法团主义（local state corporatism）与财政激励驱动乡镇工业化 | 已入库 (`oi_1999_rural_china_takes_off`) |
+| `W-080` | Heilmann, Sebastian & Perry, Elizabeth J. (eds.). *Mao's Invisible Hand: The Political Foundations of Adaptive Governance in China* (Harvard UP, 2011) | `monographs` / `A级` | 游击式政策风格、“由点到面”试验与适应性威权治理 | 已入库 (`heilmann_perry_2011_maos_invisible_hand`) |
+| `W-081` | Whiting, Susan H. *Power and Wealth in Rural China: The Political Economy of Institutional Change* (Cambridge UP, 2001/2006) | `monographs` / `A级` | 乡村集体产权演化、财政分权与乡镇干部目标责任制 | 已入库 (`whiting_2006_power_and_wealth`) |
+| `W-082` | Mertha, Andrew C. *China's Water Warriors: Citizen Action and Policy Change* (Cornell UP, 2008) | `monographs` / `A级` | 碎片化威权主义 2.0：政策企业家与跨部门议程突破 | 已入库 (`mertha_2008_chinas_water_warriors`) |
+| `W-083` | 张静（2018/2019）《基层政权：乡村制度诸问题》（社会科学文献出版社） | `monographs` / `A级` | 基层权威经纪化、乡村规则脱节与治权组织基础分析 | 已入库 (`zhang_jing_2019_basic_level_regime`) |
+| `W-084` | 应星（2001）《大河移民上访的故事：从“讨个说法”到“摆平理顺”》（三联书店） | `monographs` / `A级` | 移民上访“问题化”、摆平理顺治理术与权力实践社会学 | 已入库 (`ying_xing_2001_dahe_migrants`) |
+| `W-085` | 欧阳静（2011）《策略主义：桔镇运作的逻辑》（中国政法大学出版社） | `monographs` / `A级` | 乡镇干部“策略主义”应对与压力型运作民族志 | 已入库待 OCR (`ouyang_jing_2011_strategism`, `needs_ocr: true`) |
+| `W-086` | 狄金华（2015）《被困的治理：河镇的复合治理与农户策略（1980–2009）》（三联书店） | `monographs` / `A级` | 乡镇复合治理结构与农民应对策略变迁 | 已入库待 OCR (`di_jinhua_2015_trapped_governance`, `needs_ocr: true`) |
+| `W-087` | 荣敬本等（1998）《从压力型体制向民主合作体制的转变》（中央编译出版社） | `monographs` / `A级` | “压力型体制”源头专著与县乡两级政治体制改革 | 已入库待 OCR (`rong_jingben_1998_pressurized_system`, `needs_ocr: true`) |

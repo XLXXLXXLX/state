@@ -346,3 +346,18 @@ entities:
     canonical_zh: "2014–2016 年中国司法“人财物省级统管”与去地方化改革"
     en: "2014–2016 Judicial Provincial Recentralization Reform in China"
     aliases: ["四中全会司法改革", "地方法院人财物省级统管", "法官员额制与巡回法庭改革"]
+
+  EVT-1980-fiscal-contracting-fenzao-chifan:
+    canonical_zh: "1980 年“分灶吃饭”财政包干体制推行与乡镇工业起飞"
+    en: "1980 Fiscal Contracting Reform (\"Eating in Separate Kitchens\" / Fenzao Chifan)"
+    aliases: ["1980分灶吃饭", "划分收支分级包干", "财政大包干体制"]
+
+  EVT-1989-unorganized-interests-and-retrenchment:
+    canonical_zh: "1988–1989 年治理整顿紧缩、干部考核推开与“大数”同步集体行动"
+    en: "1988–1989 Economic Retrenchment, Cadre Evaluation Rollout, and \"Large Numbers\" Collective Action"
+    aliases: ["1989大数集体行动", "1988-1989治理整顿", "1988中组部18项考核"]
+
+  EVT-2004-fa2-hydro-policy-entrepreneurship:
+    canonical_zh: "2003–2004 年都江堰杨柳湖停建、怒江水电批示暂停与“FA 2.0”拐点"
+    en: "2003–2004 Dujiangyan Dam Cancellation, Nu River Suspension, and \"Fragmented Authoritarianism 2.0\" Turning Point"
+    aliases: ["2003都江堰杨柳湖停建", "2004-02-18怒江水电暂停", "2004瀑布沟抗争对照", "碎片化威权2.0水电博弈"]
