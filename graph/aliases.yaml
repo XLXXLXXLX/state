@@ -361,3 +361,123 @@ entities:
     canonical_zh: "2003–2004 年都江堰杨柳湖停建、怒江水电批示暂停与“FA 2.0”拐点"
     en: "2003–2004 Dujiangyan Dam Cancellation, Nu River Suspension, and \"Fragmented Authoritarianism 2.0\" Turning Point"
     aliases: ["2003都江堰杨柳湖停建", "2004-02-18怒江水电暂停", "2004瀑布沟抗争对照", "碎片化威权2.0水电博弈"]
+
+  EVT-1979-authoritarian-courts-turning-points:
+    canonical_zh: "1979 年埃及最高宪法法院设立与 1988 年新加坡国安司法审查回滚"
+    en: "1979 Egypt Supreme Constitutional Court & 1988 Singapore Chng Suan Tze Turning Points"
+    aliases: ["1979埃及最高宪法法院成立", "1988新加坡Chng Suan Tze案", "隔绝式自由主义与薄法治拐点"]
+
+  EVT-1993-postcommunist-tax-divergence:
+    canonical_zh: "1993–2003 年后共产主义波俄税制、强制机关与法治分岔"
+    en: "1993–2003 Postcommunist Tax and Coercion Divergence between Poland and Russia"
+    aliases: ["1993后共产主义波俄税制分岔", "波兰法条式同意与NSA制衡", "俄罗斯税警FSNP与2003尤科斯案"]
+
+  EVT-0212-caracalla-han-imperial-divergence:
+    canonical_zh: "公元前 221–公元 212 年秦汉编户官僚直控与罗马卡拉卡拉泛公民权帝国路径分岔"
+    en: "221 BCE–212 CE Qin-Han Direct Bureaucracy vs. Roman Municipal Autonomy and Caracalla's Edict"
+    aliases: ["212卡拉卡拉敕令", "安东尼努斯敕令", "公元2年西汉元始二年户籍普查", "汉罗第一次大分岔"]
+
+  EVT-1069-wang-anshi-reforms-and-networks:
+    canonical_zh: "1069–1085 年北宋熙宁变法与精英社会网络分岔"
+    en: "1069–1085 Wang Anshi Reforms and Elite Social Terrain Divergence in Northern Song"
+    aliases: ["1069熙宁变法", "王安石变法", "唐宋变革与领结网络", "熙宁—元祐党争"]
+
+  EVT-1075-gregorian-investiture-and-rule-of-law:
+    canonical_zh: "1075–1122 年教皇革命、叙任权之争与《沃姆斯宗教协定》"
+    en: "1075–1122 Gregorian Revolution, Investiture Controversy, and Concordat of Worms"
+    aliases: ["教皇革命", "叙任权之争", "格里高利改革", "1122沃姆斯宗教协定", "Investiture Controversy"]
+
+  EVT-1294-capetian-territorial-consolidation:
+    canonical_zh: "1294–1356 年卡佩王权整合与西欧政体形态分化实验"
+    en: "1294–1356 Capetian Territorial Consolidation and European Polity Divergence"
+    aliases: ["卡佩主权整合", "1294腓力四世与教廷之争", "1356金玺诏书与汉萨大会"]
+
+  EVT-1688-glorious-revolution-fiscal-pluralism:
+    canonical_zh: "1688–1689 年英国光荣革命与财政—官僚协同扩张"
+    en: "1688–1689 Glorious Revolution and Fiscal-Bureaucratic Pluralism in Britain"
+    aliases: ["1688光荣革命", "1689权利法案", "议会财政信用与消费税官僚扩张", "Glorious Revolution"]
+
+  EVT-1834-poor-law-amendment-market-creation:
+    canonical_zh: "1834 年英国《济贫法修正案》、斯皮纳姆兰终结与自律市场建构"
+    en: "1834 Poor Law Amendment Act, End of Speenhamland, and State-Planned Market Creation"
+    aliases: ["1834新济贫法", "济贫法修正案", "斯皮纳姆兰制度终结", "双向运动起源"]
+
+  EVT-1840-01-22-mettray-carceral-archipelago:
+    canonical_zh: "1840 年梅特雷殖民地启用、惩罚规训化转型与“监狱群岛”建构（1757–1850）"
+    en: "1840 Opening of Mettray Colony, Disciplinary Transition, and the Carceral Archipelago"
+    aliases: ["梅特雷农业少管殖民地", "监狱群岛", "Mettray 1840", "警察—监狱—过失犯罪闭环"]
+
+  EVT-1851-12-02-bonapartist-coup-and-executive:
+    canonical_zh: "1851-12-02 路易·波拿巴政变、寄生性执行权独立与“打碎国家机器”谱系起点"
+    en: "December 2, 1851 Coup of Louis Bonaparte, Executive Autonomy, and the Lineage of Smashing the State Machine"
+    aliases: ["1851路易·波拿巴政变", "雾月十八日政变", "波拿巴主义", "打碎国家机器起点"]
+
+  EVT-1881-modern-state-civil-fiscal-pivot:
+    canonical_zh: "1881 年英国中央民事超军费与 1760–1914 西方五国“军—民双态国家”跃迁"
+    en: "1881 British Civil Fiscal Pivot and the Rise of Dual Military-Civil States (1760–1914)"
+    aliases: ["1881英国民事支出超军费", "军—民双态国家跃迁", "曼恩两次现代国家巨变"]
+
+  EVT-1933-weimar-exception-and-normality:
+    canonical_zh: "1919 年魏玛第 48 条、1933 年永久例外状态与当代反恐例外边界"
+    en: "1919 Weimar Article 48, 1933 Permanent State of Exception, and 2001 Counter-Terrorism Boundaries"
+    aliases: ["1933国会纵火案法令", "保护人民与国家法令", "魏玛宪法第48条", "永久例外状态与法停"]
+
+  EVT-1947-eurasian-decolonization-and-imperial-end:
+    canonical_zh: "1947–1962 年非殖民化浪潮、欧亚旧帝国解体与后殖民国家分岔"
+    en: "1947–1962 Decolonization, End of Eurasian/Overseas Empires, and Postcolonial State Divergence"
+    aliases: ["1947印巴独立与去殖民化", "欧亚殖民帝国终结", "未宣称的帝国转向", "Postwar Decolonization"]
+
+  EVT-1949-miti-developmental-pivot:
+    canonical_zh: "1949 年 5 月 25 日日本通产省（MITI）成立与资本主义发展型国家体制成型"
+    en: "1949 Establishment of MITI and Formation of Japan's Capitalist Developmental State"
+    aliases: ["1949通产省成立", "JDB与FILP第二预算", "1963特振法受挫与行政指导"]
+
+  EVT-1951-treasury-fed-accord:
+    canonical_zh: "1951 年美国《财政部—美联储协议》、利率规则转向与宏观货币—竞争边界"
+    en: "1951 U.S. Treasury-Fed Accord, Interest-Rate Rule Shift, and Macro-Monetary Boundaries"
+    aliases: ["1951财政部—美联储协议", "Treasury-Fed Accord", "收益率曲线钉住退场", "SFC与真实竞争通胀边界"]
+
+  EVT-1958-taiwan-export-industrial-pivot:
+    canonical_zh: "1958–1962 年台湾外汇改革、十九点财经改革与“驾驭市场”出口转向"
+    en: "1958–1962 Taiwan Foreign Exchange and Nineteen-Point Reforms and Governed-Market Export Pivot"
+    aliases: ["1958台湾外汇改革", "十九点财经改革", "台湾出口导向转向", "驾驭市场发展型国家"]
+
+  EVT-1972-east-asian-coercive-divergence:
+    canonical_zh: "1949–1987 年东亚威权安全体系分岔：台湾国安统合降暴 vs 菲韩戒严与防暴分化"
+    en: "1949–1987 East Asian Coercive Institutions and State Violence Divergence (Taiwan, Philippines, South Korea)"
+    aliases: ["1955台湾国安局统合", "1972菲律宾马科斯戒严与salvagings", "1972韩国十月维新与1980光州义警转向", "独裁者强制困境东亚分岔"]
+
+  EVT-1998-china-bank-vertical-recentalization:
+    canonical_zh: "1998–1999 年中国央行大区分行垂直集权、金融工委设立与不良资产剥离"
+    en: "1998–1999 Vertical Recentralization of the PBOC, Central Financial Work Commission, and NPL Transfer in China"
+    aliases: ["1998央行大区分行改革", "中央金融工委设立", "2700亿特别国债与四大AMC剥离", "技术官僚反通胀集权"]
+
+  EVT-1787-09-17-us-constitution-compound-republic:
+    canonical_zh: "1787 年美国费城制宪与《联邦党人文集》复合共和分权奠基"
+    en: "1787 U.S. Constitutional Convention and The Federalist Compound Republic"
+    aliases: ["1787费城制宪", "美国联邦宪法签署", "《联邦党人文集》复合共和国", "以野心对抗野心"]
+
+  EVT-1884-11-15-berlin-colonial-boundary-order:
+    canonical_zh: "1884–1885 年柏林会议确立“最低有效占领”规则与后殖民非洲国界锁定"
+    en: "1884–1885 Berlin Conference and Postcolonial African Boundary Lock-in"
+    aliases: ["1884柏林会议", "最低有效占领规则", "亚的斯规则前史", "帝国主义资本暴民合流"]
+
+  EVT-1948-postwar-social-citizenship-settlement:
+    canonical_zh: "1948–1950 年战后英国社会立法、马歇尔三元公民权与福利法治国转型"
+    en: "1948–1950 Postwar British Social Citizenship Settlement and Welfare Rechtsstaat"
+    aliases: ["1948战后英国社会立法", "马歇尔三元公民权", "地位侵入契约", "福利国家公共领域再封建化"]
+
+  EVT-1948-sea-protection-provision-pacts:
+    canonical_zh: "1945–1965 年东南亚都市族群抗争与“保护协定 vs 供应协定”威权路径分岔"
+    en: "1945–1965 Southeast Asian Contentious Politics and Protection vs. Provision Pacts"
+    aliases: ["东南亚保护协定分岔", "战后星马都市工潮与族群骚乱", "供应协定与保护敲诈", "东南亚威权国家建构"]
+
+  EVT-1966-06-28-argentina-bureaucratic-authoritarianism:
+    canonical_zh: "1966 年阿根廷军事政变、官僚威权主义植入与 1969 年科尔多瓦暴动危机"
+    en: "1966 Argentine Coup, Bureaucratic Authoritarianism, and the 1969 Cordobazo Crisis"
+    aliases: ["1966阿根廷革命政变", "官僚威权国家(BA)", "1967克里格瓦塞纳正常化", "1969科尔多瓦暴动(Cordobazo)"]
+
+  EVT-2023-03-party-state-institutional-reform:
+    canonical_zh: "2023 年 3 月《党和国家机构改革方案》暨党政合署与两块牌子重塑"
+    en: "March 2023 Plan on Reforming Party and State Institutions in China"
+    aliases: ["2023党和国家机构改革", "中央金融委与社会工作部组建", "一个机构两块牌子序列重构", "党政合署办公深化"]

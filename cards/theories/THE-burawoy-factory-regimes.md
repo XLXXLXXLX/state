@@ -12,7 +12,8 @@ coverage_status: multi-perspective
 perspectives_present: ["marxist-state-theory", "grassroots-ethnography", "political-economy-developmental"]
 perspectives_missing: ["quantitative-empirical"]
 related_debates: ["DEB-production-regime-and-state-mediation"]
-updated_at: "2026-12-12"
+related_claims: ["CLM-walder-1988-organized-dependency", "CLM-walder-1988-principled-particularism", "CLM-zhou-2004-market-transition-coevolution", "CLM-lee-2007-rustbelt-vs-sunbelt-protests", "CLM-lee-2007-decentralized-legal-authoritarianism", "CLM-naughton-tsai-2015-sasac-and-party-governance"]
+updated_at: "2026-12-15"
 ---
 
 ## [T1] 60秒定性微摘要

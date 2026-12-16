@@ -12,7 +12,8 @@ coverage_status: multi-perspective
 perspectives_present: ["political-economy-developmental", "fiscal-sociology-central-local", "marxist-state-theory"]
 perspectives_missing: ["grassroots-ethnography"]
 related_debates: ["DEB-state-intervention-developmental-vs-neoliberal", "DEB-fiscal-extraction-state-capacity"]
-updated_at: "2026-12-10"
+related_claims: ["CLM-naughton-tsai-2015-sasac-and-party-governance", "CLM-naughton-tsai-2015-tiered-state-capitalism", "CLM-zhou-feizhou-2012-land-finance-and-trinity", "CLM-ang-2020-evolution-of-chinese-corruption", "CLM-zhou-lian-2017-promotion-tournament-and-limits"]
+updated_at: "2026-12-15"
 ---
 
 ## [T1] 60秒定性微摘要
