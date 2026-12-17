@@ -1,0 +1,10 @@
+slug: prc_2008_soe_assets_law
+title: "中华人民共和国企业国有资产法（2008年10月28日全国人大常委会通过）"
+source_url: "http://www.sasac.gov.cn/n2588035/n2588320/n2588335/c4259449/content.html"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_prc_enterprise_state_owned_assets_law_2008.md"
+    lines: 167
+    chars: 8675

@@ -1,0 +1,10 @@
+slug: prc_2003_pboc_law
+title: "中华人民共和国中国人民银行法（1995年通过、2003年12月27日修正）"
+source_url: "https://www.bjchy.gov.cn/affair/zfyj/law/10946.htm"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_prc_peoples_bank_of_china_law_2003.md"
+    lines: 98
+    chars: 3931
