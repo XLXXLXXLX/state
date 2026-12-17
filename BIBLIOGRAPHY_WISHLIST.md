@@ -74,7 +74,7 @@
 | :--- | :--- | :---: | :--- | :--- |
 | `W-037` | Lipsky, Michael. *Street-Level Bureaucracy: Dilemmas of the Individual in Public Services* (1980; 30th anniv. ed. Russell Sage, 2010) | `monographs` / `A级` | 街头官僚奠基经典：自由裁量权、资源慢性短缺下的分类筛选与政策再造 | 已入库 (`lipsky_1980_street_level_bureaucracy`) |
 | `W-038` | Zacka, Bernardo. *When the State Meets the Street: Public Service and Moral Agency* (Harvard UP, 2017) | `monographs` / `A级` | 街头官僚道德能动性与冷漠/执法者/照护者三种病理化倾向 | 待入库 |
-| `W-039` | 折晓叶、陈婴婴（2011）《项目制的分级运作机制和治理逻辑》（《中国社会科学》） & 渠敬东、周飞舟、应星（2009）《从总体支配到技术治理》 | `articles` / `A级` | 基层技术治理、项目制打包抓包与村/居委会政权悬浮及内卷化机制 | 待入库 |
+| `W-039` | 折晓叶、陈婴婴（2011）《项目制的分级运作机制和治理逻辑》（《中国社会科学》） & 渠敬东、周飞舟、应星（2009）《从总体支配到技术治理》 | `articles` / `A级` | 基层技术治理、项目制打包抓包与村/居委会政权悬浮及内卷化机制 | 渠敬东等(2009)已入库并精读 (`qu_zhou_ying_2009_total_domination_to_technical_governance`)；折晓叶、陈婴婴(2011)待入库 |
 | `W-040` | 冯仕政（2011）《中国国家运动的形成与变异：基于政体的整体性解释》（《开放时代》） & O'Brien, Kevin & Li, Lianjiang, *Rightful Resistance in Rural China* (2006) | `articles` & `monographs` / `A级` | 运动式治理的政体根源与基层依法抗争/选择性执行生态 | O'Brien & Li (2006) 已入库 (`obrien_li_2006_rightful_resistance`)；冯仕政待入库 |
 | `W-041` | 《中华人民共和国村民委员会组织法》《城市居民委员会组织法》（2025 修订、2026-01 施行）及各地“12345 热线”考核规程 | `primary` / `S级` | 基层群众自治组织的党的领导法制化与回应型行政考核闭环机制原件 | 待入 `primary/` |
 
