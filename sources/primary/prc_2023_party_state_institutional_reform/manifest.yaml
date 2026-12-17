@@ -1,0 +1,10 @@
+slug: prc_2023_party_state_institutional_reform
+title: "党和国家机构改革方案（2023年3月中共中央、国务院印发）"
+source_url: "https://app.www.gov.cn/govdata/gov/202303/16/498041/article.html"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_party_state_institutional_reform_plan_2023.md"
+    lines: 63
+    chars: 5519
