@@ -551,3 +551,13 @@ entities:
     canonical_zh: "2021 年《数据安全法》与国家数据安全分级治理体制"
     en: "2021 PRC Data Security Law and Classified Data Governance Regime"
     aliases: ["中华人民共和国数据安全法", "核心数据", "重要数据", "数据分类分级保护", "数据安全审查", "总体国家安全观"]
+
+  INS-prc-civil-service-and-rank-parallel-system:
+    canonical_zh: "中国公务员制度与职务职级并行体制"
+    en: "PRC Civil Service System and Dual-Track Leadership-Rank Regime"
+    aliases: ["中华人民共和国公务员法", "国家公务员暂行条例", "职务与职级并行制度", "十二级职级序列", "中组部统一管理公务员工作", "国家公务员局", "三类职位分类"]
+
+  POL-cadre-selection-and-evaluation-regime-2019:
+    canonical_zh: "2019 年党政领导干部选拔任用与考核评价体系"
+    en: "2019 CPC Leading Cadre Selection and Performance Evaluation Regime"
+    aliases: ["党政领导干部选拔任用工作条例（2019）", "党政领导干部考核工作条例（2019）", "政治标准首位", "动议前置", "凡提四必", "能上能下", "四类考核整合", "反唯GDP与反唯票取人"]
