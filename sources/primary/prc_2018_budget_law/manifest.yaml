@@ -1,0 +1,10 @@
+slug: prc_2018_budget_law
+title: "中华人民共和国预算法（1994年通过，2014/2018年修正全文）"
+source_url: "http://www.hezuo.gov.cn/info/1763/57820.htm"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_prc_budget_law_2018.md"
+    lines: 281
+    chars: 14946

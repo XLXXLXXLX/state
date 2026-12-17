@@ -1,0 +1,10 @@
+slug: prc_2024_party_inspection_regulations
+title: "中国共产党巡视工作条例（2024年2月8日中共中央第二次修订发布）"
+source_url: "http://www.mod.gov.cn/gfbw/fgwx/flfg/16288004.html"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_cpc_inspection_work_regulations_2024.md"
+    lines: 201
+    chars: 9178

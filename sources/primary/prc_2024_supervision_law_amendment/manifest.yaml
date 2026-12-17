@@ -1,0 +1,10 @@
+slug: prc_2024_supervision_law_amendment
+title: "全国人民代表大会常务委员会关于修改《中华人民共和国监察法》的决定（2024年12月25日通过）"
+source_url: "https://www.jianghan.gov.cn/qt/qjw/jjjcdt/202412/t20241227_2509172.shtml"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_supervision_law_amendment_decision_2024.md"
+    lines: 72
+    chars: 4622
