@@ -506,3 +506,18 @@ entities:
     canonical_zh: "中国“四本预算”全口径财政、转移支付与地方政府债务限额体制"
     en: "PRC Four-Budget Comprehensive Fiscal Framework, Intergovernmental Transfers, and Local Government Debt-Ceiling Regime"
     aliases: ["四本预算", "全口径预算", "预算法开前门堵后门", "地方政府债务限额管理", "一般性转移支付与专项转移支付", "隐性债务治理"]
+
+  CAS-beijing-12345-immediate-response:
+    canonical_zh: "北京 12345“接诉即办”与“吹哨报到”基层响应个案"
+    en: "Beijing 12345 Immediate Response and Whistle-Blowing Grassroots Governance Case"
+    aliases: ["北京接诉即办", "北京市接诉即办工作条例", "街乡吹哨部门报到", "三率考核", "未诉先办", "12345市民服务热线"]
+
+  INS-party-groups-and-major-matters-reporting:
+    canonical_zh: "国家机关与国企党组体制及重大事项请示报告制度"
+    en: "Party Group (Dangzu) System in State Organs/SOEs and Major Matters Reporting Regime"
+    aliases: ["党组工作条例", "重大事项请示报告条例", "把方向管大局保落实", "党组前置研究", "党组性质党委", "一文一事事前请示"]
+
+  POL-petition-work-regulations-2022:
+    canonical_zh: "2022 年《信访工作条例》与新时代信访法治化体制"
+    en: "2022 Regulations on Petition Work and Legalized Xinfang Governance System"
+    aliases: ["信访工作条例", "信访法治化", "访诉分离", "三到位一处理", "信访工作联席会议", "三级终结制"]
