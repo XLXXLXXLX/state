@@ -521,3 +521,18 @@ entities:
     canonical_zh: "2022 年《信访工作条例》与新时代信访法治化体制"
     en: "2022 Regulations on Petition Work and Legalized Xinfang Governance System"
     aliases: ["信访工作条例", "信访法治化", "访诉分离", "三到位一处理", "信访工作联席会议", "三级终结制"]
+
+  INS-pboc-nfra-and-central-financial-commission:
+    canonical_zh: "中国人民银行、国家金融监督管理总局与中央金融委金融监管体制"
+    en: "PBOC, NFRA, and Central Financial Commission Regulatory Regime"
+    aliases: ["中国人民银行法", "国家金融监督管理总局", "中央金融委员会", "中央金融工作委员会", "一行一局一会", "金融法立法"]
+
+  INS-sasac-and-state-owned-enterprise-governance:
+    canonical_zh: "国资委与国家出资企业治理体制"
+    en: "SASAC and State-Owned Enterprise Governance Regime"
+    aliases: ["企业国有资产法", "分级出资人职责", "管资本转型", "国企党组前置研究", "战略使命评价", "国有经济增加值核算"]
+
+  POL-2024-third-plenum-fiscal-and-governance-reforms:
+    canonical_zh: "2024 年二十届三中全会财税与国家治理改革方案"
+    en: "2024 CPC 20th Third Plenum Fiscal and State Governance Reform Decision"
+    aliases: ["二十届三中全会决定", "消费税后移下划地方", "中央事权支出上收", "规范地方招商引资优惠", "全国统一大市场", "乡镇履职事项清单"]
