@@ -481,3 +481,18 @@ entities:
     canonical_zh: "2023 年 3 月《党和国家机构改革方案》暨党政合署与两块牌子重塑"
     en: "March 2023 Plan on Reforming Party and State Institutions in China"
     aliases: ["2023党和国家机构改革", "中央金融委与社会工作部组建", "一个机构两块牌子序列重构", "党政合署办公深化"]
+
+  EVT-2023-party-state-institutional-reform:
+    canonical_zh: "2023 年《党和国家机构改革方案》与 2024 年《国务院组织法》修订"
+    en: "2023 Plan on Reforming Party and State Institutions and 2024 Revision of the State Council Organic Law"
+    aliases: ["2023年党和国家机构改革", "2024年国务院组织法修订", "党中央机构改革与国务院法定定位重构", "中央国家机关5%减编"]
+
+  INS-central-commissions-and-social-work-department:
+    canonical_zh: "中共中央议事协调机构、中央金融/科技委与中央社会工作部体制"
+    en: "CCP Central Commissions, Financial/Sci-Tech Commissions, and Central Social Work Department"
+    aliases: ["中央议事协调机构", "中央金融委员会", "中央金融工作委员会", "中央科技委员会", "中央社会工作部", "归口统筹机制"]
+
+  POL-grassroots-burden-reduction-and-duty-list-2024:
+    canonical_zh: "2024 年整治形式主义为基层减负与乡镇街道履职事项清单制度"
+    en: "2024 Provisions on Curbing Formalism, Reducing Grassroots Burdens, and Township/Subdistrict Duty Lists"
+    aliases: ["整治形式主义为基层减负若干规定", "基层减负21条", "乡镇街道履职事项清单", "指尖上的形式主义整治", "清单外事项准入制度"]
