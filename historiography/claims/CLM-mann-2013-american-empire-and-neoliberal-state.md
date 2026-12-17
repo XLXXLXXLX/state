@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2013_sources_of_social_power_v4
 source_file: sources/monographs/mann_2013_sources_of_social_power_v4/ch10_6_neoliberalism_rise_and_faltering_1970.md
+local_source_path: "sources/monographs/mann_2013_sources_of_social_power_v4/ch10_6_neoliberalism_rise_and_faltering_1970.md#L1044-L1057"
 epistemic_tier: A
 supports_concepts:
   - CON-empire-and-frontier-governance
@@ -36,7 +37,7 @@ related_debates:
   - DEB-sovereignty-empire-and-postcolonial-state
 verbatim_quote: "Neoliberalism has also in practice been aligned with conservative politicians seeking to further the 'national interest' against other nations, and to enforce morality, big defense budgets, and zero tolerance police and prison policies – all paradoxically characteristics of powerful states."
 page_anchor: "Ch. 3, 5, 6 & 10; Book pp. 44–56, 86–90, 129–158, 268–321 (PDF pp. 48–60, 90–94, 133–162, 272–325)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

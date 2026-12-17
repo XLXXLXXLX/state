@@ -6,6 +6,7 @@ scholar: SCH-olson-mancur
 scholar_id: SCH-olson-mancur
 source_slug: olson_1982_rise_decline_nations
 source_file: Olson_1982_Rise_and_Decline_of_Nations.epub
+local_source_path: "sources/monographs/olson_1982_rise_decline_nations/ch12_section.md#L20-L37"
 epistemic_tier: A
 targets_cards:
   - CON-corporatism-and-state-society-mediation
@@ -22,7 +23,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "Encompassing organizations have some incentive to make the society in which they operate more prosperous, and an incentive to redistribute income to their members with as little excess burden as possible, and to cease such redistribution unless the amount redistributed is substantial in relation to the social cost of the redistribution."
 page_anchor: "ch10_section.md#L526-L530; ch12_section.md#L20-L37, L456-L472; ch14_section.md#L56-L104, L628-L648, L799-L804"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

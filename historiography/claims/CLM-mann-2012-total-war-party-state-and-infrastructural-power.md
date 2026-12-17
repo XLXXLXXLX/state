@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2012_sources_of_social_power_v3
 source_file: "sources/monographs/mann_2012_sources_of_social_power_v3/ch16_11_the_soviet_alternative_1918_1945.md"
+local_source_path: "sources/monographs/mann_2012_sources_of_social_power_v3/ch16_11_the_soviet_alternative_1918_1945.md#L673-L678"
 epistemic_tier: A
 supports_concepts:
   - THE-infrastructural-vs-despotic-power
@@ -36,7 +37,7 @@ related_debates:
   - DEB-state-formation-war-vs-class
 verbatim_quote: "Stalin and his clique had used intense despotic power that had initially subverted the infrastructural power of the single party state. The regime almost fell apart, but it did not. Surviving party officials toed Stalin's line, as did state administrators. Productivity resumed its upward drift and the military recovered sufficiently to defeat Hitler five years later."
 page_anchor: "ch16_11_the_soviet_alternative_1918_1945.md#L673-L678 (Book p. 361 / PDF p. 371)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

@@ -9,7 +9,7 @@ source_tier: A
 source_slug: "huang_2008_capitalism_chinese_characteristics"
 source_file: "Capitalism with Chinese Characteristics Entrepreneurship and the State (Yasheng Huang).pdf"
 epistemic_tier: A
-local_source_path: "/home/xlx/workspace/state/reading-notes/RN-huang-2008-capitalism-with-chinese-characteristics.md"
+local_source_path: "sources/monographs/huang_2008_capitalism_chinese_characteristics/ch08_one_just_how_capitalist_is_china.md#L1971-L1978"
 original_pages: "Ch. 1, 3–5 (Book pp. 13–24, 39–44, 109–194, 195–232, 233–298 / PDF pp. 33–44, 59–64, 129–214, 215–252, 253–318)"
 page_anchor: "Book pp. 15, 21, 40–43, 114–125, 138–174, 179–198, 210–231, 240–265, 283–289 / PDF pp. 35, 41, 60–63, 134–145, 158–194, 199–218, 230–251, 260–285, 303–309"
 targets_cards:
@@ -40,7 +40,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "In many ways, the Shanghai model is the apex of the development model of the 1990s: The Shanghai leaders designed and presided over this policy model in the late 1980s and in the 1990s expanded this model to the rest of the country in their capacity as national leaders. The Shanghai model possesses the following central elements: an urban bias, heavy-handed interventionism by the state, an investment-intensive growth strategy, and a biased liberalization that privileges FDI over indigenous – especially small-scale – private entrepreneurship."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

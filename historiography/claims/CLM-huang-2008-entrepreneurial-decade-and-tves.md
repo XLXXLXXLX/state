@@ -9,7 +9,7 @@ source_tier: A
 source_slug: "huang_2008_capitalism_chinese_characteristics"
 source_file: "Capitalism with Chinese Characteristics Entrepreneurship and the State (Yasheng Huang).pdf"
 epistemic_tier: A
-local_source_path: "/home/xlx/workspace/state/reading-notes/RN-huang-2008-capitalism-with-chinese-characteristics.md"
+local_source_path: "sources/monographs/huang_2008_capitalism_chinese_characteristics/ch10_two_the_entrepreneurial_decade_part_2.md#L117-L120"
 original_pages: "Ch. 1–3 (Book pp. 18–41, 50–108, 129–151 / PDF pp. 38–61, 70–128, 149–171)"
 page_anchor: "Book pp. 21, 34–38, 53, 66–79, 82, 89–97, 140–151 / PDF pp. 41, 54–58, 73, 86–99, 102, 109–117, 160–171"
 targets_cards:
@@ -32,7 +32,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "TVEs, as used by the Chinese, are a locational concept – enterprises located in the townships and villages. Western economists, on the other hand, understand the term from an ownership perspective – that they are owned by townships and villages."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

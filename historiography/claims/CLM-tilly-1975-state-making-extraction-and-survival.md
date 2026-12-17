@@ -10,7 +10,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: "tilly_1975_formation_national_states"
 source_file: "The Formation of national States in Western Europe (Tilly, Charles, editor Ardant etc.).pdf"
-local_source_path: "/home/xlx/workspace/state/sources/monographs/tilly_1975_formation_national_states/"
+local_source_path: "sources/monographs/tilly_1975_formation_national_states/ch02_pages_51-75.md#L407-L419"
 original_pages: "Ch. 1 (pp. 3-83), Ch. 2 (pp. 84-163), Ch. 3 (pp. 164-242), Ch. 7 (pp. 456-561), Ch. 9 (pp. 601-638)"
 page_anchor: "Book pp. 42, 73, 633 | ch02_pages_51-75.md#L407-L419, ch03_pages_76-100.md#L700-L708, ch26_pages_651-675.md#L27-L44"
 targets_cards:
@@ -44,7 +44,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "The formation of standing armies provided the largest single incentive to extraction and the largest single means of state coercion over the long run of European state-making. Recurrently we find a chain of causation running from (1) change or expansion in land armies to (2) new efforts to extract resources from the subject population to (3) the development of new bureaucracies and administrative innovations to (4) resistance from the subject population to (5) renewed coercion to (6) durable increases in the bulk or extractiveness of the state."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

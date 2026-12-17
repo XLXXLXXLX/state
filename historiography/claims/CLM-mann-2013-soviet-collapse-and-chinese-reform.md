@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2013_sources_of_social_power_v4
 source_file: sources/monographs/mann_2013_sources_of_social_power_v4/ch12_8_the_maoist_alternative_reformed.md
+local_source_path: "sources/monographs/mann_2013_sources_of_social_power_v4/ch12_8_the_maoist_alternative_reformed.md#L1170-L1177"
 epistemic_tier: A
 supports_concepts:
   - CON-party-state-system
@@ -39,7 +40,7 @@ related_debates:
   - DEB-fiscal-extraction-state-capacity
 verbatim_quote: "Thus China could sponsor decentralization, letting loose the market dynamism of local industries and farms, under the umbrella of rules and macroeconomic plans set by a cohesive party-state elite."
 page_anchor: "Ch. 7 & 8; Book pp. 179–245 (PDF pp. 183–249)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2012_sources_of_social_power_v3
 source_file: "sources/monographs/mann_2012_sources_of_social_power_v3/ch12_7_a_half-global_crisis_explaining_the_gr.md"
+local_source_path: "sources/monographs/mann_2012_sources_of_social_power_v3/ch12_7_a_half-global_crisis_explaining_the_gr.md#L1536-L1546"
 epistemic_tier: A
 supports_concepts:
   - CON-macroeconomic-regulation
@@ -39,7 +40,7 @@ related_debates:
   - DEB-capitalist-state-autonomy-and-class
 verbatim_quote: "In all these disparate fields of social life, weaknesses that might never have been exposed were found out as a recession spread and deepened into a Great Depression. This was not a single crisis of a whole system, driven by the inner logic of development of capitalism, whether this might be a striving toward equilibrium and growth (as in neoclassical economics) or toward systemic contradictions (as in Marxism). Rather, it was a rolling concatenation of more specific crises exposed one after another, all becoming connected – but partly contingently so – as the four great transformations – with their own causal chains – collided. This was a structural but not systemic crisis."
 page_anchor: "ch12_7_a_half-global_crisis_explaining_the_gr.md#L1536-L1546 (Book p. 240 / PDF p. 250)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

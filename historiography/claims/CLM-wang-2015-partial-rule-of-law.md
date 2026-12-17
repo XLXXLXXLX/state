@@ -8,7 +8,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: "wang_2015_tying_autocrats_hands"
 source_file: "Wang_2015_Tying_the_Autocrats_Hands.pdf"
-local_source_path: "sources/monographs/wang_2015_tying_autocrats_hands/ [PDF: inbox/Wang_2015_Tying_the_Autocrats_Hands.pdf#pp.15-99,131-148,166-172]"
+local_source_path: "sources/monographs/wang_2015_tying_autocrats_hands/ch10_1_introduction.md#L117-L125"
 original_pages: "Ch. 1–3, 6, 8 (pp. 3–15, 16–49, 50–85, 117–134, 152–158)"
 page_anchor: "pp. 3–7, 16–22, 43–48, 64–85, 117–134, 154–158 [PDF pp. 17–21, 30–36, 57–62, 78–99, 131–148, 168–172]"
 targets_cards: ["CON-constitutionalism-and-rule-of-law", "CON-judiciary-and-prosecution", "CON-authoritarian-regimes", "CON-central-local-relations"]
@@ -16,7 +16,7 @@ debate: "DEB-law-courts-and-state-of-exception"
 supports: []
 rebuts: []
 qualifies: []
-updated_at: "2026-12-10"
+updated_at: "2026-12-17"
 ---
 
 ## 核心论断命题（Thesis）

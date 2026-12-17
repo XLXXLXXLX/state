@@ -5,6 +5,7 @@ scholar: SCH-wade-robert
 scholar_id: SCH-wade-robert
 source_slug: wade_1990_governing_the_market
 source_file: Wade_1990_Governing_the_Market.pdf
+local_source_path: "sources/monographs/wade_1990_governing_the_market/ch07_chapter_1_states_markets_and_industrial.md#L893-L912"
 work_title: "Governing the Market: Economic Theory and the Role of Government in East Asian Industrialization"
 publication_year: 1990
 epistemic_tier: A
@@ -20,7 +21,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "The governed market (GM) theory says that the superiority of East Asian economic performance is due in large measure to a combination of: (1) very high levels of productive investment, making for fast transfer of newer techniques into actual production; (2) more investment in certain key industries than would have occurred in the absence of government intervention; and (3) exposure of many industries to international competition, in foreign markets if not at home."
 page_anchor: "[PDF p. 82-85] / [p. 26-29]; [PDF p. 27, 35-36] / [p. xxvii, xxxv-xxxvi]"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1] 核心论断微摘要

@@ -5,6 +5,7 @@ scholar: "SCH-duverger-maurice"
 scholar_id: "SCH-duverger-maurice"
 source_slug: "duverger_1954_political_parties"
 source_file: "Political Parties Their Organization and Activity in the Modern State (Maurice Duverger).pdf"
+local_source_path: "sources/monographs/duverger_1954_political_parties/ch10_pages_251-275.md#L386-L396"
 epistemic_tier: A
 source_tier: A
 supports_concepts:
@@ -27,7 +28,7 @@ related_debates:
   - DEB-democratic-institutions-and-capitalism
 verbatim_quote: "the simple-majority single-ballot system favours the two-party system. Of all the hypotheses that have been defined in this book, this approaches the most nearly perhaps to a true sociological law. An almost complete correlation is observable between the simple-majority single-ballot system and the two-party system: dualist countries use the simple-majority vote and simple-majority vote countries are dualist."
 page_anchor: "ch10_pages_251-275.md#L386-L396 [p. 217]"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

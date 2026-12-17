@@ -8,6 +8,7 @@ work_title: "Violence and Social Orders: A Conceptual Framework for Interpreting
 publication_year: 2009
 source_slug: north_wallis_weingast_2009_violence_orders
 source_file: "sources/monographs/north_wallis_weingast_2009_violence_orders/ch11_five_the_transition_from_limited_to_open.md"
+local_source_path: "sources/monographs/north_wallis_weingast_2009_violence_orders/ch11_five_the_transition_from_limited_to_open.md#L45-L50"
 epistemic_tier: A
 targets_cards:
   - CON-modern-state
@@ -26,7 +27,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "Three facets of natural state societies are necessary to sustain impersonal relationships among elites. We call these the doorstep conditions because once the doorstep conditions are in place it is possible, but not inevitable, for impersonal relationships among elites to generate incentives to open access in the polity and economy. The three doorstep conditions are: DC #1. Rule of law for elites. DC #2. Perpetually lived organizations in the public and private spheres. DC #3. Consolidated control of the military."
 page_anchor: "epub:text/part0011.html (Ch. 5, Sec. 5.2) | ch11_five_the_transition_from_limited_to_open.md#L45-L50"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

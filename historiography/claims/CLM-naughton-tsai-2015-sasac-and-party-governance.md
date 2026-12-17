@@ -8,7 +8,7 @@ source_tier: A
 source_slug: "naughton_tsai_2015_state_capitalism"
 source_file: "Naughton_Tsai_2015_State_Capitalism_China.pdf"
 epistemic_tier: A
-local_source_path: "/home/xlx/workspace/state/reading-notes/RN-naughton-tsai-2015-state-capitalism.md"
+local_source_path: "sources/monographs/naughton_tsai_2015_state_capitalism/ch13_section_i_evolution_of_the_state_sector.md#L977-L985"
 original_pages: "Ch. 1–5, 7–8 (Book pp. 1–153, 201–239 / PDF pp. 21–173, 221–259)"
 page_anchor: "Book pp. 11, 37–38, 47–69, 83–95, 110–149, 204–220, 227–235 / PDF pp. 31, 57–58, 67–89, 103–115, 130–169, 224–240, 247–255"
 targets_cards:
@@ -28,7 +28,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "ownership agency ... 'both wealthy and weak' ... 'incentivized hierarchy' ... 'would not carry out privatization' ... 'insulating from political interference'"
-updated_at: "2026-12-10"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

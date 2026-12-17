@@ -8,7 +8,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: "wang_2015_tying_autocrats_hands"
 source_file: "Wang_2015_Tying_the_Autocrats_Hands.pdf"
-local_source_path: "sources/monographs/wang_2015_tying_autocrats_hands/ [PDF: inbox/Wang_2015_Tying_the_Autocrats_Hands.pdf#pp.41-57,100-130,149-165,176-195]"
+local_source_path: "sources/monographs/wang_2015_tying_autocrats_hands/ch16_7_when_do_authoritarian_rulers_invest_in.md#L753-L759"
 original_pages: "Ch. 2, 4, 5, 7, Appendix B (pp. 27–43, 86–102, 103–116, 135–151, 162–181)"
 page_anchor: "pp. 27–42, 89–101, 108–116, 136–151 [PDF pp. 41–56, 103–115, 122–130, 150–165]"
 targets_cards: ["CON-judiciary-and-prosecution", "CON-constitutionalism-and-rule-of-law", "CON-fiscal-taxation-system", "CON-regulatory-state-and-antitrust"]
@@ -16,7 +16,7 @@ debate: "DEB-law-courts-and-state-of-exception"
 supports: []
 rebuts: []
 qualifies: []
-updated_at: "2026-12-10"
+updated_at: "2026-12-17"
 ---
 
 ## 核心论断命题（Thesis）

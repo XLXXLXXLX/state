@@ -6,6 +6,7 @@ scholar: SCH-olson-mancur
 scholar_id: SCH-olson-mancur
 source_slug: olson_1982_rise_decline_nations
 source_file: Olson_1982_Rise_and_Decline_of_Nations.epub
+local_source_path: "sources/monographs/olson_1982_rise_decline_nations/ch10_section.md#L227-L239"
 epistemic_tier: A
 targets_cards:
   - CON-corruption-rent-seeking-and-anticorruption
@@ -22,7 +23,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "In short, the typical organization for collective action within a society will, at least if it represents only a narrow segment of the society, have little or no incentive to make any significant sacrifices in the interest of the society; it can best serve its members' interests by striving to seize a larger share of a society's production for them."
 page_anchor: "ch10_section.md#L149-L150, L227-L239, L685-L688, L836-L839; ch12_section.md#L73-L74; ch18_section.md#L682-L692"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

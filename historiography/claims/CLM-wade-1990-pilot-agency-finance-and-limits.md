@@ -5,6 +5,7 @@ scholar: SCH-wade-robert
 scholar_id: SCH-wade-robert
 source_slug: wade_1990_governing_the_market
 source_file: Wade_1990_Governing_the_Market.pdf
+local_source_path: "sources/monographs/wade_1990_governing_the_market/ch15_chapter_9_politics_of_investment_and_ind.md#L1875-L1895"
 work_title: "Governing the Market: Economic Theory and the Role of Government in East Asian Industrialization"
 publication_year: 1990
 epistemic_tier: A
@@ -24,7 +25,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "In terms of Chalmers Johnson's model of the developmental state, Taiwan meets the 'bureaucratic autonomy' condition but fails to meet the 'public-private cooperation' condition. The policy network between government and private firms is, in general, only thinly developed. ... Yet it seems that the bureaucracy has learned—somehow—to be good at filtering out the issues or demands that really matter and giving them prompt attention."
 page_anchor: "[PDF p. 282, 351] / [p. 226, 295]; [PDF p. 251-352, 443-449] / [p. 195-296, 387-393]"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1] 核心论断微摘要

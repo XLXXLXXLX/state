@@ -5,6 +5,7 @@ scholar: SCH-piketty-thomas
 scholar_id: SCH-piketty-thomas
 source_slug: piketty_2020_capital_ideology
 source_file: Piketty_2020_Capital_and_Ideology.epub
+local_source_path: "sources/monographs/piketty_2020_capital_ideology/ch15_ten.md#L439-L444"
 epistemic_tier: A
 targets_cards:
   - CON-fiscal-taxation-system
@@ -23,7 +24,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "It was the conjunction of two complementary visions of the purpose of taxation (to reduce inequalities and to pay state expenses) that made it possible to transform ownership societies into social-democratic societies."
 page_anchor: "ch15_ten.md#L442; ch04_introduction.md#L33,L42-L43; ch17_the_united_states_an_early_leader_in_pri.md#L367-L368; ch18_twelve.md#L312; ch19_thirteen.md#L297-L298"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 # 论断：财政社会国家跃迁、有产制政体流变与新有产制逆转

@@ -5,6 +5,7 @@ scholar: "SCH-pierson-paul"
 scholar_id: "SCH-pierson-paul"
 source_slug: pierson_2004_politics_in_time
 source_file: "Politics in Time History, Institutions, and Social Analysis (Paul Pierson).pdf"
+local_source_path: "sources/monographs/pierson_2004_politics_in_time/ch01_pages_26-50.md#L511-L518"
 epistemic_tier: A
 supports_concepts:
   - "CON-state-formation"
@@ -23,7 +24,7 @@ related_cards:
 related_debates: []
 verbatim_quote: "The reason to emphasize these characteristics of public goods is that they help to explain a second fundamental feature of political systems: their key elements are generally compulsory rather than voluntary. The exercise of authority-to be blunt, coercion-combined with a complex array of complementary institutions designed to circumscribe and legitimate that authority, is necessary to generate collective provision. Legally binding rules are not just a foundation for political activity (like property rights in the economy). They are instead the very essence of politics (Lindblom 1977; Moe 1990, 2003)."
 page_anchor: "pp. 30-44 (PDF pp. 35-49) | ch01_pages_26-50.md#L511-L518"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

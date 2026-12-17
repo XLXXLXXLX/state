@@ -8,7 +8,7 @@ source_tier: A
 source_slug: "naughton_tsai_2015_state_capitalism"
 source_file: "Naughton_Tsai_2015_State_Capitalism_China.pdf"
 epistemic_tier: A
-local_source_path: "/home/xlx/workspace/state/reading-notes/RN-naughton-tsai-2015-state-capitalism.md"
+local_source_path: "sources/monographs/naughton_tsai_2015_state_capitalism/ch12_1_introduction_state_capitalism_and_the.md#L469-L477"
 original_pages: "Ch. 1–3, 6, 9 (Book pp. 1–24, 27–71, 154–198, 240–264 / PDF pp. 21–44, 47–91, 174–218, 260–284)"
 page_anchor: "Book pp. 10, 17–20, 31–44, 49–52, 62–66, 162–196, 244–261 / PDF pp. 30, 37–40, 51–64, 69–72, 82–86, 182–216, 264–281"
 targets_cards:
@@ -28,7 +28,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "Communist Party–managed state capitalism ... 'growing out of the plan' ... 'fragmented and contested' ... 'managed competition' ... 'defensive national champions' ... 'Fight for the Middle'"
-updated_at: "2026-12-10"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

@@ -5,6 +5,7 @@ scholar: "SCH-duverger-maurice"
 scholar_id: "SCH-duverger-maurice"
 source_slug: "duverger_1954_political_parties"
 source_file: "Political Parties Their Organization and Activity in the Modern State (Maurice Duverger).pdf"
+local_source_path: "sources/monographs/duverger_1954_political_parties/ch00_pages_1-25.md#L660-L667"
 epistemic_tier: A
 source_tier: A
 supports_concepts:
@@ -27,7 +28,7 @@ related_debates:
   - DEB-democratic-institutions-and-capitalism
 verbatim_quote: "For present-day parties are distinguished far less by their programme or the class of their members than by the nature of their organization. A party is a community with a particular structure. Modern parties are characterized primarily by their anatomy. The protozoa of former periods have been succeeded by the twentieth-century party with its complicated and differentiated organism."
 page_anchor: "ch00_pages_1-25.md#L660-L667 [p. xv]"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

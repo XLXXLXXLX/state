@@ -5,6 +5,7 @@ scholar: "SCH-pierson-paul"
 scholar_id: "SCH-pierson-paul"
 source_slug: pierson_2004_politics_in_time
 source_file: "Politics in Time History, Institutions, and Social Analysis (Paul Pierson).pdf"
+local_source_path: "sources/monographs/pierson_2004_politics_in_time/ch06_pages_151-175.md#L993-L996"
 epistemic_tier: A
 supports_concepts:
   - "CON-democratic-institutions"
@@ -24,7 +25,7 @@ related_cards:
 related_debates: []
 verbatim_quote: "If institutional development is understood as an unfolding historical process, it is simply a mistake to juxtapose theories of institutional stability and theories of institutional change. One cannot have one without the other."
 page_anchor: "pp. 103-166 (PDF pp. 108-171) | ch06_pages_151-175.md#L993-L996"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

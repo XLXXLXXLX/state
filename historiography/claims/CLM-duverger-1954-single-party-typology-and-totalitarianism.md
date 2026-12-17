@@ -5,6 +5,7 @@ scholar: "SCH-duverger-maurice"
 scholar_id: "SCH-duverger-maurice"
 source_slug: "duverger_1954_political_parties"
 source_file: "Political Parties Their Organization and Activity in the Modern State (Maurice Duverger).pdf"
+local_source_path: "sources/monographs/duverger_1954_political_parties/ch11_pages_276-300.md#L1553-L1560"
 epistemic_tier: A
 source_tier: A
 supports_concepts:
@@ -29,7 +30,7 @@ related_debates:
   - DEB-authoritarian-resilience-and-breakdown
 verbatim_quote: "It is true that the totalitarian nature of a party drives it to suppress all other parties if it can: but the tendency to unity is a consequence of its totalitarian nature more than a cause. A party tends to become the only one because its structure is totalitarian, it does not adopt a totalitarian structure because of a desire to become the only party: this seems at least to be the point from which development originates."
 page_anchor: "ch11_pages_276-300.md#L1553-L1560 [p. 256]"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

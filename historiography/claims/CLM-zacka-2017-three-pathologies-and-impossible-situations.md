@@ -8,7 +8,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: zacka_2017_when_state_meets_street
 source_file: Zacka_2017_When_the_State_Meets_the_Street.pdf
-local_source_path: "sources/monographs/zacka_2017_when_state_meets_street/ch05_chapter_2_three_pathologies_the_indiffer.md#L41-L51"
+local_source_path: "sources/monographs/zacka_2017_when_state_meets_street/ch09_2_three_pathologies_the_indifferent_the.md#L41-L51"
 original_pages: "[PDF pp. 81, 111–113, 136–142, 219–220, 241–250] (book pp. 67, 97–99, 122–128, 205–206, 227–236)"
 page_anchor: "PDF pp. 81, 112, 141, 220, 243, 250 / book pp. 67, 98, 127, 206, 229, 236"
 targets_cards: ["CON-street-level-bureaucracy", "THE-lipsky-street-level-bureaucracy", "CON-welfare-state-and-social-reproduction"]
@@ -19,7 +19,7 @@ supports: ["CLM-lipsky-1980-rationing-and-client-processing"]
 rebuts: []
 qualifies: ["CLM-lipsky-1980-discretion-and-policy-making"]
 verbatim_quote: "These dispositions are troubling not because they incite bureaucrats to transgress the boundaries of their role but because they involve reductive, or overly specialized, takes on the role. They are, moreover, insidious; those who fall prey to them can fail to live up to their responsibilities even as they remain well intentioned, civic-minded, and within the scope of their prerogatives."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

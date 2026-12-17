@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2013_sources_of_social_power_v4
 source_file: sources/monographs/mann_2013_sources_of_social_power_v4/ch18_12_global_crisis_climate_change.md
+local_source_path: "sources/monographs/mann_2013_sources_of_social_power_v4/ch18_12_global_crisis_climate_change.md#L924-L941"
 epistemic_tier: A
 supports_concepts:
   - CON-sovereignty-and-interstate-system
@@ -37,7 +38,7 @@ related_debates:
   - DEB-state-formation-war-vs-class
 verbatim_quote: "Whereas the civilizing of capitalism so far has consisted of individual state regulation, raising the bars of national cages, this next stage of the civilizing process must lower those bars. For climate change is also an externality for states."
 page_anchor: "Ch. 9, 11, 12 & 13; Book pp. 246–267, 322–432 (PDF pp. 250–271, 326–436)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

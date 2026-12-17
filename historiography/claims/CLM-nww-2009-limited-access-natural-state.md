@@ -8,6 +8,7 @@ work_title: "Violence and Social Orders: A Conceptual Framework for Interpreting
 publication_year: 2009
 source_slug: north_wallis_weingast_2009_violence_orders
 source_file: "sources/monographs/north_wallis_weingast_2009_violence_orders/ch07_one_the_conceptual_framework.md"
+local_source_path: "sources/monographs/north_wallis_weingast_2009_violence_orders/ch07_one_the_conceptual_framework.md#L221-L224"
 epistemic_tier: A
 targets_cards:
   - CON-state-formation
@@ -22,7 +23,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "The natural state reduces the problem of endemic violence through the formation of a dominant coalition whose members possess special privileges. The logic of the natural state follows from how it solves the problem of violence. Elites – members of the dominant coalition – agree to respect each other's privileges, including property rights and access to resources and activities. By limiting access to these privileges to members of the dominant coalition, elites create credible incentives to cooperate rather than fight among themselves. Because elites know that violence will reduce their own rents, they have incentives not to fight. Furthermore, each elite understands that other elites face similar incentives. In this way, the political system of a natural state manipulates the economic system to produce rents that then secure political order."
 page_anchor: "epub:text/part0007.html (Ch. 1, Sec. 1.3) | ch07_one_the_conceptual_framework.md#L223"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

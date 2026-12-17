@@ -10,7 +10,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: "tilly_1975_formation_national_states"
 source_file: "The Formation of national States in Western Europe (Tilly, Charles, editor Ardant etc.).pdf"
-local_source_path: "/home/xlx/workspace/state/sources/monographs/tilly_1975_formation_national_states/"
+local_source_path: "sources/monographs/tilly_1975_formation_national_states/ch16_pages_401-425.md#L420-L428"
 original_pages: "Ch. 5 (pp. 328-379), Ch. 6 (pp. 380-455)"
 page_anchor: "Book pp. 392, 454 | ch16_pages_401-425.md#L420-L428, ch18_pages_451-475.md#L930-L948"
 targets_cards:
@@ -43,7 +43,7 @@ supports: []
 rebuts: []
 qualifies: []
 verbatim_quote: "In the last analysis, the food riot was only an epiphenomenon. Below the surface raged a long struggle by builders of states to secure the survival of the people most dependent on them and most inclined to serve their ends, a struggle to wrest the means of subsistence from a fiercely reluctant peasantry. It paralleled the struggle to extract labor (most notably via corvees and conscription) and wealth (most notably via taxation). It complemented those struggles. For a long time, the life of the state depended on the success of the battle for food."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

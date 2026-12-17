@@ -5,6 +5,7 @@ scholar: SCH-piketty-thomas
 scholar_id: SCH-piketty-thomas
 source_slug: piketty_2020_capital_ideology
 source_file: Piketty_2020_Capital_and_Ideology.epub
+local_source_path: "sources/monographs/piketty_2020_capital_ideology/ch22_the_brahmin_left_and_the_question_of_soc.md#L243-L248"
 epistemic_tier: A
 targets_cards:
   - CON-electoral-politics
@@ -23,7 +24,7 @@ supports_concepts:
 related_debates: []
 verbatim_quote: "At bottom, the Brahmin left and merchant right embody two different forms of legitimacy. Indeed, this system of dual elites in a sense represents a return to the deep logic of premodern trifunctional society based on power sharing between intellectual and warrior elites, except that the warriors have been replaced by merchants (because security of goods and persons is now assured by the centralized state)."
 page_anchor: "ch22_the_brahmin_left_and_the_question_of_soc.md#L244,L395; ch21_fourteen.md#L44,L246; ch24_sixteen.md#L72; ch25_ending_the_permanent_european_public_deb.md#L204-L205; ch26_seventeen.md#L579"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 # 论断：“婆罗门左翼 vs 商人右翼”双重精英极化与政党裂隙重组

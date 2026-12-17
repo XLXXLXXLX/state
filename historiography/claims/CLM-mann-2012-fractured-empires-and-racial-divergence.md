@@ -6,6 +6,7 @@ scholar: "SCH-mann-michael"
 scholar_id: "SCH-mann-michael"
 source_slug: mann_2012_sources_of_social_power_v3
 source_file: "sources/monographs/mann_2012_sources_of_social_power_v3/ch07_2_globalization_imperially_fractured_the.md"
+local_source_path: "sources/monographs/mann_2012_sources_of_social_power_v3/ch07_2_globalization_imperially_fractured_the.md#L25-L28"
 epistemic_tier: A
 supports_concepts:
   - CON-empire-and-frontier-governance
@@ -30,7 +31,7 @@ related_debates:
   - DEB-sovereignty-empire-and-postcolonial-state
 verbatim_quote: "I define an empire as a centralized, hierarchical system of rule acquired and maintained by coercion through which a core territory dominates peripheral territories, serves as the intermediary for their main interactions, and channels resources from and between the peripheries."
 page_anchor: "ch07_2_globalization_imperially_fractured_the.md#L25-L28 (Book p. 17 / PDF p. 27)"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

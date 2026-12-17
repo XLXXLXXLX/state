@@ -8,7 +8,7 @@ source_tier: A
 epistemic_tier: A
 source_slug: zacka_2017_when_state_meets_street
 source_file: Zacka_2017_When_the_State_Meets_the_Street.pdf
-local_source_path: "sources/monographs/zacka_2017_when_state_meets_street/ch04_chapter_1_street-level_discretion.md#L127-L185"
+local_source_path: "sources/monographs/zacka_2017_when_state_meets_street/ch08_1_street-level_discretion.md#L127-L185"
 original_pages: "[PDF pp. 49–51, 62–79, 173–213, 261–264] (book pp. 35–37, 48–65, 159–199, 247–250)"
 page_anchor: "PDF pp. 50–51, 78–79, 173–174, 196–198, 262 / book pp. 36–37, 64–65, 159–160, 182–184, 248"
 targets_cards: ["CON-street-level-bureaucracy", "THE-lipsky-street-level-bureaucracy", "CON-grassroots-governance"]
@@ -19,7 +19,7 @@ supports: ["CLM-lipsky-1980-discretion-and-policy-making"]
 rebuts: []
 qualifies: ["CLM-lipsky-1980-rationing-and-client-processing"]
 verbatim_quote: "The idea that discretion over questions of value might be justified at the street level also runs against a deeply ingrained normative ideal of bureaucracy as a neutral conduit for policy implementation. This ideal—which I will call following Evelyn Brodkin the “compliance model” of bureaucratic responsibility—holds that bureaucrats should be concerned only with devising ways to attain the policy goals chosen by elected representatives."
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]

@@ -5,6 +5,7 @@ scholar: "SCH-pierson-paul"
 scholar_id: "SCH-pierson-paul"
 source_slug: pierson_2004_politics_in_time
 source_file: "Politics in Time History, Institutions, and Social Analysis (Paul Pierson).pdf"
+local_source_path: "sources/monographs/pierson_2004_politics_in_time/ch04_pages_101-125.md#L379-L382"
 epistemic_tier: A
 supports_concepts:
   - "CON-state-formation"
@@ -22,7 +23,7 @@ related_cards:
 related_debates: []
 verbatim_quote: "In some settings, analysts can be misled about the very character of the outcomes they investigate because they fail to recognize how slowly those outcomes unfold. In others, a focus on correlations at a moment in time can lead to mistaken claims about causation."
 page_anchor: "pp. 63-102 (PDF pp. 68-107) | ch04_pages_101-125.md#L379-L382"
-updated_at: "2026-12-15"
+updated_at: "2026-12-17"
 ---
 
 ## [T1]
