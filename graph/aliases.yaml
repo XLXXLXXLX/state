@@ -536,3 +536,18 @@ entities:
     canonical_zh: "2024 年二十届三中全会财税与国家治理改革方案"
     en: "2024 CPC 20th Third Plenum Fiscal and State Governance Reform Decision"
     aliases: ["二十届三中全会决定", "消费税后移下划地方", "中央事权支出上收", "规范地方招商引资优惠", "全国统一大市场", "乡镇履职事项清单"]
+
+  INS-digital-government-and-national-data-bureau:
+    canonical_zh: "数字政府建设与国家数据局治理体制"
+    en: "Digital Government Architecture and the National Data Bureau"
+    aliases: ["国家数据局", "数字政府建设指导意见", "国发〔2022〕14号", "一网通办", "一网统管", "全国一体化政务大数据体系", "指尖上的形式主义"]
+
+  POL-open-government-information-regulations-2019:
+    canonical_zh: "政府信息公开制度与 2019 年《政府信息公开条例》"
+    en: "Open Government Information Regime and the 2019 Revised Regulations"
+    aliases: ["政府信息公开条例", "国务院令第711号", "以公开为常态不公开为例外", "三安全一稳定", "过程性信息", "依申请公开"]
+
+  POL-prc-data-security-law-2021:
+    canonical_zh: "2021 年《数据安全法》与国家数据安全分级治理体制"
+    en: "2021 PRC Data Security Law and Classified Data Governance Regime"
+    aliases: ["中华人民共和国数据安全法", "核心数据", "重要数据", "数据分类分级保护", "数据安全审查", "总体国家安全观"]
