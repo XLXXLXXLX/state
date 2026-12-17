@@ -1,0 +1,12 @@
+slug: prc_2018_civil_servant_law
+title: 中华人民共和国公务员法（2018年修订）
+author: 全国人民代表大会常务委员会
+year: 2018
+source_tier: S
+source_type: primary_statute
+source_url: https://www.shanwei.gov.cn/attachment/0/48/48938/937561.pdf
+language: zh
+chapters:
+  - file: ch01_prc_civil_servant_law_2018.md
+    lines: 133
+    chars: 12075
