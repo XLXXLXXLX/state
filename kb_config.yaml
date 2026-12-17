@@ -36,8 +36,8 @@ epistemology:
     - "grassroots-ethnography"
 
 pack_budget:
-  small_bundle_max_chars: 53500
-  large_bundle_max_chars: 63500
+  small_bundle_max_chars: 65000
+  large_bundle_max_chars: 72000
   small_bundle_card_limit: 3
   default_max_tl_level: 2
 
