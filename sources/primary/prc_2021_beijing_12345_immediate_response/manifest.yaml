@@ -1,0 +1,10 @@
+slug: prc_2021_beijing_12345_immediate_response
+title: "北京市接诉即办工作条例（2021年9月24日北京市人大常委会通过）"
+source_url: "https://www.beijing.gov.cn/zhengce/dfxfg/202109/t20210925_2501573.html"
+epistemic_tier: "S"
+needs_ocr: false
+ingested_at: "2026-12-18"
+chapters:
+  - file: "ch01_beijing_immediate_response_regulations_2021.md"
+    lines: 112
+    chars: 5695
