@@ -751,3 +751,18 @@ entities:
     canonical_zh: "安全生产“三管三必须”、属地监管与高压追责体制（2021修正《安全生产法》）"
     en: "PRC Work Safety \"Three Musts\", Territorial Supervision, and High-Penalty Liability Regime (2021 Amended Work Safety Law)"
     aliases: ["2021安全生产法", "三管三必须", "全员安全生产责任制", "双重预防机制", "强制安全生产责任保险", "安全生产检察公益诉讼", "按日连续处罚", "属地安全监管"]
+
+  POL-prc-energy-security-planning-and-transition-regime-2024:
+    canonical_zh: "能源安全统筹、分级规划、市场开放与绿碳转型体制（2024《能源法》）"
+    en: "PRC Energy Security, Hierarchical Planning, Market Access, and Green Transition Regime (2024 Energy Law)"
+    aliases: ["2024能源法", "能源安全新战略", "能耗双控向碳排放双控转型", "可再生能源电力消纳保障机制", "绿色电力证书制度", "管网公平开放", "企业社会责任储备", "能源应急保供"]
+
+  POL-prc-food-security-and-farmland-governance-regime-2023:
+    canonical_zh: "粮食安全保障与耕地保护治理体制（2023《粮食安全保障法》）"
+    en: "PRC Food Security Guarantee and Farmland Governance Regime (2023 Food Security Law)"
+    aliases: ["2023粮食安全保障法", "粮食安全党政同责", "耕地占补平衡双验收", "永久基本农田红线", "企业社会责任储备", "粮食主产区利益补偿机制", "省际横向利益补偿", "粮食应急征用体制"]
+
+  POL-prc-rural-revitalization-and-urban-rural-integration-2021:
+    canonical_zh: "乡村振兴促进与城乡融合发展体制（2021《乡村振兴促进法》）"
+    en: "PRC Rural Revitalization Promotion and Urban-Rural Integration Regime (2021 Rural Revitalization Promotion Law)"
+    aliases: ["2021乡村振兴促进法", "五大振兴", "农业农村四个优先", "三治融合", "涉农资金统筹整合", "土地出让收入取之于农主要用之于农", "防返贫动态监测", "县域城乡融合"]
