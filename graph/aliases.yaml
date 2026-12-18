@@ -796,3 +796,18 @@ entities:
     canonical_zh: "两用物项出口管制、分层许可与域外战略贸易规制体制（2024《两用物项出口管制条例》）"
     en: "PRC Dual-Use Export Control, Tiered Licensing, and Extraterritorial Strategic Trade Regime (2024)"
     aliases: ["两用物项出口管制条例", "国务院令第792号", "统一两用物项出口管制清单", "关注名单与管控名单", "通用许可与登记凭证", "第49条域外管辖", "反外国出口管制现场核查"]
+
+  INS-prc-infectious-disease-control-and-cdc-system-2025:
+    canonical_zh: "传染病防控、疾控局分权、多点触发监测与比例原则约束体制（2025修订《传染病防治法》）"
+    en: "PRC Infectious Disease Control, CDC Bureau Division, Multi-Trigger Surveillance, and Proportionality Regime (2025 Revised Law)"
+    aliases: ["2025传染病防治法", "国家疾控局体制", "多点触发监测预警体系", "传染病网络直报与排除免责", "乙类甲管动态启停机制", "疫情控制比例原则", "基层群防群控与生活就医保障"]
+
+  INS-prc-public-healthcare-and-tiered-medical-system:
+    canonical_zh: "基本医疗卫生公益性办医、分级诊疗与综合监管体制（2019《基本医疗卫生与健康促进法》）"
+    en: "PRC Public-Welfare Healthcare, Tiered Medical Delivery, and Comprehensive Health Regulation System (2019 Basic Healthcare and Health Promotion Law)"
+    aliases: ["基本医疗卫生与健康促进法", "分级诊疗制度", "医疗联合体", "家庭医生签约服务", "基本药物制度", "基本公共卫生服务", "卫生健康综合监管体系", "三医联动"]
+
+  POL-prc-medical-security-law-and-fund-governance-2026:
+    canonical_zh: "多层次全民医疗保障、基金省级统筹与智能监管体制（2026《医疗保障法》）"
+    en: "PRC Multi-Tier Medical Security, Provincial Fund Pooling, and Smart Supervision Regime (2026 Medical Security Law)"
+    aliases: ["2026医疗保障法", "中华人民共和国医疗保障法", "多层次医疗保障体系", "医保省级统筹", "参保长效机制", "药品耗材集中采购", "多元复合式医保支付", "医保基金动态智能监控", "长期护理保险制度"]
