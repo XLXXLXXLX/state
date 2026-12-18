@@ -1,0 +1,15 @@
+slug: prc_2021_trade_union_law
+title: "中华人民共和国工会法（2021年修正）"
+author: "全国人民代表大会常务委员会"
+year: 2021
+source_type: primary_statute
+source_tier: S
+language: zh
+acquired_at: "2026-12-19"
+source_url: "https://rsj.beijing.gov.cn/xxgk/tzgg/202203/P020220314332312298605.pdf"
+needs_ocr: false
+files:
+  - path: "ch01_prc_trade_union_law_2021.md"
+    title: "中华人民共和国工会法（2021年修正）"
+    lines: 249
+    chars: 7131

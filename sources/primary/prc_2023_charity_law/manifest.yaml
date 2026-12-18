@@ -1,0 +1,15 @@
+slug: prc_2023_charity_law
+title: "中华人民共和国慈善法（2023年修正）"
+author: "全国人民代表大会常务委员会"
+year: 2023
+source_type: primary_statute
+source_tier: S
+language: zh
+acquired_at: "2026-12-19"
+source_url: "https://mzj.wuhan.gov.cn/bmfw/shzz/shzzzcfg/sjzcfg/202409/t20240919_2457007.shtml"
+needs_ocr: false
+files:
+  - path: "ch01_prc_charity_law_2023.md"
+    title: "中华人民共和国慈善法（2023年修正）"
+    lines: 577
+    chars: 14739
