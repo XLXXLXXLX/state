@@ -586,3 +586,18 @@ entities:
     canonical_zh: "中国立法权限划分与法规备案审查体制（2023《立法法》）"
     en: "PRC Legislative Competence Allocation and Filing-and-Review Regime (2023 Legislation Law)"
     aliases: ["中华人民共和国立法法", "法律保留事项", "税收法定原则", "设区的市地方立法权", "区域协同立法", "基层立法联系点", "合宪性审查", "法规备案审查制度"]
+
+  INS-prc-land-finance-and-land-administration-regime:
+    canonical_zh: "中国土地财政、征地制度与集体经营性建设用地入市体制"
+    en: "PRC Land Finance, Expropriation Regime, and Collective Commercial Construction Land Marketization"
+    aliases: ["2019土地管理法", "土地财政", "六类公共利益征地清单", "区片综合地价", "农用地转用审批", "集体经营性建设用地入市", "永久基本农田保护", "成片开发征收"]
+
+  POL-prc-central-local-fiscal-powers-reform-2016:
+    canonical_zh: "中央与地方财政事权和支出责任划分改革（国发〔2016〕49号）"
+    en: "PRC Central-Local Fiscal Powers and Expenditure Responsibilities Division Reform (State Council Document No. 49 of 2016)"
+    aliases: ["国发〔2016〕49号", "财政事权与支出责任划分", "中央事权地方事权共同财政事权", "适度加强中央事权", "省以下财政体制改革", "基层三保压力"]
+
+  POL-prc-local-debt-doc43-and-lgfv-governance:
+    canonical_zh: "地方政府性债务管理与城投平台剥离改革（国发〔2014〕43号）"
+    en: "PRC Local Government Debt Governance and LGFV Separation Reform (State Council Document No. 43 of 2014)"
+    aliases: ["国发〔2014〕43号", "修明渠堵暗道", "剥离融资平台政府融资职能", "中央政府不救助原则", "一般债与专项债限额管理", "存量债务置换", "隐性债务治理"]
