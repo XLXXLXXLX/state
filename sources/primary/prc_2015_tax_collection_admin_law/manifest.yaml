@@ -1,0 +1,13 @@
+slug: prc_2015_tax_collection_admin_law
+title: "中华人民共和国税收征收管理法（2015年修正）"
+author: "全国人民代表大会常务委员会"
+year: 2015
+source_tier: S
+source_type: primary_statute
+source_url: "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/swzsgl/200609/t284229.html"
+acquired_at: "2026-12-18"
+chapters:
+  - file: ch01_prc_tax_collection_admin_law_2015.md
+    title: "中华人民共和国税收征收管理法（2015年修正）（全文）"
+    lines: 386
+    chars: 12046
