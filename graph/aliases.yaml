@@ -691,3 +691,18 @@ entities:
     canonical_zh: "政府采购制度与财政支出规范化体制（2014修正《政府采购法》）"
     en: "PRC Government Procurement System and Fiscal Expenditure Control Regime (2014 Amendment)"
     aliases: ["政府采购法", "集中采购与分散采购", "管采分离", "公开招标为主", "质疑与投诉机制", "财政部门政府采购监管", "围标串标治理", "年底突击花钱", "中小企业政府采购预留", "两法并行"]
+
+  INS-prc-cac-and-cybersecurity-governance-system:
+    canonical_zh: "国家网信办统筹协调与网络安全治理体制（2016/2025修正《网络安全法》）"
+    en: "Cyberspace Administration of China Coordination and Cybersecurity Governance System (2016/2025 Amended Cybersecurity Law)"
+    aliases: ["国家网信办", "中央网信办", "网络安全法", "网络安全等级保护制度", "关键信息基础设施安全保护", "网络实名制", "人工智能安全治理", "网络空间主权", "网络安全审查"]
+
+  POL-prc-personal-information-protection-and-digital-rights-2021:
+    canonical_zh: "个人信息保护与国家机关数据处理规范体制（2021《个人信息保护法》）"
+    en: "PRC Personal Information Protection Law, State Organ Data Limits, and Digital Rights Regime (2021)"
+    aliases: ["个人信息保护法", "个保法", "告知同意原则", "最小必要原则", "国家机关处理个人信息", "自动化决策透明度", "重要互联网平台守门人义务", "个人信息出境安全评估", "个人信息保护公益诉讼"]
+
+  POL-prc-state-secrets-and-work-secrets-governance-2024:
+    canonical_zh: "保密工作领导体制、国家秘密与工作秘密治理制度（2024修订《保守国家秘密法》）"
+    en: "PRC State Secrets Leadership Regime, Classification Authority, and Work Secrets Governance (2024 Revision)"
+    aliases: ["保守国家秘密法", "保密法", "党管保密", "中央保密委员会", "国家保密局", "绝密机密秘密三级定密", "脱密期管理", "工作秘密", "数据汇聚关联泄密防控"]
