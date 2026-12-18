@@ -676,3 +676,18 @@ entities:
     canonical_zh: "行政许可制度与“放管服”行政审批改革（2019修正《行政许可法》）"
     en: "PRC Administrative Licensing Regime and Fangguanfu Approval Reform (2019 Amendment)"
     aliases: ["2019行政许可法", "行政许可法", "四类不设许可", "相对集中行政许可权", "信赖保护原则", "禁止强制技术转让", "审管分离", "行政审批局"]
+
+  INS-prc-tax-administration-and-collection-system:
+    canonical_zh: "国家税务总局垂直征管与税收征收管理体制（2015修正《税收征管法》与国地税合并）"
+    en: "State Taxation Administration Vertical Collection and Tax Administration System (2015 Tax Collection Law and 2018 Merger)"
+    aliases: ["国家税务总局", "税收征收管理法", "国地税合并", "金税工程", "以票控税", "税收保全与强制执行", "纳税前置与复议前置", "禁止越权减免税", "过头税", "双重领导垂直征管"]
+
+  POL-prc-anti-monopoly-and-unified-market-regulation-2022:
+    canonical_zh: "反垄断、规制行政性垄断与全国统一大市场监管体制（2022修正《反垄断法》）"
+    en: "PRC Anti-Monopoly Law, Regulation of Administrative Monopoly, and Unified National Market Supervision Regime (2022 Amendment)"
+    aliases: ["反垄断法", "公平竞争审查制度", "行政性垄断", "全国统一大市场", "平台经济反垄断", "经营者集中分类分级审查", "反垄断公益诉讼", "约谈整改机制", "安全港规则", "市场监管总局反垄断执法"]
+
+  POL-prc-government-procurement-and-fiscal-spending-control-2014:
+    canonical_zh: "政府采购制度与财政支出规范化体制（2014修正《政府采购法》）"
+    en: "PRC Government Procurement System and Fiscal Expenditure Control Regime (2014 Amendment)"
+    aliases: ["政府采购法", "集中采购与分散采购", "管采分离", "公开招标为主", "质疑与投诉机制", "财政部门政府采购监管", "围标串标治理", "年底突击花钱", "中小企业政府采购预留", "两法并行"]
