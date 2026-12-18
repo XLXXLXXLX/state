@@ -661,3 +661,18 @@ entities:
     canonical_zh: "民营经济促进法与政商法治保障体制（2025《民营经济促进法》）"
     en: "PRC Private Economy Promotion Law and Legal Safeguards for State-Business Relations (2025)"
     aliases: ["民营经济促进法", "两个毫不动摇入法", "公平竞争审查", "禁止异地趋利性执法", "禁止拖欠账款", "背靠背条款禁令", "规范查封扣押冻结", "经济纠纷与经济犯罪区分", "政企沟通机制", "民营经济组织"]
+
+  INS-prc-public-officials-sanctions-and-supervision-discipline:
+    canonical_zh: "公职人员政务处分与纪法贯通监督体制"
+    en: "PRC Public Officials Sanctions and Discipline-Law Integrated Supervision Regime"
+    aliases: ["2020公职人员政务处分法", "政务处分法", "监察全覆盖", "六类公职人员", "纪法贯通", "政务处分与处分双轨", "复审复核救济", "退休追责"]
+
+  POL-prc-administrative-compulsion-and-enforcement-boundaries-2011:
+    canonical_zh: "行政强制措施、强制执行与基层执法法治边界（2011《行政强制法》）"
+    en: "PRC Administrative Compulsion Measures, Enforcement, and Grassroots Legal Boundaries (2011)"
+    aliases: ["2011行政强制法", "行政强制法", "行政强制执行法律保留", "查封扣押30日上限", "禁止停水停电逼迫履行", "违建强拆程序", "非诉申请法院强制执行", "代履行"]
+
+  POL-prc-administrative-licensing-and-approval-reform-2019:
+    canonical_zh: "行政许可制度与“放管服”行政审批改革（2019修正《行政许可法》）"
+    en: "PRC Administrative Licensing Regime and Fangguanfu Approval Reform (2019 Amendment)"
+    aliases: ["2019行政许可法", "行政许可法", "四类不设许可", "相对集中行政许可权", "信赖保护原则", "禁止强制技术转让", "审管分离", "行政审批局"]
