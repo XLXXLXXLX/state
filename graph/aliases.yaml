@@ -706,3 +706,18 @@ entities:
     canonical_zh: "保密工作领导体制、国家秘密与工作秘密治理制度（2024修订《保守国家秘密法》）"
     en: "PRC State Secrets Leadership Regime, Classification Authority, and Work Secrets Governance (2024 Revision)"
     aliases: ["保守国家秘密法", "保密法", "党管保密", "中央保密委员会", "国家保密局", "绝密机密秘密三级定密", "脱密期管理", "工作秘密", "数据汇聚关联泄密防控"]
+
+  INS-prc-financial-supervision-and-nfra-regime:
+    canonical_zh: "银行业审慎监管与国家金融监督管理总局体制（2006《银行业监督管理法》与2023机构改革）"
+    en: "PRC Banking Prudential Supervision and National Financial Regulatory Administration (NFRA) Regime"
+    aliases: ["2006银行业监督管理法", "国家金融监督管理总局", "银监会到银保监会再到金监总局", "审慎经营规则", "现场检查与非现场监管", "接管重组与撤销权", "中小银行与村镇银行风险处置", "央地金融监管分工"]
+
+  POL-prc-environmental-governance-and-central-inspection-regime:
+    canonical_zh: "生态环境保护目标考核、按日计罚与环保督察治理体制（2014修订《环境保护法》）"
+    en: "PRC Environmental Target Assessment, Daily Penalty, and Central Ecological Inspection Regime (2014 Revised Environmental Protection Law)"
+    aliases: ["2014环境保护法", "史上最严环保法", "环保目标责任制与考核评价", "按日连续处罚", "查封扣押与行政拘留", "区域限批与约谈", "环境公益诉讼", "中央生态环境保护督察"]
+
+  POL-prc-peoples-congress-supervision-and-filing-review-2024:
+    canonical_zh: "人大常委会监督制度、财政债务监督与规范性文件备案审查体制（2024修正《监督法》）"
+    en: "PRC People's Congress Standing Committee Supervision, Fiscal-Debt Oversight, and Filing-Review Regime (2024 Amended Supervision Law)"
+    aliases: ["2024监督法", "人大常委会监督法", "一府一委两院监督", "政府债务管理情况报告制度", "国有资产管理情况报告", "预算联网监督", "规范性文件备案审查", "专题询问与执法检查"]
