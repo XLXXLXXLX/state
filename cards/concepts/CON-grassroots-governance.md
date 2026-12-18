@@ -47,11 +47,7 @@ updated_at: "2026-12-17"
 | `CON-authoritarian-regimes` | `resisted_by_hidden_transcripts_and_cycles_in` | 1836–当代 | 基层借日常抵抗、隐藏文本亚政治与抗争周期博弈国家 | `CLM-scott-1985-everyday-peasant-resistance`, `CLM-scott-1990-public-vs-hidden-transcripts` |
 
 ### 2.3 学术争鸣光谱
-- **经验共识**：基层治理核心困境在于“权责倒挂”（无限属地责任配有限财权人事权），正式制度绩效高度受非正式社会网络、经纪集团与规则弹性中介。
-- **核心分歧**（详参 `DEB-grassroots-state-penetration-vs-autonomy`）：
-  - **悬浮、共谋与非正式问责派**：周飞舟、周雪光与张静揭示“以县为主”乡镇悬浮空壳、考核共谋与经纪分割，蔡晓莉补入村庙宗族无民主道德问责（`CLM-zhou-feizhou-2012-tax-sharing-and-suspension`、`CLM-tsai-2007-solidary-groups-and-moral-standing`）。
-  - **依法抗争、摆平场域与维稳边界派**：欧博文—李连江、应星与梅尔萨分剖依法抗争、上访摆平再生产合法性及水电抗争定性清场红线（`CLM-obrien-li-2006-rightful-resistance-mechanism`、`CLM-mertha-2008-issue-framing-and-hydro-politics`）。
-  - **一线裁量、日常抵抗与多中心自治派**：利普斯基与扎卡关注基层道德裁量，斯科特、奥斯特罗姆与马姆达尼分论日常抵抗/佐米亚逃避、八原则嵌套自治与非洲酋长分权专制（`CLM-scott-1985-everyday-peasant-resistance`、`CLM-ostrom-1990-eight-design-principles-and-nesting`）。
+- **共识与分歧**（详参 `DEB-grassroots-state-penetration-vs-autonomy`）：核心共识为基层陷于“权责倒挂”且高度受非正式网络中介；解释分歧聚焦三路——悬浮/共谋/团结群体非正式问责派（周飞舟、周雪光、张静、蔡晓莉）、依法抗争/摆平场域/维稳清场边界派（欧博文—李连江、应星、梅尔萨）、一线裁量/日常抵抗/多中心自治与分叉专制派（利普斯基、扎卡、斯科特、奥斯特罗姆、马姆达尼），详参 `[T3]` 3.2。
 
 ## [T3] 深度考证与文献入库索引
 

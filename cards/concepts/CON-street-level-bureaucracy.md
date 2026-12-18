@@ -22,10 +22,10 @@ updated_at: "2026-12-17"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **事实政策制定者、“沟壑一线”与目标替代**：利普斯基证街头官僚因法规矛盾与情境复杂享有不可消除的自由裁量权，其个案配给与标签化加总即为真实政策（`CLM-lipsky-1980-discretion-and-policy-making`、`CLM-lipsky-1980-rationing-and-client-processing`）。米格代尔将警察、税吏置于受地方收编冲击的“沟壑一线”，论证异质实践持续击碎国家统一“形象”（`CLM-migdal-2001-image-vs-practices-of-the-state`）；周雪光从有限理性揭示多任务激励失衡下的“目标替代”（`CLM-zhou-2003-bounded-rationality-and-incomplete-contracts`）。
-- **中国基层俸禄分利、晋升盲区与弥散权**：洪源远拆解占 99% 的“定居型街头官僚”晋升无望，山东县级预算（1979–2005）证正式工资仅占薪酬 **26%**、**72%** 来自创收津补贴分利（`CLM-ang-2016-directed-improvisation`）；周黎安证县科级升副县年概率仅 ~1% 致职能部门落入锦标赛盲区（`CLM-zhou-lian-2017-promotion-tournament-and-limits`）；张静揭村镇手握“以支定收”“一支笔”及乡规弥散惩戒权（`CLM-zhang-jing-2019-governance-rules-and-uncertainty`）。
-- **选择性执行、信访“摆平”与强制外包**：基层在冲突指标下优先硬任务扣压限费承诺，强考核诱发上下共谋（`CLM-obrien-li-2006-selective-implementation`、`CLM-zhou-xueguang-2017-bureaucratic-collusion-and-campaigns`）；村民则借直接行动（28 省 `N=1,314`）直压一线瓦解选择性执行（`CLM-obrien-li-2006-rightful-resistance-mechanism`）。应星解剖工作组“拔钉子—开口子—冷处理”信访“摆平”技治（`CLM-ying-xing-2001-problematicization-and-pacification`），当代一线摩擦更向城管/协警（自残 `+0.034`）、网格员与非正式暴徒外包（`CLM-ong-2022-outsourcing-everyday-coercion`）。
-- **道德能动性、三大病理、应对型机构与粗糙正义**：扎卡（NCDI 8 个月田野）批“顺从模型”，论证一线在效率/公平/回应/尊重间行日常决疑与同侪水平问责；若缺调适则滑向**冷漠/照护/执法**三大病理，单一量化指令更制造“不可能处境”（`CLM-zacka-2017-street-level-moral-agency`、`CLM-zacka-2017-three-pathologies-and-impossible-situations`）。威尔逊将巡警与教师定为产出结果皆难测的“应对型”组织，多头委托人迫其以 SOP 膨胀避险（`CLM-wilson-1989-four-agency-types-and-observability`）；斯特恩证中国基层环保法官行使“波动自主性”，54% 判决落入“粗糙正义”（平均判赔诉求 29%，`CLM-stern-2013-lawyers-judges-and-boundary-blurring`），帕特南则以意大利邮寄实验证公民社会提升一线回应效率（`CLM-putnam-1993-institutional-reform-and-socialization`）。
+- **裁量、“沟壑一线”与目标替代**：利普斯基证一线凭不可消除裁量与配给重塑真实政策（`CLM-lipsky-1980-discretion-and-policy-making`、`CLM-lipsky-1980-rationing-and-client-processing`）；米格代尔指“沟壑一线”击碎国家统一形象（`CLM-migdal-2001-image-vs-practices-of-the-state`）；周雪光揭示多任务激励失衡下的目标替代（`CLM-zhou-2003-bounded-rationality-and-incomplete-contracts`）。
+- **中国基层俸禄分利与晋升盲区**：占 99% 的定居型一线晋升概率极低（~1%），山东县级预算证正式工资仅占 **26%**、**72%** 来自创收津补贴分利（`CLM-ang-2016-directed-improvisation`、`CLM-zhou-lian-2017-promotion-tournament-and-limits`），村镇手握“以支定收”与乡规弥散惩戒权（`CLM-zhang-jing-2019-governance-rules-and-uncertainty`）。
+- **选择性执行、信访“摆平”与外包**：强考核诱发选择性执行与上下共谋，村民借直接行动反制（`CLM-obrien-li-2006-selective-implementation`、`CLM-zhou-xueguang-2017-bureaucratic-collusion-and-campaigns`）；一线摩擦则经工作组“摆平”技治与城管/协警/网格员外包传导（`CLM-ying-xing-2001-problematicization-and-pacification`、`CLM-ong-2022-outsourcing-everyday-coercion`）。
+- **道德能动性、应对型组织与粗糙正义**：扎卡证一线行日常决疑与同侪问责，失衡则滑向冷漠/照护/执法三大病理（`CLM-zacka-2017-street-level-moral-agency`、`CLM-zacka-2017-three-pathologies-and-impossible-situations`）；威尔逊指“应对型”机构以 SOP 避险（`CLM-wilson-1989-four-agency-types-and-observability`），斯特恩揭基层环保法官多判“粗糙正义”（`CLM-stern-2013-lawyers-judges-and-boundary-blurring`），帕特南证公民社会提升一线回应（`CLM-putnam-1993-institutional-reform-and-socialization`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -43,11 +43,7 @@ updated_at: "2026-12-17"
 | `CON-judiciary-and-prosecution` | `exercises_fluctuating_autonomy_in` | 2000–2012 | 基层环保法官多判粗糙正义（平均赔29%），律师借寓言划界 | `CLM-stern-2013-lawyers-judges-and-boundary-blurring` |
 
 ### 2.3 学术争鸣光谱
-- **经验共识**：自上而下的条文批示绝不等于街头实际结果；理解日常国家须深入窗口与执法现场的微观裁量、薪酬与晋升结构。
-- **主要解释分歧**（详参 `DEB-grassroots-state-penetration-vs-autonomy`、`DEB-central-local-governance-paradox`）：
-  - **自下而上裁量、道德能动与应对型机构派**：利普斯基与威尔逊论证规则矛盾与不可观测性使裁量与避险永不归零（`CLM-lipsky-1980-discretion-and-policy-making`、`CLM-wilson-1989-four-agency-types-and-observability`）；米格代尔与扎卡分从“沟壑一线”裂隙、日常决疑同侪问责及三大病理深化（`CLM-zacka-2017-street-level-moral-agency`）。
-  - **双轨俸禄分利与弥散权派**：洪源远、周黎安与张静揭示中国 99% 基层脱离晋升锦标赛、倚重 72% 津贴分利与“以支定收”弹性裁量（`CLM-ang-2016-directed-improvisation`、`CLM-zhang-jing-2019-governance-rules-and-uncertainty`）。
-  - **共谋、信访摆平、粗糙正义与外包视角**：欧博文—李连江、应星、斯特恩与王慧颖分剖依法抗争、信访摆平技治、环保法官“粗糙正义”及协警/网格外包（`CLM-ying-xing-2001-problematicization-and-pacification`、`CLM-ong-2022-outsourcing-everyday-coercion`）。
+- **共识与分歧**（详参 `DEB-grassroots-state-penetration-vs-autonomy`、`DEB-central-local-governance-paradox`）：学界共识为一线微观裁量与薪酬结构实质重塑政策；分歧聚焦三路——自下而上裁量与道德病理派（利普斯基、威尔逊、米格代尔、扎卡）、中国双轨俸禄分利与弥散权派（洪源远、周黎安、张静）、共谋摆平与强制外包派（欧博文—李连江、应星、斯特恩、王慧颖），细部考证见 `[T3]`。
 
 ## [T3] 深度考证与文献入库索引
 

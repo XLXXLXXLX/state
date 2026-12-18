@@ -561,3 +561,13 @@ entities:
     canonical_zh: "2019 年党政领导干部选拔任用与考核评价体系"
     en: "2019 CPC Leading Cadre Selection and Performance Evaluation Regime"
     aliases: ["党政领导干部选拔任用工作条例（2019）", "党政领导干部考核工作条例（2019）", "政治标准首位", "动议前置", "凡提四必", "能上能下", "四类考核整合", "反唯GDP与反唯票取人"]
+
+  INS-local-peoples-congresses-and-local-governments:
+    canonical_zh: "地方各级人民代表大会与地方各级人民政府组织体制"
+    en: "PRC Local People's Congresses and Local People's Governments Organic Regime"
+    aliases: ["地方组织法", "地方各级人民代表大会", "地方各级人民政府", "全过程人民民主", "双重从属条块体制", "街道人大工委", "街道办事处", "地方政府债务审查监督"]
+
+  INS-prc-administrative-reconsideration-and-litigation:
+    canonical_zh: "中国行政复议与行政诉讼制度"
+    en: "PRC Administrative Reconsideration and Administrative Litigation System"
+    aliases: ["中华人民共和国行政诉讼法", "中华人民共和国行政复议法", "民告官制度", "立案登记制", "跨行政区域管辖", "行政机关负责人出庭应诉", "检察行政公益诉讼", "行政复议主渠道", "复议前置扩容"]
