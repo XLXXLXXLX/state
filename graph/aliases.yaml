@@ -736,3 +736,18 @@ entities:
     canonical_zh: "国家赔偿、赔偿委员会与工作人员追偿体制（2012修正《国家赔偿法》）"
     en: "PRC State Compensation, Court Compensation Committee, and Official Recourse Regime (2012 Amended State Compensation Law)"
     aliases: ["2012国家赔偿法", "行政赔偿与刑事赔偿", "人民法院赔偿委员会", "精神损害抚慰金", "先赔后追", "国家赔偿费用财政列支", "冤假错案国家赔偿"]
+
+  INS-prc-national-statistics-system-and-anti-falsification:
+    canonical_zh: "国家统计监督、垂直调查与防范惩治统计造假体制（2024修正《统计法》）"
+    en: "PRC National Statistics Supervision, Vertical Survey Teams, and Anti-Falsification Regime (2024 Amended Statistics Law)"
+    aliases: ["2024统计法", "党对统计工作的领导", "统计监督体系", "统计督察", "防范和惩治统计造假责任制", "地区生产总值统一核算", "国家统计局派出调查机构", "统计台账数字化"]
+
+  POL-prc-public-security-admin-punishments-and-policing-2025:
+    canonical_zh: "治安管理处罚、日常警务强制权与程序控权体制（2025修订《治安管理处罚法》）"
+    en: "PRC Public Security Administration Punishments, Everyday Policing Powers, and Procedural Bounds Regime (2025 Revised Law)"
+    aliases: ["2025治安管理处罚法", "治安管理处罚法修订", "行政拘留20日上限", "治安正当防卫", "治安违法记录封存", "全程同步录音录像", "禁止接触令", "未成年人拘留调整"]
+
+  POL-prc-work-safety-three-musts-and-territorial-liability-2021:
+    canonical_zh: "安全生产“三管三必须”、属地监管与高压追责体制（2021修正《安全生产法》）"
+    en: "PRC Work Safety \"Three Musts\", Territorial Supervision, and High-Penalty Liability Regime (2021 Amended Work Safety Law)"
+    aliases: ["2021安全生产法", "三管三必须", "全员安全生产责任制", "双重预防机制", "强制安全生产责任保险", "安全生产检察公益诉讼", "按日连续处罚", "属地安全监管"]
