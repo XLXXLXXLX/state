@@ -631,3 +631,18 @@ entities:
     canonical_zh: "重大行政决策五大法定程序与终身追责体制（2019《重大行政决策程序暂行条例》）"
     en: "PRC Interim Regulations on Major Administrative Decision-Making Procedures (2019)"
     aliases: ["重大行政决策程序暂行条例", "国务院令第713号", "重大行政决策五大法定程序", "合法性审查刚性门槛", "行政首长末位表态", "终身责任追究与倒查", "重大决策事前请示党委"]
+
+  INS-prc-national-audit-and-economic-responsibility-supervision:
+    canonical_zh: "国家审计监督与领导干部经济责任/自然资源资产离任审计体制"
+    en: "PRC National Audit Supervision, Cadre Economic Responsibility, and Natural Resource Departure Audit System"
+    aliases: ["2021审计法", "党对审计工作的领导", "中央审计委员会", "审计全覆盖", "领导干部经济责任审计", "自然资源资产离任审计", "双重领导与上级征求意见", "审计整改挂钩干部任免"]
+
+  INS-prc-peoples-procuratorates-and-legal-supervision:
+    canonical_zh: "中国人民检察院法律监督与公益诉讼体制"
+    en: "PRC People's Procuratorates Legal Supervision and Public Interest Litigation System"
+    aliases: ["2018人民检察院组织法", "国家法律监督机关", "检察一体化垂直领导", "检察公益诉讼", "检察建议与纠正意见", "巡回检察", "检察官员额制与办案责任制", "干预过问记录追责"]
+
+  POL-cpc-cadre-accountability-and-error-tolerance-2019:
+    canonical_zh: "党内问责与“三个区分开来”容错纠错体制"
+    en: "2019 CPC Intra-Party Cadre Accountability and Error-Tolerance Regime"
+    aliases: ["中国共产党问责条例（2019）", "十一种问责情形", "终身问责", "三个区分开来", "免责减责容错条款", "防止问责泛化简单化", "组织调整与纪律处分", "影响期满正常使用"]
