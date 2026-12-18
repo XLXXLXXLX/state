@@ -781,3 +781,18 @@ entities:
     canonical_zh: "关税税收法定、对外关税反制与海关垂直征管体制（2024《关税法》）"
     en: "PRC Tariff Law, Customs Fiscal Sovereignty, and Vertical Enforcement Regime (2024)"
     aliases: ["2024关税法", "中华人民共和国关税法", "关税税收法定", "税额确认制", "放行与税额确定相分离", "报复性关税", "跨境电商关税扣缴", "海关税收保全与强制执行"]
+
+  INS-prc-counter-espionage-and-state-security-organs:
+    canonical_zh: "国家安全机关反间谍工作、安全防范与行政调查职权体制（2023修订《反间谍法》）"
+    en: "PRC Counter-Espionage Regime, State Security Organs, Preventive Governance, and Investigative Powers (2023 Revision)"
+    aliases: ["2023反间谍法", "国家安全机关", "国家安全部", "反间谍安全防范重点单位", "建设项目国家安全事项许可", "12339举报平台", "国家安全人民防线", "反间谍行政调查职权"]
+
+  INS-prc-national-security-system-and-review-regime:
+    canonical_zh: "总体国家安全观领导体制、全域安全任务与国家安全审查监管体系（2015《国家安全法》）"
+    en: "PRC Overall National Security Leadership System, Cross-Domain Security Mandate, and National Security Review Regime (2015 National Security Law)"
+    aliases: ["2015国家安全法", "总体国家安全观", "中央国家安全领导机构", "中央国安委", "国家安全审查和监管制度", "全民国家安全教育日", "国家安全危机管控制度", "国家安全情报信息制度"]
+
+  POL-prc-dual-use-export-control-and-strategic-trade-regime-2024:
+    canonical_zh: "两用物项出口管制、分层许可与域外战略贸易规制体制（2024《两用物项出口管制条例》）"
+    en: "PRC Dual-Use Export Control, Tiered Licensing, and Extraterritorial Strategic Trade Regime (2024)"
+    aliases: ["两用物项出口管制条例", "国务院令第792号", "统一两用物项出口管制清单", "关注名单与管控名单", "通用许可与登记凭证", "第49条域外管辖", "反外国出口管制现场核查"]
