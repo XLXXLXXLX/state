@@ -1,0 +1,15 @@
+slug: prc_2020_national_defense_law
+title: "中华人民共和国国防法（2020年修订）"
+author: "全国人民代表大会常务委员会"
+year: 2020
+source_type: primary_statute
+source_tier: S
+language: zh
+acquired_at: "2026-12-19"
+source_url: "http://www.mod.gov.cn/gfbw/fgwx/flfg/4876050.html"
+needs_ocr: false
+files:
+  - path: "ch01_prc_national_defense_law_2020.md"
+    title: "中华人民共和国国防法（2020年修订）"
+    lines: 310
+    chars: 8179
