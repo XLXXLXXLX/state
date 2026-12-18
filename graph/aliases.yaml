@@ -841,3 +841,18 @@ entities:
     canonical_zh: "科技成果转化放权、高校院所知识产权处置与收益激励体制（2015修正《促进科技成果转化法》）"
     en: "PRC Technology Transfer Promotion Law and Public University/Institute IP Incentive Regime (2015 Amendment)"
     aliases: ["2015促进科技成果转化法", "中华人民共和国促进科技成果转化法", "中国版拜杜法案", "职务科技成果处置权收益权下放", "不低于50%转化奖酬", "工资总额限制豁免", "科技成果转化年度报告", "不敢转不愿转不会转"]
+
+  INS-prc-cmc-and-national-defense-governance-system-2020:
+    canonical_zh: "中国中央军委领导体制与国防治理体系（2020《国防法》）"
+    en: "PRC Central Military Commission Leadership and National Defense Governance System (2020 National Defense Law)"
+    aliases: ["中央军委主席负责制", "中华人民共和国国防法（2020年修订）", "军地联席会议", "军民融合国防科研生产", "太空电磁网络空间防卫", "全民国防动员与兵役体制", "武警海警统一指挥"]
+
+  INS-prc-peoples-armed-police-and-coast-guard-command-2020:
+    canonical_zh: "中国人民武装警察部队与海警集中统一领导指挥体制（2020修订《人民武装警察法》）"
+    en: "PRC People's Armed Police and Coast Guard Command System (2020 Law)"
+    aliases: ["中华人民共和国人民武装警察法（2020年修订）", "武警部队军委集中统一领导体制", "内卫机动海警三支主体编成", "军地任务需求与工作协调机制", "海上维权执法武警化体制", "武警依法用兵与军委监委监督体系"]
+
+  POL-prc-national-defense-mobilization-and-ndmo-regime-2026:
+    canonical_zh: "国防动员体制、国动办日常化与平战快速转换机制（2026修订《国防动员法》）"
+    en: "PRC National Defense Mobilization Law, NDMO Institutionalization, and Peacetime-Wartime Conversion Regime (2026 Revision)"
+    aliases: ["2026国防动员法", "中华人民共和国国防动员法", "国防动员办公室", "国动办", "人防办改组国动办", "平战快速转换", "国防动员潜力统计调查", "民用资源征收征用与补偿", "战时特别措施"]
