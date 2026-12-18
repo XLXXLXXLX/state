@@ -1,0 +1,15 @@
+slug: prc_2018_enterprise_income_tax_law
+title: "中华人民共和国企业所得税法（2018年修正）"
+author: "全国人民代表大会常务委员会"
+year: 2018
+source_type: primary_statute
+source_tier: S
+language: zh
+acquired_at: "2026-12-19"
+source_url: "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2018-03/17/content_5962c3b3c2664253ab801c00a9af7e1f.shtml"
+needs_ocr: false
+files:
+  - path: "ch01_prc_enterprise_income_tax_law_2018.md"
+    title: "中华人民共和国企业所得税法（2018年修正）"
+    lines: 283
+    chars: 6146
