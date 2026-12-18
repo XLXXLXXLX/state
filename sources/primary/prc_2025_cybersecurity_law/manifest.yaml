@@ -1,0 +1,13 @@
+slug: prc_2025_cybersecurity_law
+title: "中华人民共和国网络安全法（2025年修正）"
+author: "全国人民代表大会常务委员会"
+year: 2025
+source_tier: S
+source_type: primary_statute
+source_url: "https://www.itsec.gov.cn/fgbz/gjbz/202512/t20251229_246181.html"
+acquired_at: "2026-12-18"
+chapters:
+  - file: ch01_prc_cybersecurity_law_2025.md
+    title: "中华人民共和国网络安全法（2025年修正）（全文）"
+    lines: 308
+    chars: 11222
