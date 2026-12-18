@@ -721,3 +721,18 @@ entities:
     canonical_zh: "人大常委会监督制度、财政债务监督与规范性文件备案审查体制（2024修正《监督法》）"
     en: "PRC People's Congress Standing Committee Supervision, Fiscal-Debt Oversight, and Filing-Review Regime (2024 Amended Supervision Law)"
     aliases: ["2024监督法", "人大常委会监督法", "一府一委两院监督", "政府债务管理情况报告制度", "国有资产管理情况报告", "预算联网监督", "规范性文件备案审查", "专题询问与执法检查"]
+
+  INS-prc-regional-ethnic-autonomy-and-asymmetric-governance:
+    canonical_zh: "民族区域自治制度、自治变通权与对口支援不对称央地体制（2001修正《民族区域自治法》）"
+    en: "PRC Regional Ethnic Autonomy, Legislative Modification Power, and Asymmetric Central-Local Pairing-Assistance Regime (2001 Amended Regional Ethnic Autonomy Law)"
+    aliases: ["民族区域自治法", "自治条例与单行条例", "变通执行权", "民族自治地方财政转移支付", "对口支援", "资源开发利益补偿", "不对称央地体制"]
+
+  POL-prc-social-insurance-and-welfare-pooling-regime-2018:
+    canonical_zh: "社会保险五险统筹、财政兜底与社保费税务征缴体制（2018修正《社会保险法》）"
+    en: "PRC Five-Scheme Social Insurance Pooling, Fiscal Backstop, and Tax-Agency Collection Regime (2018 Amended Social Insurance Law)"
+    aliases: ["2018社会保险法", "五险统筹", "基本养老保险全国统筹", "社保基金财政专户", "社保入税", "社会保险费统一征收", "被征地农民社保", "灵活就业参保"]
+
+  POL-prc-state-compensation-and-official-recourse-regime-2012:
+    canonical_zh: "国家赔偿、赔偿委员会与工作人员追偿体制（2012修正《国家赔偿法》）"
+    en: "PRC State Compensation, Court Compensation Committee, and Official Recourse Regime (2012 Amended State Compensation Law)"
+    aliases: ["2012国家赔偿法", "行政赔偿与刑事赔偿", "人民法院赔偿委员会", "精神损害抚慰金", "先赔后追", "国家赔偿费用财政列支", "冤假错案国家赔偿"]
