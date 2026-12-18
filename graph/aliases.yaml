@@ -766,3 +766,18 @@ entities:
     canonical_zh: "乡村振兴促进与城乡融合发展体制（2021《乡村振兴促进法》）"
     en: "PRC Rural Revitalization Promotion and Urban-Rural Integration Regime (2021 Rural Revitalization Promotion Law)"
     aliases: ["2021乡村振兴促进法", "五大振兴", "农业农村四个优先", "三治融合", "涉农资金统筹整合", "土地出让收入取之于农主要用之于农", "防返贫动态监测", "县域城乡融合"]
+
+  INS-prc-foreign-affairs-leadership-and-foreign-related-rule-of-law:
+    canonical_zh: "党领外事决策协调、央地外事分工与涉外法治反制体制（2023《对外关系法》）"
+    en: "PRC Party-Led Foreign Affairs Leadership, Central-Local External Powers, and Foreign-Related Rule-of-Law Countermeasures Regime (2023 Foreign Relations Law)"
+    aliases: ["2023对外关系法", "党管外交法定化", "中央外事工作领导机构", "中央外事工作委员会", "涉外法治体系", "涉外反制和限制措施", "海外利益保护体系", "省级授权外事"]
+
+  POL-prc-foreign-investment-negative-list-and-security-review-2019:
+    canonical_zh: "外商投资准入前国民待遇负面清单与安全审查体制（2019《外商投资法》）"
+    en: "PRC Foreign Investment Pre-Establishment National Treatment, Negative List, and National Security Review Regime (2019 Foreign Investment Law)"
+    aliases: ["2019外商投资法", "外商投资法", "准入前国民待遇加负面清单", "废止外资三法", "禁止强制转让技术", "外商投资信息报告制度", "外商投资安全审查", "外企投诉工作机制", "投资对等反制条款"]
+
+  POL-prc-tariff-law-and-customs-fiscal-sovereignty-2024:
+    canonical_zh: "关税税收法定、对外关税反制与海关垂直征管体制（2024《关税法》）"
+    en: "PRC Tariff Law, Customs Fiscal Sovereignty, and Vertical Enforcement Regime (2024)"
+    aliases: ["2024关税法", "中华人民共和国关税法", "关税税收法定", "税额确认制", "放行与税额确定相分离", "报复性关税", "跨境电商关税扣缴", "海关税收保全与强制执行"]
