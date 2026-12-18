@@ -571,3 +571,18 @@ entities:
     canonical_zh: "中国行政复议与行政诉讼制度"
     en: "PRC Administrative Reconsideration and Administrative Litigation System"
     aliases: ["中华人民共和国行政诉讼法", "中华人民共和国行政复议法", "民告官制度", "立案登记制", "跨行政区域管辖", "行政机关负责人出庭应诉", "检察行政公益诉讼", "行政复议主渠道", "复议前置扩容"]
+
+  INS-cpc-bianzhi-and-staffing-control:
+    canonical_zh: "中国共产党机构编制管理与“三定”体制"
+    en: "CPC Institutional Establishment (Bianzhi) Management and \"Three Fixes\" Regime"
+    aliases: ["中国共产党机构编制工作条例", "中央机构编制委员会", "编办归口中组部", "三定规定", "编制就是法制", "严禁条条干预", "机构限额管理", "编外聘用人员"]
+
+  INS-prc-emergency-management-and-crisis-governance:
+    canonical_zh: "中国应急管理与突发事件应对体制"
+    en: "PRC Emergency Management and Crisis Governance Regime"
+    aliases: ["中华人民共和国突发事件应对法", "应急管理部", "分级负责属地管理为主", "应急比例原则", "应急征用与公平合理补偿", "突发事件信息发布反瞒报", "紧急状态法定程序", "突发事件应急指挥机构"]
+
+  POL-prc-legislation-and-filing-review-regime-2023:
+    canonical_zh: "中国立法权限划分与法规备案审查体制（2023《立法法》）"
+    en: "PRC Legislative Competence Allocation and Filing-and-Review Regime (2023 Legislation Law)"
+    aliases: ["中华人民共和国立法法", "法律保留事项", "税收法定原则", "设区的市地方立法权", "区域协同立法", "基层立法联系点", "合宪性审查", "法规备案审查制度"]
