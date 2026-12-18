@@ -856,3 +856,18 @@ entities:
     canonical_zh: "国防动员体制、国动办日常化与平战快速转换机制（2026修订《国防动员法》）"
     en: "PRC National Defense Mobilization Law, NDMO Institutionalization, and Peacetime-Wartime Conversion Regime (2026 Revision)"
     aliases: ["2026国防动员法", "中华人民共和国国防动员法", "国防动员办公室", "国动办", "人防办改组国动办", "平战快速转换", "国防动员潜力统计调查", "民用资源征收征用与补偿", "战时特别措施"]
+
+  POL-prc-enterprise-income-tax-and-industrial-tax-incentives-2018:
+    canonical_zh: "企业所得税统一税率、产业研发税收优惠与现代反避税体制（2018修正《企业所得税法》）"
+    en: "PRC Enterprise Income Tax Law, Unified 25% Rate, R&D Tax Incentives, and Anti-Avoidance Regime (2018 Amendment)"
+    aliases: ["2018企业所得税法", "中华人民共和国企业所得税法", "两税合并", "高新技术企业15%优惠税率", "小型微利企业20%税率", "研发费用加计扣除", "法人汇总纳税", "特别纳税调整与反避税"]
+
+  POL-prc-individual-income-tax-and-direct-tax-reform-2018:
+    canonical_zh: "个人所得税综合与分类改革及自然人直接税治理体制（2018修正《个人所得税法》）"
+    en: "PRC Individual Income Tax Comprehensive-Schedular Reform and Direct Tax Governance Regime (2018 Amendment)"
+    aliases: ["2018个人所得税法", "中华人民共和国个人所得税法", "综合与分类相结合", "专项附加扣除", "年度汇算清缴", "183天居民标准", "自然人反避税", "个税App", "全员全额扣缴"]
+
+  POL-prc-value-added-tax-law-and-indirect-tax-regime-2024:
+    canonical_zh: "增值税法与间接税法定化体制（2024年通过、2026年施行《增值税法》）"
+    en: "PRC Value-Added Tax Law and Statutory Indirect Tax Regime (2024 Enactment, Effective 2026)"
+    aliases: ["2024增值税法", "中华人民共和国增值税法", "增值税立法", "税收法定", "留抵退税入法", "消费地原则", "数电票法定化", "价外税", "三档税率"]
