@@ -826,3 +826,18 @@ entities:
     canonical_zh: "党领慈善、民政规制、应急慈善与个人求助平台治理体制（2023修正《慈善法》）"
     en: "PRC Charity Law, Third-Sector Governance, Emergency Philanthropy, and Personal Crowdfunding Regime (2023 Amendment)"
     aliases: ["2023慈善法修正", "中华人民共和国慈善法", "应急慈善专章", "个人求助网络服务平台", "互联网公开募捐服务平台", "社区慈善组织", "合作募捐规制", "慈善信托备案", "慈善组织双罚禁业"]
+
+  INS-prc-education-governance-and-fiscal-mandate-system-2021:
+    canonical_zh: "中国教育治理、党的领导与法定财政投入保障体制（2021修正《教育法》）"
+    en: "PRC Education Governance and Fiscal Mandate System (2021 Law)"
+    aliases: ["中华人民共和国教育法（2021年修正）", "教育分级管理体制", "教育经费三个增长与两个只增不减", "财政性教育经费非营利红线", "国家教育考试与冒名顶替追责制度", "立德树人与德智体美劳教育方针"]
+
+  INS-prc-national-innovation-and-whole-nation-st-system-2021:
+    canonical_zh: "中国国家创新体系与新型举国科技体制（2021《科技进步法》）"
+    en: "PRC National Innovation System and New Whole-Nation Science & Technology Mobilization System (2021 S&T Progress Law)"
+    aliases: ["新型举国体制", "国家战略科技力量", "中华人民共和国科学技术进步法（2021年修订）", "国家实验室体系", "科研减负与分类评价", "科技自立自强", "国家科技伦理委员会"]
+
+  POL-prc-tech-transfer-and-university-ip-incentive-regime-2015:
+    canonical_zh: "科技成果转化放权、高校院所知识产权处置与收益激励体制（2015修正《促进科技成果转化法》）"
+    en: "PRC Technology Transfer Promotion Law and Public University/Institute IP Incentive Regime (2015 Amendment)"
+    aliases: ["2015促进科技成果转化法", "中华人民共和国促进科技成果转化法", "中国版拜杜法案", "职务科技成果处置权收益权下放", "不低于50%转化奖酬", "工资总额限制豁免", "科技成果转化年度报告", "不敢转不愿转不会转"]
