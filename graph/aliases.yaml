@@ -601,3 +601,18 @@ entities:
     canonical_zh: "地方政府性债务管理与城投平台剥离改革（国发〔2014〕43号）"
     en: "PRC Local Government Debt Governance and LGFV Separation Reform (State Council Document No. 43 of 2014)"
     aliases: ["国发〔2014〕43号", "修明渠堵暗道", "剥离融资平台政府融资职能", "中央政府不救助原则", "一般债与专项债限额管理", "存量债务置换", "隐性债务治理"]
+
+  INS-prc-peoples-courts-and-judicial-responsibility-system:
+    canonical_zh: "中国人民法院组织架构与司法责任制体制"
+    en: "PRC People's Courts Organizational Architecture and Judicial Responsibility System"
+    aliases: ["2018人民法院组织法", "司法责任制", "法官员额制", "最高法巡回法庭", "专门人民法院", "审判委员会改革", "省以下财物人统管", "三个规定干预记录"]
+
+  INS-prc-township-comprehensive-enforcement-and-penalty-regime:
+    canonical_zh: "乡镇街道综合行政执法与行政处罚体制"
+    en: "PRC Township/Subdistrict Comprehensive Administrative Enforcement and Penalty Regime"
+    aliases: ["2021行政处罚法", "乡镇街道综合行政执法", "行政处罚权下沉第24条", "一支队伍管执法", "非现场电子监控执法", "首违不罚", "行政执法三项制度", "收支两条线"]
+
+  POL-prc-grassroots-governance-modernization-2021:
+    canonical_zh: "2021 年基层治理体系和治理能力现代化建设体制"
+    en: "2021 Opinions on Modernizing the Grassroots Governance System and Governance Capacity"
+    aliases: ["2021基层治理现代化意见", "村社一肩挑", "村社两委资格联审", "乡镇街道属地管理", "综合网格化", "社区工作者职业体系", "编制资源向乡镇倾斜", "党群服务中心"]
