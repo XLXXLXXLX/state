@@ -646,3 +646,18 @@ entities:
     canonical_zh: "党内问责与“三个区分开来”容错纠错体制"
     en: "2019 CPC Intra-Party Cadre Accountability and Error-Tolerance Regime"
     aliases: ["中国共产党问责条例（2019）", "十一种问责情形", "终身问责", "三个区分开来", "免责减责容错条款", "防止问责泛化简单化", "组织调整与纪律处分", "影响期满正常使用"]
+
+  INS-prc-rural-villagers-committee-and-township-village-relations:
+    canonical_zh: "农村村民委员会自治与乡镇—村庄关系体制（2025修正《村民委员会组织法》）"
+    en: "PRC Rural Villagers' Committee Self-Governance and Township-Village Relations (2025 Amendment)"
+    aliases: ["村民委员会组织法", "2025村委会组织法修正", "村党组织领导核心", "村社一肩挑", "五年换届周期", "村务监督委员会", "离任经济责任审计", "乡镇指导而非领导", "村级减负入法", "农村集体经济组织代行"]
+
+  INS-prc-urban-residents-committee-and-subdistrict-governance:
+    canonical_zh: "城市居民委员会自治与街道—社区治理体制（2025修订《城市居民委员会组织法》）"
+    en: "PRC Urban Residents' Committee Self-Governance and Subdistrict-Community Governance (2025 Revision)"
+    aliases: ["城市居民委员会组织法", "2025居委会组织法修订", "社区党组织领导", "居社一肩挑", "居务监督委员会", "业主委员会指导协调", "社区工作者选举登记", "居民委员会减负入法", "街道办事处指导协助", "千户至三千户社区规模"]
+
+  POL-prc-private-economy-promotion-law-2025:
+    canonical_zh: "民营经济促进法与政商法治保障体制（2025《民营经济促进法》）"
+    en: "PRC Private Economy Promotion Law and Legal Safeguards for State-Business Relations (2025)"
+    aliases: ["民营经济促进法", "两个毫不动摇入法", "公平竞争审查", "禁止异地趋利性执法", "禁止拖欠账款", "背靠背条款禁令", "规范查封扣押冻结", "经济纠纷与经济犯罪区分", "政企沟通机制", "民营经济组织"]
