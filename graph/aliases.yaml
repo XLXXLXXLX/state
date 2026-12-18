@@ -811,3 +811,18 @@ entities:
     canonical_zh: "多层次全民医疗保障、基金省级统筹与智能监管体制（2026《医疗保障法》）"
     en: "PRC Multi-Tier Medical Security, Provincial Fund Pooling, and Smart Supervision Regime (2026 Medical Security Law)"
     aliases: ["2026医疗保障法", "中华人民共和国医疗保障法", "多层次医疗保障体系", "医保省级统筹", "参保长效机制", "药品耗材集中采购", "多元复合式医保支付", "医保基金动态智能监控", "长期护理保险制度"]
+
+  INS-prc-acftu-and-state-corporatist-union-system-2021:
+    canonical_zh: "中华全国总工会与国家法团主义工会体制（2021《工会法》）"
+    en: "All-China Federation of Trade Unions (ACFTU) and PRC State-Corporatist Trade Union System (2021 Trade Union Law)"
+    aliases: ["中华全国总工会", "ACFTU", "中华人民共和国工会法（2021年修正）", "国家法团主义工会", "劳动关系三方协商机制", "职工代表大会", "乡镇街道工会联合会", "新就业形态工会"]
+
+  INS-prc-labor-dispute-mediation-and-arbitration-system:
+    canonical_zh: "劳动争议调解仲裁、免费仲裁与有限一裁终局体制（2007《劳动争议调解仲裁法》）"
+    en: "PRC Labor Dispute Mediation and Arbitration System (2007 Law)"
+    aliases: ["劳动争议调解仲裁法", "一调一裁两审体制", "劳动争议仲裁委员会", "三元基层劳动调解网络", "免费劳动仲裁与财政保障", "有限一裁终局制度", "劳动仲裁前置程序"]
+
+  POL-prc-charity-law-and-third-sector-governance-2023:
+    canonical_zh: "党领慈善、民政规制、应急慈善与个人求助平台治理体制（2023修正《慈善法》）"
+    en: "PRC Charity Law, Third-Sector Governance, Emergency Philanthropy, and Personal Crowdfunding Regime (2023 Amendment)"
+    aliases: ["2023慈善法修正", "中华人民共和国慈善法", "应急慈善专章", "个人求助网络服务平台", "互联网公开募捐服务平台", "社区慈善组织", "合作募捐规制", "慈善信托备案", "慈善组织双罚禁业"]
