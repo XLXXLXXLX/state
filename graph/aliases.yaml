@@ -886,3 +886,18 @@ entities:
     canonical_zh: "证券法修订与资本市场注册制监管体制（2019年修订、2020年施行《证券法》）"
     en: "PRC Securities Law Revision and Registration-Based Capital Market Regulation (2019 Revision, Effective 2020)"
     aliases: ["2019证券法", "中华人民共和国证券法", "新证券法", "全面注册制", "特别代表人诉讼", "默示加入明示退出", "欺诈发行回购", "跨境监管阻断", "民事赔偿优先"]
+
+  INS-cpc-party-branch-and-grassroots-organization-system-2018:
+    canonical_zh: "中国共产党党支部与基层组织全覆盖体制（2018）"
+    en: "CPC Party Branch and Grassroots Organization Coverage System (2018)"
+    aliases: ["党支部工作条例", "支部建在连上", "一肩挑", "三会一课", "主题党日", "联合党支部", "流动党员党支部", "第一书记"]
+
+  POL-cpc-disciplinary-regulations-and-six-disciplines-regime-2023:
+    canonical_zh: "中国共产党纪律处分条例与“六项纪律”“四种形态”体制（2023年第三次修订）"
+    en: "CPC Disciplinary Regulations, Six Disciplines, and Four Forms Regime (2023 Third Revision, Effective 2024)"
+    aliases: ["2023党纪处分条例", "中国共产党纪律处分条例", "六项纪律", "四种形态", "纪法贯通", "统计造假追责", "层层加码过度留痕", "政绩观错位", "滥用问责"]
+
+  POL-cpc-intra-party-supervision-system-2016:
+    canonical_zh: "中国共产党党内监督体系（2016年《中国共产党党内监督条例》）"
+    en: "CPC Intra-Party Supervision System (2016 Regulations on Intra-Party Supervision)"
+    aliases: ["2016党内监督条例", "中国共产党党内监督条例", "执纪四种形态", "六元监督体系", "派驻纪检组", "市县巡察", "述责述廉", "个人有关事项报告", "澄清正名"]
