@@ -901,3 +901,18 @@ entities:
     canonical_zh: "中国共产党党内监督体系（2016年《中国共产党党内监督条例》）"
     en: "CPC Intra-Party Supervision System (2016 Regulations on Intra-Party Supervision)"
     aliases: ["2016党内监督条例", "中国共产党党内监督条例", "执纪四种形态", "六元监督体系", "派驻纪检组", "市县巡察", "述责述廉", "个人有关事项报告", "澄清正名"]
+
+  POL-prc-judges-law-and-judicial-quota-system-2019:
+    canonical_zh: "中国法官法与法官员额制职业化体系（2019年修订）"
+    en: "PRC Judges Law and Judicial Quota System (2019 Revision)"
+    aliases: ["2019法官法", "中华人民共和国法官法", "法官员额制", "法官单独职务序列", "法官遴选委员会", "法官惩戒委员会", "法官权益保障委员会", "员额制改革", "入额"]
+
+  POL-prc-peoples-assessors-and-lay-participation-2018:
+    canonical_zh: "人民陪审员与公民参审制度（2018年《中华人民共和国人民陪审员法》）"
+    en: "PRC People's Assessors and Lay Participation System (2018 Law on People's Assessors)"
+    aliases: ["2018人民陪审员法", "中华人民共和国人民陪审员法", "七人合议庭", "事实认定与法律适用分离", "两次随机抽选", "编外法官", "陪而不审", "年度参审上限"]
+
+  POL-prc-procurators-law-and-prosecutorial-quota-system-2019:
+    canonical_zh: "检察官法与检察官员额制（2019年《中华人民共和国检察官法》）"
+    en: "2019 PRC Procurators Law and Prosecutorial Quota System"
+    aliases: ["2019检察官法", "中华人民共和国检察官法", "检察官员额制", "检察官惩戒委员会", "检察官遴选委员会", "单独职务序列", "检察一体化", "检察官助理"]
